@@ -39,23 +39,23 @@ export const VideoEditingPortfolioPage: React.FC<VideoEditingPortfolioPageProps>
     }));
 
     return applyPageSeo({
-      title: 'Video Editing Portfolio | 36 Curated 4K Edits | KD Creation Studio',
+      title: 'Wedding Film & 4K Showcase Archive | KD Creation Studio',
       description:
-        'Explore KD Creation Photography’s folder-wise video editing portfolio: AI storytelling, wedding highlights, portraits, pre-wedding songs, 9:16 Instagram reels, teasers, and luxury car delivery edits.',
+        'Explore KD Creation Photography’s curated 4K film and post-production showcase: wedding highlights, teasers, pre-wedding songs, bridal portraits, and motion edits.',
       canonicalPath: '/video-editing',
       keywords:
-        'KD Creation Video Editing Portfolio, Wedding Video Editing Samples, 9:16 Instagram Reel Editing India, DaVinci Resolve Color Grading Portfolio Ahmedabad',
+        'KD Creation 4K Wedding Film Portfolio, Wedding Highlight Samples, Wedding Teaser Films Ahmedabad, Pre-Wedding Film Portfolio Gujarat',
       ogImage: '/assets/video-thumbnails/Highlight/Garba_Highlight.jpg',
       breadcrumbs: [
         { name: 'Home', path: '/' },
-        { name: 'Video Editing Services', path: '/video-editing-services-ahmedabad' },
-        { name: 'Video Editing Portfolio', path: '/video-editing' },
+        { name: 'Wedding Films & Cinema', path: '/wedding-videographer-ahmedabad' },
+        { name: '4K Film Showcase', path: '/video-editing' },
       ],
       schemaId: 'schema-video-editing-portfolio',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        name: 'KD Creation 4K Video Editing Portfolio',
+        name: 'KD Creation 4K Film & Edit Showcase Archive',
         numberOfItems: VIDEO_EDITING_PROJECTS.length,
         itemListElement: featuredVideos,
       },
@@ -76,11 +76,11 @@ export const VideoEditingPortfolioPage: React.FC<VideoEditingPortfolioPageProps>
             <span>Back to Home</span>
           </button>
           <span className="text-gold/40">/</span>
-          <a href="/video-editing-services-ahmedabad" className="hover:underline text-gold/80">
-            Video Editing Services
+          <a href="/wedding-videographer-ahmedabad" className="hover:underline text-gold/80">
+            Wedding Cinematography
           </a>
           <span className="text-gold/40">/</span>
-          <span className="text-[#F5F2EB]/90">Portfolio ({VIDEO_EDITING_PROJECTS.length} Edits)</span>
+          <span className="text-[#F5F2EB]/90">Portfolio ({VIDEO_EDITING_PROJECTS.length} Films &amp; Edits)</span>
         </nav>
 
         {/* Dedicated Page Luxury Hero Banner */}
@@ -90,42 +90,44 @@ export const VideoEditingPortfolioPage: React.FC<VideoEditingPortfolioPageProps>
           <div className="relative z-10 max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-mono font-bold uppercase tracking-widest mb-4">
               <Film className="w-3.5 h-3.5 text-gold" />
-              <span>POST-PRODUCTION ATELIER • {VIDEO_EDITING_PROJECTS.length} MASTER 4K EDITS</span>
+              <span>4K CINEMA &amp; SHOWCASE ARCHIVE • {VIDEO_EDITING_PROJECTS.length} MASTER EDITS</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif-luxury font-bold text-[#F5F2EB] leading-tight mb-4">
-              Video Editing <span className="text-gold-gradient italic font-normal">Portfolio</span>
+              4K Film &amp; Edit <span className="text-gold-gradient italic font-normal">Portfolio</span>
             </h1>
 
             <p className="text-sm sm:text-base text-[#F5F2EB]/80 leading-relaxed mb-6 max-w-2xl">
-              Explore our curated, folder-wise post-production showcase across 7 real categories. From high-energy 9:16 viral reels to cinematic wedding highlights, teasers, and luxury automobile deliveries — color-graded in DaVinci Resolve Studio 19 and directed by Mr. Aniket Vaghela.
+              Explore our organized folder-wise 4K showcase featuring wedding highlights, pre-wedding films, teasers, bridal portraits, and motion cuts crafted under Aniket Vaghela. For standalone commercial editing, brand reels, and corporate campaigns, visit partner agency KD Multimedia.
             </p>
 
             <div className="flex flex-wrap items-center gap-3">
               <button
-                onClick={() => onOpenBooking('Video Editing Suite')}
+                onClick={() => onOpenBooking('Wedding Cinematography & Film Package')}
                 className="px-6 py-3 rounded-full bg-gold-gradient text-obsidian font-bold text-xs uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all shadow-lg shadow-gold/20 flex items-center gap-2"
               >
-                <span>Book Editing Suite</span>
+                <span>Inquire For Wedding Films</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
 
               <a
-                href="https://wa.me/919033032922?text=Hello%20KD%20Creation%2C%20I%20would%20like%20to%20inquire%20about%20video%20editing%20services."
+                href="https://wa.me/919033032922?text=Hello%20KD%20Creation%2C%20I%20would%20like%20to%20inquire%20about%20wedding%20cinematography%20and%204K%20film%20packages."
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackWhatsAppClick('video_editing_portfolio')}
                 className="px-5 py-3 rounded-full bg-[#4A0E17]/80 border border-gold/40 text-gold font-bold text-xs uppercase tracking-widest hover:bg-gold hover:text-obsidian transition-all flex items-center gap-2"
               >
                 <MessageCircle className="w-3.5 h-3.5" />
-                <span>WhatsApp Editor</span>
+                <span>WhatsApp Wedding Desk</span>
               </a>
 
               <a
-                href="/video-editing-services-ahmedabad"
+                href="https://www.kdmultimedia.in/services/professional-video-editing"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="px-5 py-3 rounded-full bg-black/40 border border-gold/30 text-gold font-bold text-xs uppercase tracking-widest hover:border-gold transition-all flex items-center gap-2"
               >
-                <span>Editing &amp; Grading Services →</span>
+                <span>Commercial Editing (KD Multimedia) ↗</span>
               </a>
             </div>
           </div>

@@ -133,9 +133,9 @@ export const WeddingVideographerAhmedabad: React.FC<PageProps> = ({ onBackToHome
             <span className="text-xs font-mono text-gold uppercase flex items-center gap-1.5 mb-1"><Sparkles className="w-3.5 h-3.5" /> Portfolio</span>
             <p className="text-sm font-serif-luxury text-white">Watch 36+ Real 4K Edits</p>
           </a>
-          <a href="/video-editing-services-ahmedabad" className="p-5 rounded-xl bg-[#240409] border border-gold/25 hover:border-gold transition-colors">
-            <span className="text-xs font-mono text-gold uppercase block mb-1">Post-Production</span>
-            <p className="text-sm font-serif-luxury text-white">Video Editing & Color Grading</p>
+          <a href="/pre-wedding-photographer-ahmedabad" className="p-5 rounded-xl bg-[#240409] border border-gold/25 hover:border-gold transition-colors">
+            <span className="text-xs font-mono text-gold uppercase block mb-1">Couple Cinema</span>
+            <p className="text-sm font-serif-luxury text-white">Pre-Wedding Films & Shoots</p>
           </a>
           <a href="/wedding-photographer-ahmedabad" className="p-5 rounded-xl bg-[#240409] border border-gold/25 hover:border-gold transition-colors">
             <span className="text-xs font-mono text-gold uppercase block mb-1">Photography</span>

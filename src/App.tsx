@@ -292,10 +292,16 @@ const parseAlbumFromLocation = (): { slug: string; encodedData: string; isDirect
     setIsClientPortalOpen(false);
   };
 
-  // Handle Action Trigger: smoothly scroll to contact inquiry form
+  // Handle Action Trigger: smoothly scroll to contact inquiry form (or navigate home to #contact from subpages)
   const handleOpenLeadForm = (serviceName?: string) => {
     if (serviceName) setSelectedService(serviceName);
-    scrollToSection('contact');
+    const contactEl = document.getElementById('contact');
+    if (contactEl) {
+      contactEl.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      window.history.pushState({}, '', '/contact');
+      setCurrentPath('/contact');
+    }
   };
 
 

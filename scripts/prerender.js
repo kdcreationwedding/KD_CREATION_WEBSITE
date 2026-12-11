@@ -60,34 +60,26 @@ const routes = [
   {
     path: "/event-photography-videography",
     canonical: "/event-photography-videography",
-    title: "Event Photography & 4K Videography Ahmedabad | KD Creation",
-    description: "Book event photography and 4K videography in Ahmedabad for engagements, receptions, corporate launches, family celebrations, and multi-cam highlights with KD Creation.",
-    h1: "Event Photography & 4K Videography Services Ahmedabad",
-    summary: "Clean multi-camera photojournalism and highlight reels for engagements, corporate galas, product launches, and family milestone events in Ahmedabad & Gujarat."
+    title: "Engagement, Sangeet & Family Event Photography Ahmedabad | KD Creation",
+    description: "Book engagement, Roka, Sangeet, reception, and family milestone photography and 4K videography in Ahmedabad & Gujarat with KD Creation.",
+    h1: "Engagement, Sangeet & Celebration Photography Ahmedabad",
+    summary: "Editorial photojournalism and 4K cinema highlights for engagements, Roka ceremonies, Sangeet nights, receptions, and family celebrations across Ahmedabad & Gujarat."
   },
   {
     path: "/photo-editing-services-ahmedabad",
     canonical: "/photo-editing-services-ahmedabad",
-    title: "Professional Photo Editing Services Ahmedabad | KD Creation",
-    description: "Professional photo editing, wedding photo retouching, color correction and premium image finishing by KD Creation.",
-    h1: "Professional Photo Editing Services in Ahmedabad",
-    summary: "High-precision portrait retouching, balanced wedding color grading, and remote workflow support for photographers, brides, and brands across India."
-  },
-  {
-    path: "/video-editing-services-ahmedabad",
-    canonical: "/video-editing-services-ahmedabad",
-    title: "Professional Video Editing Ahmedabad | KD Creation",
-    description: "Professional video editing, cinematic wedding films, reels, sound design and color grading services by KD Creation.",
-    h1: "Professional Video Editing & Color Grading in Ahmedabad",
-    summary: "Led by Co-Founder Aniket Vaghela, our in-house Bapunagar, Ahmedabad post-production studio crafts wedding films, commercials, color grades, and 9:16 social reels."
+    title: "Wedding & Bridal Photo Retouching Ahmedabad | KD Creation",
+    description: "Wedding photo retouching, bridal color grading and heirloom print color calibration by KD Creation in Ahmedabad.",
+    h1: "Wedding & Bridal Photo Retouching in Ahmedabad",
+    summary: "High-precision bridal portrait retouching, balanced wedding color grading, and archival print calibration for couples across Ahmedabad & Gujarat. Commercial product retouching is handled by KD Multimedia."
   },
   {
     path: "/video-editing",
     canonical: "/video-editing",
-    title: "Video Editing Portfolio | 36 Master 4K Edits | KD Creation",
-    description: "Explore KD Creation's organized folder-wise video editing portfolio featuring 36 master 4K edits across AI, wedding highlights, teasers, reels, pre-wedding, portraits, and vehicle delivery.",
-    h1: "Video Editing Portfolio & Post-Production Archive | KD Creation",
-    summary: "Stream 36 real 4K post-production projects organized folder-wise from KD Creation's in-house DaVinci Resolve and Premiere Pro pipeline."
+    title: "Wedding Film & 4K Showcase Archive | KD Creation Studio",
+    description: "Explore KD Creation's folder-wise 4K showcase across wedding highlights, teasers, pre-wedding films, bridal portraits, and curated motion edits.",
+    h1: "4K Wedding Film & Motion Showcase Archive | KD Creation",
+    summary: "Stream real 4K post-production projects organized folder-wise from KD Creation's in-house DaVinci Resolve wedding pipeline."
   },
   {
     path: "/luxury-wedding-albums",
@@ -302,26 +294,26 @@ const routes = [
   {
     path: "/event-photography",
     canonical: "/event-photography-videography",
-    title: "Event Photography & 4K Videography Ahmedabad | KD Creation",
-    description: "Event photography in Ahmedabad for engagements, receptions, corporate launches, and family milestones by KD Creation.",
-    h1: "Event Photography Ahmedabad | KD Creation",
-    summary: "Explore our complete event photography and videography services."
+    title: "Engagement, Sangeet & Celebration Photography Ahmedabad | KD Creation",
+    description: "Event photography in Ahmedabad for engagements, Roka, Sangeet, receptions, and family milestones by KD Creation.",
+    h1: "Engagement & Celebration Photography Ahmedabad | KD Creation",
+    summary: "Explore our engagement, Sangeet, and family celebration photography services."
   },
   {
     path: "/event-videography",
     canonical: "/event-photography-videography",
-    title: "Event Videography Ahmedabad | 4K Highlight Films | KD Creation",
-    description: "Multi-camera 4K event videography and same-week social highlight reels in Ahmedabad by KD Creation.",
-    h1: "Event Videography Ahmedabad | KD Creation",
-    summary: "Explore our complete event photography and videography services."
+    title: "Engagement & Sangeet Videography Ahmedabad | KD Creation",
+    description: "Multi-camera 4K videography and highlight films for engagements, Roka, Sangeet, and family celebrations in Ahmedabad by KD Creation.",
+    h1: "Engagement & Sangeet Videography Ahmedabad | KD Creation",
+    summary: "Explore our celebration 4K videography services."
   },
   {
     path: "/portfolio",
     canonical: "/video-editing",
-    title: "Video Editing & Film Portfolio | KD Creation",
-    description: "Watch 36 real 4K edits across wedding highlights, reels, teasers, AI, and commercial work from KD Creation.",
-    h1: "KD Creation Film & Video Editing Portfolio",
-    summary: "Explore our interactive folder-wise 4K video portfolio."
+    title: "4K Wedding Film & Edit Showcase Archive | KD Creation",
+    description: "Watch real 4K edits across wedding highlights, pre-wedding films, bridal portraits, and teasers from KD Creation.",
+    h1: "KD Creation 4K Film & Edit Showcase",
+    summary: "Explore our interactive folder-wise 4K wedding showcase portfolio."
   }
 ];
 

@@ -208,7 +208,7 @@ export const WeddingPhotographyCostAhmedabad: React.FC<PageProps> = ({ onBackToH
               <span className="text-gold/30">•</span>
               <a href="/wedding-videographer-ahmedabad" className="text-gold hover:underline">Wedding Videography & Films</a>
               <span className="text-gold/30">•</span>
-              <a href="/video-editing-services-ahmedabad" className="text-gold hover:underline">Video Editing Services</a>
+              <a href="/pre-wedding-photographer-ahmedabad" className="text-gold hover:underline">Pre-Wedding Photography & Films</a>
             </div>
           </div>
         </div>

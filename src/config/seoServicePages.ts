@@ -95,52 +95,52 @@ export const SEO_SERVICE_PAGES: Record<string, ServicePageContent> = {
 
   'photo-editing-services': {
     slug: '/photo-editing-services-ahmedabad',
-    breadcrumbLabel: 'Photo Editing & Retouching',
-    badge: 'Magazine-Grade Color & Portrait Retouching',
-    h1Main: 'Professional Photo Editing Services',
+    breadcrumbLabel: 'Bridal & Wedding Retouching',
+    badge: 'Wedding Color Calibration & Bridal Portrait Retouching',
+    h1Main: 'Wedding & Bridal Photo Retouching',
     h1Accent: 'in Ahmedabad',
-    metaTitle: 'Professional Photo Editing Services Ahmedabad | KD Creation',
+    metaTitle: 'Wedding & Bridal Photo Retouching Ahmedabad | KD Creation',
     metaDescription:
-      'Professional photo editing, wedding photo retouching, color correction and premium image finishing by KD Creation.',
+      'Wedding photo retouching, bridal color grading and heirloom print color calibration by KD Creation in Ahmedabad.',
     keywords:
-      'Photo Editing Services Ahmedabad, Wedding Photo Retouching India, Bridal Portrait Editing, Color Correction Photo Studio Gujarat, KD Creation Photo Editing',
+      'Wedding Photo Retouching Ahmedabad, Bridal Portrait Editing, Wedding Color Correction Studio Gujarat, KD Creation Photo Retouching',
     heroIntro:
-      'Deliver consistent, timeless editorial tones across thousands of RAW wedding photographs. KD Creation offers natural skin-texture beauty retouching, fine-art color calibration, and bulk RAW culling for couples and studios across Ahmedabad, Gujarat, and India.',
+      'Deliver consistent, timeless editorial tones across wedding and bridal photography galleries. KD Creation focuses on natural skin-texture beauty retouching, wedding outfit color calibration, and archival album print finishing for couples in Ahmedabad, Gujarat, and across India. For standalone commercial product or agency photo editing, visit our partner brand KD Multimedia (kdmultimedia.in).',
     heroImage: '/assets/manvi-dharmik/manvi-dharmik-editorial.jpg',
     heroImageAlt: 'Editorial Wedding Photo Retouching by KD Creation Photography',
-    serviceType: 'Photo Editing and Retouching Services',
+    serviceType: 'Wedding & Bridal Photo Retouching Services',
     whatsappPrefill:
-      'Hi KD Creation, I would like to inquire about professional photo editing and retouching services.',
-    primaryCtaLabel: 'Inquire For Photo Editing',
-    bookingServiceName: 'Photo Editing & Retouching',
-    pillarsHeading: 'Fine-Art Photo Finishing Standards',
+      'Hi KD Creation, I would like to inquire about wedding photo retouching and bridal album print finishing.',
+    primaryCtaLabel: 'Inquire For Wedding Retouching',
+    bookingServiceName: 'Wedding Photo Retouching',
+    pillarsHeading: 'Fine-Art Wedding Photo Finishing Standards',
     pillars: [
       {
-        title: 'Natural Skin Texture Retouching',
+        title: 'Natural Bridal Skin Retouching',
         description:
-          'Frequency-separation bridal and couple beauty retouching that removes distracting blemishes while preserving authentic skin pores, jewellery sparkle, and lehenga embroidery.',
+          'Frequency-separation bridal and couple beauty retouching that removes temporary blemishes while preserving authentic skin texture, jewellery sparkle, and lehenga embroidery.',
       },
       {
-        title: 'Mixed-Lighting Color Harmony',
+        title: 'Mixed-Lighting Ceremony Harmony',
         description:
-          'Neutralizing LED stage magenta/green color casts, warm Haldi sunlight, and late-night reception flash into a cohesive film-inspired color signature.',
+          'Neutralizing LED stage color casts, warm Haldi sunlight, and late-night Sangeet reception lighting into a cohesive editorial color signature.',
       },
       {
-        title: 'Remote Cloud Culling & Album Prep',
+        title: 'Heirloom Album Color Calibration',
         description:
-          'Fast selection, horizon correction, distraction cleanup, and CMYK print-ready calibration for photographers outsourcing bulk wedding galleries.',
+          'Accurate skin tones and CMYK print calibration tailored specifically for lay-flat Italian leather wedding photobooks.',
       },
     ],
-    highlightsHeading: 'Photo Post-Production Deliverables',
+    highlightsHeading: 'Wedding Photo Finishing Deliverables',
     highlights: [
-      'True-to-life Indian wedding attire & gold jewellery color accuracy',
+      'True-to-life Indian bridal couture & gold jewellery color accuracy',
       'Clean distraction removal (exit signs, stray cables, background clutter)',
       '100% print-calibrated exports ready for flush-mount luxury heirloom albums',
-      'Secure private cloud gallery delivery with original high-resolution JPEGs',
+      'Commercial product & e-commerce retouching available separately via KD Multimedia (kdmultimedia.in)',
     ],
-    geoHeading: 'Local Drop-Off & India-Wide Remote Cloud Workflow',
+    geoHeading: 'Bapunagar Studio Finishing & Destination Delivery',
     geoDescription:
-      'Local clients in Ahmedabad and Gandhinagar can drop off drives at our Bapunagar studio, while studios across Mumbai, Delhi, Surat, Vadodara, and Jaipur submit Smart Previews or RAW batches online.',
+      'Every wedding commission photographed in Ahmedabad, Gandhinagar, Vadodara, Surat, Udaipur, Jaipur, or Goa is color-finished in-house at our Bapunagar, Ahmedabad studio.',
     areas: [
       'Ahmedabad',
       'Bapunagar',
@@ -152,80 +152,80 @@ export const SEO_SERVICE_PAGES: Record<string, ServicePageContent> = {
       'Mumbai',
       'Delhi',
       'Jaipur',
-      'Bengaluru',
+      'Udaipur',
     ],
     faqs: [
       {
         question: 'Do you over-smooth skin during bridal portrait retouching?',
         answer:
-          'Never. Our retouchers use calibrated tonal cleanup to preserve natural skin detail, makeup texture, and fabric sharpness for crisp magazine-quality prints.',
+          'Never. Our retouchers use calibrated tonal cleanup to preserve natural skin detail, makeup texture, and fabric sharpness for crisp magazine-quality wedding prints.',
       },
       {
-        question: 'Can you match a studio’s existing Lightroom preset or film look?',
+        question: 'Where should I go for standalone commercial or e-commerce photo editing?',
         answer:
-          'Yes. For partner photographers outsourcing galleries remotely across India, we calibrate directly to your existing preset or custom color profile.',
+          'KD Creation specializes exclusively in weddings, bridal portraits, and heirloom albums. For commercial product retouching, advertising composites, and graphic design, connect with our commercial production agency KD Multimedia (https://www.kdmultimedia.in/).',
       },
     ],
     relatedLinks: [
       { label: 'Luxury Bridal Portraits', href: '/bridal-portraits' },
       { label: 'Handcrafted Wedding Albums', href: '/luxury-wedding-albums' },
-      { label: 'Video Editing & Color Grading', href: '/video-editing-services-ahmedabad' },
+      { label: 'Wedding Videography & Cinema', href: '/wedding-videographer-ahmedabad' },
       { label: 'Wedding Photographer Ahmedabad', href: '/wedding-photographer-ahmedabad' },
     ],
   },
 
   'event-photography-videography': {
     slug: '/event-photography-videography',
-    breadcrumbLabel: 'Events & Commercial Reels',
-    badge: 'Celebrations • Corporate Events • Vehicle Delivery Reels',
-    h1Main: 'Event Photography, Videography &',
-    h1Accent: 'Promotional Reels',
-    metaTitle: 'Event Photography, Videography & Commercial Reels Ahmedabad | KD Creation',
+    breadcrumbLabel: 'Engagement, Roka & Family Events',
+    badge: 'Engagements • Roka • Sangeet • Family Milestones',
+    h1Main: 'Engagement, Sangeet &',
+    h1Accent: 'Celebration Photography',
+    metaTitle: 'Engagement, Sangeet & Family Event Photography Ahmedabad | KD Creation',
     metaDescription:
-      'Capture corporate launches, engagement galas, family milestones, promotional brand reels, and luxury vehicle delivery celebrations in 4K with KD Creation Ahmedabad & Gujarat.',
+      'Book engagement, Roka, Sangeet, reception, and family milestone photography and 4K videography in Ahmedabad & Gujarat with KD Creation.',
     keywords:
-      'Event Photography Ahmedabad, Event Videography Gujarat, Corporate Video Production Ahmedabad, Car Delivery Reel Shoot, Promotional Reel Editing KD Creation',
+      'Engagement Photographer Ahmedabad, Sangeet Videography Gujarat, Roka Ceremony Photography Ahmedabad, Reception Photographer Ahmedabad, Family Event Photographer KD Creation',
     heroIntro:
-      'Beyond weddings, KD Creation documents high-impact engagements, corporate gatherings, brand launch reels, and milestone luxury car delivery celebrations across Ahmedabad and Gujarat — blending multi-camera 4K capture with dynamic short-form reel editing.',
-    heroImage: '/assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00001.jpg',
-    heroImageAlt: 'Automobile Delivery Highlight and Event Videography by KD Creation',
-    serviceType: 'Event Photography and Commercial Video Production',
+      'Alongside full weddings, KD Creation documents intimate Roka ceremonies, Ring Ceremonies, Sangeet galas, wedding receptions, and milestone family celebrations across Ahmedabad and Gujarat with refined candid photography and 4K highlight films.',
+    heroImage: '/assets/manvi-dharmik/manvi-dharmik-cover.jpg',
+    heroImageAlt: 'Engagement and Family Celebration Photography by KD Creation Ahmedabad',
+    serviceType: 'Engagement, Sangeet and Family Event Photography',
     whatsappPrefill:
-      'Hi KD Creation, I would like to book photography, videography, or a highlight reel for an upcoming event or launch.',
-    primaryCtaLabel: 'Book Event Coverage',
-    bookingServiceName: 'Event Photography & Videography',
+      'Hi KD Creation, I would like to book photography and videography for an engagement, sangeet, or family celebration.',
+    primaryCtaLabel: 'Book Celebration Coverage',
+    bookingServiceName: 'Engagement & Celebration Coverage',
     portfolioAction: {
-      label: 'Watch Event & Delivery Reels',
+      label: 'Explore 4K Film Portfolio',
       href: '/video-editing',
     },
-    pillarsHeading: 'Event & Brand Visual Services',
+    pillarsHeading: 'Celebration Coverage Offerings',
     pillars: [
       {
-        title: 'Milestones & Gala Coverage',
+        title: 'Engagements & Roka Ceremonies',
         description:
-          'Discreet candid photography and 4K multi-cam video for ring ceremonies, milestone anniversaries, sangeet nights, and private family galas.',
+          'Editorial couple portraits and unscripted family emotion capturing ring exchanges, floral welcomes, and intimate venue styling.',
       },
       {
-        title: 'Corporate & Promotional Reels',
+        title: 'Sangeet, Mehendi & Gala Nights',
         description:
-          'Crisp vertical 9:16 and widescreen highlight films for business openings, keynote highlights, brand launches, and creator campaigns.',
+          'Multi-camera 4K capture and crisp stage lighting coverage built for choreographed family performances and high-energy dance nights.',
       },
       {
-        title: 'Luxury Vehicle Delivery Films',
+        title: 'Anniversaries & Family Milestones',
         description:
-          'Cinematic reveal reels capturing showroom unveilings, family celebrations, rolling shots, and high-energy beat edits — see our real Vehicle Delivery folder samples.',
+          'Discreet candid storytelling and next-day vertical celebration reels tailored for close-knit family milestone gatherings.',
       },
     ],
-    highlightsHeading: 'Why Clients Trust KD Creation For Events',
+    highlightsHeading: 'Why Families Choose KD Creation For Celebrations',
     highlights: [
-      'Coordinated photo, video, gimbal, and drone execution under one experienced team',
-      'Vertical 9:16 social reels cut quickly while event excitement is peaking',
-      'Clean stage and microphone audio capture for speeches and performances',
-      'Flexible coverage across East & West Ahmedabad clubs, hotels, and corporate venues',
+      'Coordinated photo, cinema, and aerial unit experienced across Gujarati traditions',
+      'Next-day 9:16 social highlight reels tailored for family sharing',
+      'Warm skin tones and balanced stage color grading across indoor banquet venues',
+      'For corporate launches, brand reels & automobile deliveries, see sister agency KD Multimedia (https://www.kdmultimedia.in/)',
     ],
-    geoHeading: 'Covering Venues Across Ahmedabad & Gujarat',
+    geoHeading: 'Covering Clubs, Banquets & Resorts Across Ahmedabad & Gujarat',
     geoDescription:
-      'From corporate centers on SG Highway and Prahlad Nagar to clubs and showrooms across Bapunagar, Nikol, Naroda, Gandhinagar, Vadodara, and Surat.',
+      'Serving celebration venues across Bapunagar, Satellite, Bodakdev, Sindhu Bhavan Road, SG Highway, Gandhinagar, Vadodara, and Surat.',
     areas: [
       'Bapunagar',
       'SG Highway',
@@ -240,21 +240,21 @@ export const SEO_SERVICE_PAGES: Record<string, ServicePageContent> = {
     ],
     faqs: [
       {
-        question: 'Does KD Creation shoot non-wedding events and car delivery highlight reels?',
+        question: 'Does KD Creation cover engagements, Sangeet nights, and anniversaries separately from full weddings?',
         answer:
-          'Yes. Alongside weddings, our crew shoots milestone celebrations, corporate/brand events, promotional Instagram reels, and luxury automobile delivery films — examples are live in our Video Editing Portfolio.',
+          'Yes. Families frequently book KD Creation separately for Ring Ceremonies, Roka, Mehendi, Sangeet galas, or milestone anniversary celebrations across Ahmedabad and Gujarat.',
       },
       {
-        question: 'Do you deliver both horizontal 16:9 highlights and vertical 9:16 Instagram reels?',
+        question: 'Where can we book corporate events, brand reels, or commercial vehicle delivery shoots?',
         answer:
-          'Yes. We tailor deliverables based on your brief, providing vertical reels optimized for Instagram/WhatsApp alongside full widescreen event highlights.',
+          'KD Creation focuses exclusively on weddings, engagements, and family milestone celebrations. For corporate events, commercial brand films, car delivery shoots, and standalone reels, please reach out to our commercial production sister brand KD Multimedia (https://www.kdmultimedia.in/).',
       },
     ],
     relatedLinks: [
-      { label: 'Watch Vehicle Delivery & Reel Portfolio', href: '/video-editing' },
-      { label: 'Video Editing & Reel Services', href: '/video-editing-services-ahmedabad' },
+      { label: 'Wedding Photographer Ahmedabad', href: '/wedding-photographer-ahmedabad' },
+      { label: 'Wedding Videography & Cinema', href: '/wedding-videographer-ahmedabad' },
       { label: 'Candid Wedding Photography', href: '/candid-wedding-photographer-ahmedabad' },
-      { label: 'Drone & Aerial Cinematography', href: '/drone-wedding-photography' },
+      { label: '4K Film Portfolio Showcase', href: '/video-editing' },
     ],
   },
 

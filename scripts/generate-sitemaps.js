@@ -27,7 +27,6 @@ const CANONICAL_URLS = [
   { path: "/destination-wedding-photographer-gujarat", changefreq: "weekly", priority: "0.90" },
   { path: "/event-photography-videography", changefreq: "monthly", priority: "0.85" },
   { path: "/photo-editing-services-ahmedabad", changefreq: "weekly", priority: "0.90" },
-  { path: "/video-editing-services-ahmedabad", changefreq: "weekly", priority: "0.90" },
   { path: "/video-editing", changefreq: "weekly", priority: "0.95" },
   { path: "/luxury-wedding-albums", changefreq: "monthly", priority: "0.85" },
   { path: "/bridal-portraits", changefreq: "monthly", priority: "0.85" },
