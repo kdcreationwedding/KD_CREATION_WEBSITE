@@ -66,7 +66,7 @@ export const ClientAuthModal: React.FC<ClientAuthModalProps> = ({
             <img
               src={SITE_CONFIG.brand.officialLogo}
               alt="KD CREATIONS Official Logo"
-              className="h-20 w-auto mx-auto object-contain"
+              className="h-20 w-auto mx-auto my-2 object-contain block"
             />
 
             <div>

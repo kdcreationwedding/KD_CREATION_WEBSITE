@@ -45,12 +45,12 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ onComplete }) => {
             initial={{ opacity: 0, scale: 0.92, y: 10 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="relative flex flex-col items-center mb-10"
+            className="relative flex flex-col items-center my-8"
           >
             <img
               src={SITE_CONFIG.brand.officialLogo}
               alt={SITE_CONFIG.brand.logoAlt}
-              className="w-52 sm:w-64 h-auto object-contain"
+              className="w-52 sm:w-60 h-auto object-contain block"
             />
           </motion.div>
 

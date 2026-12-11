@@ -84,11 +84,11 @@ export const QrCodeModal: React.FC<QrCodeModalProps> = ({ album, isOpen, onClose
           className="printable-card border border-gold/40 rounded-xl p-6 bg-gradient-to-b from-[#2A050A] to-[#1C0307] text-center space-y-5 shadow-inner"
         >
           {/* Logo & Brand Heading */}
-          <div className="space-y-1">
+          <div className="space-y-3 py-2">
             <img
               src={getAssetPath(SITE_CONFIG.brand.officialLogo)}
               alt="KD CREATIONS Logo"
-              className="h-16 mx-auto object-contain"
+              className="h-16 w-auto mx-auto my-1 object-contain block"
             />
             <p className="text-[10px] tracking-[0.3em] font-mono text-gold/80 uppercase font-extrabold">
               LUXURY WEDDING PHOTOGRAPHY & CINEMATOGRAPHY

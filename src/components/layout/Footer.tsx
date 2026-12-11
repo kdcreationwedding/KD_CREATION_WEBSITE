@@ -32,7 +32,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-gold/25">
           
           {/* Brand Info & Official Logo */}
-          <div className="md:col-span-5 space-y-6">
+          <div className="md:col-span-5 space-y-5">
             <a
               href="/"
               onClick={(e) => {
@@ -40,12 +40,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
                 window.history.pushState({}, '', '/');
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="inline-block cursor-pointer"
+              className="inline-block cursor-pointer py-2"
             >
               <img
                 src={SITE_CONFIG.brand.officialLogo}
                 alt={SITE_CONFIG.brand.logoAlt}
-                className="w-40 sm:w-48 h-auto object-contain transition-transform duration-300 hover:scale-105"
+                className="w-40 sm:w-44 h-auto object-contain block transition-transform duration-300 hover:scale-105"
               />
             </a>
 

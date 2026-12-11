@@ -123,19 +123,19 @@ export const Navbar: React.FC<NavbarProps> = ({
             <a
               href="/"
               onClick={handleLogoClick}
-              className="group flex items-center gap-3 relative focus:outline-none py-0.5 cursor-pointer shrink-0"
+              className="group flex items-center gap-3 relative focus:outline-none cursor-pointer shrink-0"
               aria-label="KD CREATION Home"
             >
               <img
                 src={SITE_CONFIG.brand.officialLogo}
                 alt={SITE_CONFIG.brand.logoAlt}
-                className="h-11 sm:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+                className="h-10 sm:h-11 w-auto object-contain block my-0.5 transition-transform duration-300 group-hover:scale-105"
               />
-              <div className="flex flex-col text-left">
-                <span className="text-xs sm:text-base tracking-[0.2em] font-serif-luxury font-extrabold text-gold uppercase leading-tight group-hover:text-gold-light transition-colors">
+              <div className="flex flex-col items-center justify-center text-center leading-none">
+                <span className="text-xs sm:text-base tracking-[0.2em] pl-[0.2em] font-serif-luxury font-extrabold text-gold uppercase leading-none group-hover:text-gold-light transition-colors whitespace-nowrap">
                   KD CREATION
                 </span>
-                <span className="text-[8px] sm:text-[9.5px] tracking-[0.16em] text-[#F5F2EB]/80 uppercase font-semibold">
+                <span className="text-[8px] sm:text-[9.5px] tracking-[0.16em] pl-[0.16em] text-[#F5F2EB]/80 uppercase font-semibold leading-none mt-1.5 whitespace-nowrap">
                   LUXURY WEDDING FILMS
                 </span>
               </div>
@@ -235,17 +235,17 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <div className="flex flex-col gap-4 items-center text-center py-1">
                 {/* Brand Logo in Menu */}
-                <div className="flex items-center gap-3 py-1 w-full justify-center">
+                <div className="flex items-center justify-center gap-3 py-2 w-full">
                   <img
                     src={SITE_CONFIG.brand.officialLogo}
                     alt={SITE_CONFIG.brand.logoAlt}
-                    className="h-14 w-auto object-contain shrink-0"
+                    className="h-14 w-auto object-contain block shrink-0"
                   />
-                  <div className="text-left">
-                    <span className="text-sm font-serif-luxury font-bold text-gold tracking-widest block leading-tight">
+                  <div className="flex flex-col items-center justify-center text-center leading-none">
+                    <span className="text-sm font-serif-luxury font-bold text-gold tracking-[0.2em] pl-[0.2em] uppercase leading-none">
                       KD CREATION
                     </span>
-                    <span className="text-[9px] text-[#F5F2EB]/70 tracking-widest uppercase">
+                    <span className="text-[9px] text-[#F5F2EB]/75 tracking-[0.16em] pl-[0.16em] uppercase font-semibold leading-none mt-1.5">
                       LUXURY WEDDING FILMS
                     </span>
                   </div>
