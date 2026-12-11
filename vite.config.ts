@@ -36,7 +36,7 @@ function copyPublicDirExcludingVideos() {
 }
 
 export default defineConfig({
-  base: './',
+  base: '/',
   plugins: [react(), copyPublicDirExcludingVideos()],
   resolve: {
     alias: {

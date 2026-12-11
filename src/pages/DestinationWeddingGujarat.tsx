@@ -52,7 +52,7 @@ export const DestinationWeddingGujarat: React.FC<PageProps> = ({ onBackToHome, o
 
           <div className="relative rounded-2xl overflow-hidden border border-gold/40 shadow-2xl">
             <img
-              src="assets/service-prewedding-rakhi.jpg"
+              src="/assets/service-prewedding-rakhi.jpg"
               alt="Destination Wedding Photographer Gujarat - KD Creation"
               className="w-full h-[450px] object-cover"
             />

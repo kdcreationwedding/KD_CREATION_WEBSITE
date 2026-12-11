@@ -17,7 +17,7 @@ export const AboutSection: React.FC = () => {
           >
             <div className="relative rounded-3xl overflow-hidden border border-gold/30 shadow-2xl h-[480px]">
               <img
-                src="assets/about-behind-the-frames.jpg"
+                src="/assets/about-behind-the-frames.jpg"
                 alt="KD CREATION Studio Team"
                 loading="lazy"
                 decoding="async"
@@ -29,10 +29,10 @@ export const AboutSection: React.FC = () => {
             {/* Overlapping Badge */}
             <div className="absolute -bottom-6 -right-6 sm:right-6 border border-gold/40 bg-obsidian-100/95 backdrop-blur-xl p-6 rounded-2xl shadow-2xl max-w-xs border-l-4 border-l-gold">
               <span className="text-3xl font-serif-luxury font-bold text-gold-gradient block mb-1">
-                16+ YEARS
+                SINCE 2018
               </span>
               <span className="text-xs text-champagne/80 uppercase font-serif-luxury tracking-widest font-semibold block">
-                CRAFTING TIMELESS ROYAL WEDDINGS
+                CRAFTING TIMELESS VISUAL LEGACIES
               </span>
             </div>
           </motion.div>
@@ -56,21 +56,21 @@ export const AboutSection: React.FC = () => {
             </div>
 
             <p className="text-base sm:text-lg text-champagne/80 font-light leading-relaxed">
-              At <strong className="text-gold font-semibold">KD CREATION PHOTOGRAPHY</strong> (also known as <strong className="text-gold font-semibold">KD Creations</strong>), we believe a wedding is not a sequence of events to be documented—it is a sacred emotional universe deserving of museum-grade cinematic preservation.
+              At <strong className="text-gold font-semibold">KD CREATION PHOTOGRAPHY</strong> (also known as <strong className="text-gold font-semibold">KD Creations</strong>), we believe a wedding or milestone celebration is not merely an event to record—it is an emotional story deserving of cinema-grade preservation.
             </p>
 
             <p className="text-sm sm:text-base text-champagne/70 font-light leading-relaxed">
-              Based in Bapunagar, Ahmedabad, Gujarat, our studio provides end-to-end luxury visual arts: fine-art wedding photography, 4K anamorphic cinematic videography, conceptual pre-wedding shoots, magazine-grade photo editing, DaVinci Resolve video editing, and handcrafted heirloom photobook designing. We obsess over light, soundscapes, and editorial framing to create visual legacies that endure for generations.
+              Based in Bapunagar, Ahmedabad, Gujarat, our studio delivers end-to-end visual arts: wedding photography, 4K cinematography, pre-wedding shoots, event &amp; delivery reels, magazine-grade photo editing, DaVinci Resolve video editing &amp; color grading, and handcrafted heirloom albums across Ahmedabad, Gujarat, and India.
             </p>
 
             <div className="pt-6 border-t border-gold/15 grid grid-cols-2 gap-6 text-center sm:text-left">
               <div>
-                <span className="text-3xl font-serif-luxury font-bold text-gold block">350+</span>
-                <span className="text-xs text-champagne/60 tracking-widest uppercase font-semibold">ROYAL CELEBRATIONS</span>
+                <span className="text-3xl font-serif-luxury font-bold text-gold block">36+ 4K EDITS</span>
+                <span className="text-xs text-champagne/60 tracking-widest uppercase font-semibold">CURATED VIDEO PORTFOLIO</span>
               </div>
               <div>
                 <span className="text-3xl font-serif-luxury font-bold text-gold block">PAN INDIA</span>
-                <span className="text-xs text-champagne/60 tracking-widest uppercase font-semibold">ALL OVER INDIA COVERAGE</span>
+                <span className="text-xs text-champagne/60 tracking-widest uppercase font-semibold">DESTINATION &amp; REMOTE EDITING</span>
               </div>
             </div>
           </motion.div>

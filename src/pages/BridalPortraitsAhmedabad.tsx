@@ -20,8 +20,8 @@ export const BridalPortraitsAhmedabad: React.FC<PageProps> = ({ onBackToHome, on
       "name": "Luxury Bridal Photography & Portrait Sessions",
       "serviceType": "Bridal Photography",
       "provider": {
-        "@type": "PhotographyStudio",
-        "name": "KD Creations",
+        "@type": "LocalBusiness",
+        "name": "KD Creation Photography",
         "url": "https://www.kdcreations.in/"
       },
       "areaServed": "Ahmedabad, Gujarat",
@@ -81,7 +81,7 @@ export const BridalPortraitsAhmedabad: React.FC<PageProps> = ({ onBackToHome, on
 
           <div className="relative rounded-2xl overflow-hidden border border-gold/40 shadow-2xl">
             <img
-              src="assets/dhaval-sangeeta-outer-cover.jpg"
+              src="/assets/dhaval-sangeeta-outer-cover.jpg"
               alt="Luxury Bridal Portraits Ahmedabad - KD Creations"
               className="w-full h-[450px] object-cover"
             />

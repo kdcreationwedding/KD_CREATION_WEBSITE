@@ -1,6 +1,9 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { ArrowLeft, ArrowRight, Film, Sparkles, Phone, MessageCircle } from 'lucide-react';
 import { VideoEditingPortfolio } from '../components/portfolio/VideoEditingPortfolio';
+import { VIDEO_EDITING_PROJECTS } from '../config/videoEditingData';
+import { applyPageSeo } from '../utils/seoHead';
+import { trackWhatsAppClick, trackPhoneClick } from '../utils/analytics';
 
 interface VideoEditingPortfolioPageProps {
   onBackToHome: () => void;
@@ -13,12 +16,58 @@ export const VideoEditingPortfolioPage: React.FC<VideoEditingPortfolioPageProps>
   onPlayVideo,
   onOpenBooking,
 }) => {
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    // Inject VideoObject ItemList Schema for real R2 4K edits so Google Video Search indexes real assets
+    const featuredVideos = VIDEO_EDITING_PROJECTS.slice(0, 12).map((proj, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      item: {
+        '@type': 'VideoObject',
+        name: `${proj.title} — KD Creation Post-Production`,
+        description: proj.description,
+        thumbnailUrl: [`https://www.kdcreations.in${proj.thumbnail.startsWith('/') ? proj.thumbnail : `/${proj.thumbnail}`}`],
+        uploadDate: '2026-10-06T18:00:00+05:30',
+        contentUrl: proj.videoUrl,
+        publisher: {
+          '@type': 'Organization',
+          name: 'KD Creation Photography',
+          url: 'https://www.kdcreations.in/',
+        },
+      },
+    }));
+
+    return applyPageSeo({
+      title: 'Video Editing Portfolio | 36 Curated 4K Edits | KD Creation Studio',
+      description:
+        'Explore KD Creation Photography’s folder-wise video editing portfolio: AI storytelling, wedding highlights, portraits, pre-wedding songs, 9:16 Instagram reels, teasers, and luxury car delivery edits.',
+      canonicalPath: '/video-editing',
+      keywords:
+        'KD Creation Video Editing Portfolio, Wedding Video Editing Samples, 9:16 Instagram Reel Editing India, DaVinci Resolve Color Grading Portfolio Ahmedabad',
+      ogImage: '/assets/video-thumbnails/Highlight/Garba_Highlight.jpg',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Video Editing Services', path: '/video-editing-services-ahmedabad' },
+        { name: 'Video Editing Portfolio', path: '/video-editing' },
+      ],
+      schemaId: 'schema-video-editing-portfolio',
+      schema: {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: 'KD Creation 4K Video Editing Portfolio',
+        numberOfItems: VIDEO_EDITING_PROJECTS.length,
+        itemListElement: featuredVideos,
+      },
+    });
+  }, []);
+
   return (
     <div className="min-h-screen bg-[#33060D] text-[#F5F2EB] pt-24 pb-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb Navigation */}
-        <div className="flex items-center gap-2 text-xs font-mono text-gold mb-6">
+        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-mono text-gold mb-6">
           <button
             onClick={onBackToHome}
             className="hover:underline flex items-center gap-1.5 transition-colors cursor-pointer"
@@ -27,8 +76,12 @@ export const VideoEditingPortfolioPage: React.FC<VideoEditingPortfolioPageProps>
             <span>Back to Home</span>
           </button>
           <span className="text-gold/40">/</span>
-          <span className="text-[#F5F2EB]/90">Video Editing Portfolio</span>
-        </div>
+          <a href="/video-editing-services-ahmedabad" className="hover:underline text-gold/80">
+            Video Editing Services
+          </a>
+          <span className="text-gold/40">/</span>
+          <span className="text-[#F5F2EB]/90">Portfolio ({VIDEO_EDITING_PROJECTS.length} Edits)</span>
+        </nav>
 
         {/* Dedicated Page Luxury Hero Banner */}
         <div className="relative rounded-3xl bg-gradient-to-r from-[#240409] via-[#3B0811] to-[#240409] border border-gold/30 p-8 sm:p-12 mb-12 shadow-2xl overflow-hidden">
@@ -37,7 +90,7 @@ export const VideoEditingPortfolioPage: React.FC<VideoEditingPortfolioPageProps>
           <div className="relative z-10 max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-mono font-bold uppercase tracking-widest mb-4">
               <Film className="w-3.5 h-3.5 text-gold" />
-              <span>POST-PRODUCTION ATELIER • 36 MASTER 4K EDITS</span>
+              <span>POST-PRODUCTION ATELIER • {VIDEO_EDITING_PROJECTS.length} MASTER 4K EDITS</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif-luxury font-bold text-[#F5F2EB] leading-tight mb-4">
@@ -45,7 +98,7 @@ export const VideoEditingPortfolioPage: React.FC<VideoEditingPortfolioPageProps>
             </h1>
 
             <p className="text-sm sm:text-base text-[#F5F2EB]/80 leading-relaxed mb-6 max-w-2xl">
-              Explore our curated, folder-wise post-production showcase. From high-energy 9:16 viral reels to cinematic wedding highlights, teasers, and luxury automobile deliveries — color-graded in DaVinci Resolve Studio 19 and directed by Mr. Aniket Vaghela.
+              Explore our curated, folder-wise post-production showcase across 7 real categories. From high-energy 9:16 viral reels to cinematic wedding highlights, teasers, and luxury automobile deliveries — color-graded in DaVinci Resolve Studio 19 and directed by Mr. Aniket Vaghela.
             </p>
 
             <div className="flex flex-wrap items-center gap-3">
@@ -61,19 +114,19 @@ export const VideoEditingPortfolioPage: React.FC<VideoEditingPortfolioPageProps>
                 href="https://wa.me/919033032922?text=Hello%20KD%20Creation%2C%20I%20would%20like%20to%20inquire%20about%20video%20editing%20services."
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackWhatsAppClick('video_editing_portfolio')}
                 className="px-5 py-3 rounded-full bg-[#4A0E17]/80 border border-gold/40 text-gold font-bold text-xs uppercase tracking-widest hover:bg-gold hover:text-obsidian transition-all flex items-center gap-2"
               >
                 <MessageCircle className="w-3.5 h-3.5" />
                 <span>WhatsApp Editor</span>
               </a>
 
-              <button
-                onClick={onBackToHome}
-                className="px-5 py-3 rounded-full bg-black/40 border border-gold/20 text-[#F5F2EB]/80 font-bold text-xs uppercase tracking-widest hover:text-gold hover:border-gold/50 transition-all flex items-center gap-2"
+              <a
+                href="/video-editing-services-ahmedabad"
+                className="px-5 py-3 rounded-full bg-black/40 border border-gold/30 text-gold font-bold text-xs uppercase tracking-widest hover:border-gold transition-all flex items-center gap-2"
               >
-                <ArrowLeft className="w-3.5 h-3.5" />
-                <span>Main Website</span>
-              </button>
+                <span>Editing &amp; Grading Services →</span>
+              </a>
             </div>
           </div>
         </div>
@@ -91,7 +144,7 @@ export const VideoEditingPortfolioPage: React.FC<VideoEditingPortfolioPageProps>
             Have RAW Footage From Your Wedding Or Event?
           </h2>
           <p className="text-xs sm:text-sm text-[#F5F2EB]/70 max-w-xl mx-auto mb-6">
-            We turn your raw multi-camera footage into a world-class cinematic film with DCI-P3 color grading, dialogue audio cleanup, and licensed musical score.
+            We turn your raw multi-camera footage into a cinematic film with DCI-P3 color grading, dialogue audio cleanup, and synchronized music scoring — serving Ahmedabad, Gujarat, and remote clients across India.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <button
@@ -102,6 +155,7 @@ export const VideoEditingPortfolioPage: React.FC<VideoEditingPortfolioPageProps>
             </button>
             <a
               href="tel:+919033032922"
+              onClick={() => trackPhoneClick('video_editing_portfolio')}
               className="px-6 py-3.5 rounded-full bg-[#4A0E17] border border-gold/40 text-gold font-bold text-xs uppercase tracking-widest hover:bg-gold hover:text-obsidian transition-all flex items-center gap-2"
             >
               <Phone className="w-3.5 h-3.5" />

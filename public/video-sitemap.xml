@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://www.kdcreations.in/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/manvi-dharmik-cover.jpg</video:thumbnail_loc>
+      <video:title>Dharmik &amp; Manvi — Royal Wedding Film | KD Creation</video:title>
+      <video:description>Cinematic 4K wedding highlight film featuring traditional rituals, bridal portraits, and live celebration soundtracks by KD Creation Ahmedabad.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/3i1-aJcasSg</video:player_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/yash-kavya-cover.jpg</video:thumbnail_loc>
+      <video:title>Wedding Cinematography Showreel II | KD Creation</video:title>
+      <video:description>Multi-camera 4K wedding highlight reel showcasing candid storytelling, color grading, and reception moments by KD Creation.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/mJ49EXaTXO8</video:player_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/dhaval-sangeeta-outer-cover.jpg</video:thumbnail_loc>
+      <video:title>Cinematic Wedding Film III | KD Creation</video:title>
+      <video:description>Luxury wedding cinema film directed and edited in-house by KD Creation Studio, Bapunagar, Ahmedabad.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/x7782vFootg</video:player_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/kaushik-anjali-cover.jpg</video:thumbnail_loc>
+      <video:title>Pre-Wedding &amp; Wedding Film IV | KD Creation</video:title>
+      <video:description>Editorial pre-wedding and wedding film crafted with DaVinci Resolve color grading by KD Creation.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/DPSPFKgsDs4</video:player_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.kdcreations.in/video-editing</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/AI/AI_Hilight.jpg</video:thumbnail_loc>
+      <video:title>AI Hilight | KD Creation Video Editing Portfolio</video:title>
+      <video:description>AI Hilight — Official post-production cut curated under AI.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/AI/AI_Hilight.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/AI/AI_Kankotri_Lekhan.jpg</video:thumbnail_loc>
+      <video:title>AI Kankotri Lekhan | KD Creation Video Editing Portfolio</video:title>
+      <video:description>AI Kankotri Lekhan — Official post-production cut curated under AI.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/AI/AI_Kankotri_Lekhan.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/AI/AI_Kankotri_Lekhan.jpg</video:thumbnail_loc>
+      <video:title>AI Kankotri Lekhan | KD Creation Video Editing Portfolio</video:title>
+      <video:description>AI Kankotri Lekhan — Official post-production cut curated under AI.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/AI/AI_Kankotri_Lekhan.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/AI/Ai_Animation_Story_Reel.jpg</video:thumbnail_loc>
+      <video:title>Ai Animation Story Reel | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Ai Animation Story Reel — Official post-production cut curated under AI.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/AI/Ai_Animation_Story_Reel.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Highlight/Garba_Highlight.jpg</video:thumbnail_loc>
+      <video:title>Garba Highlight | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Garba Highlight — Official post-production cut curated under Highlight.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Highlight/Garba_Highlight.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Highlight/Haldi__Highlight.jpg</video:thumbnail_loc>
+      <video:title>Haldi  Highlight | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Haldi  Highlight — Official post-production cut curated under Highlight.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Highlight/Haldi__Highlight.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Highlight/SAMEDAY_DHAWAL__Highlight_AI_.jpg</video:thumbnail_loc>
+      <video:title>SAMEDAY DHAWAL  Highlight(AI) | KD Creation Video Editing Portfolio</video:title>
+      <video:description>SAMEDAY DHAWAL  Highlight(AI) — Official post-production cut curated under Highlight.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Highlight/SAMEDAY_DHAWAL__Highlight_AI_.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Highlight/Shivani_Bharvad_Highlight.jpg</video:thumbnail_loc>
+      <video:title>Shivani Bharvad Highlight | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Shivani Bharvad Highlight — Official post-production cut curated under Highlight.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Highlight/Shivani_Bharvad_Highlight.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Portraits/Couple_Portrait.jpg</video:thumbnail_loc>
+      <video:title>Couple Portrait | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Couple Portrait — Official post-production cut curated under Portraits.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Portraits/Couple_Portrait.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Portraits/PANKAJBHAI_Rec.jpg</video:thumbnail_loc>
+      <video:title>PANKAJBHAI Rec | KD Creation Video Editing Portfolio</video:title>
+      <video:description>PANKAJBHAI Rec — Official post-production cut curated under Portraits.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Portraits/PANKAJBHAI_Rec.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Portraits/Pre-Wedding_REEL.jpg</video:thumbnail_loc>
+      <video:title>Pre Wedding REEL | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Pre Wedding REEL — Official post-production cut curated under Portraits.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Portraits/Pre-Wedding_REEL.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Portraits/Sivani_Solo_Portrait.jpg</video:thumbnail_loc>
+      <video:title>Sivani Solo Portrait | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Sivani Solo Portrait — Official post-production cut curated under Portraits.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Portraits/Sivani_Solo_Portrait.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Pre-Wedding/PREWEDDING_SONG_Mahesh___Ila_.jpg</video:thumbnail_loc>
+      <video:title>PREWEDDING SONG(Mahesh &amp; Ila) | KD Creation Video Editing Portfolio</video:title>
+      <video:description>PREWEDDING SONG(Mahesh &amp; Ila) — Official post-production cut curated under Pre Wedding.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Pre-Wedding/PREWEDDING_SONG_Mahesh___Ila_.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Pre-Wedding/Pre-Wedding_Teaser___Song_Dhawal___Sangita_.jpg</video:thumbnail_loc>
+      <video:title>Pre Wedding Teaser + Song(Dhawal &amp; Sangita) | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Pre Wedding Teaser + Song(Dhawal &amp; Sangita) — Official post-production cut curated under Pre Wedding.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Pre-Wedding/Pre-Wedding_Teaser___Song_Dhawal___Sangita_.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/BADALBHAI_HALDI.jpg</video:thumbnail_loc>
+      <video:title>BADALBHAI HALDI | KD Creation Video Editing Portfolio</video:title>
+      <video:description>BADALBHAI HALDI — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/BADALBHAI_HALDI.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/BRIDE.jpg</video:thumbnail_loc>
+      <video:title>BRIDE | KD Creation Video Editing Portfolio</video:title>
+      <video:description>BRIDE — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/BRIDE.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/BRIDE_REEL_REEL.jpg</video:thumbnail_loc>
+      <video:title>BRIDE REEL REEL | KD Creation Video Editing Portfolio</video:title>
+      <video:description>BRIDE REEL REEL — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/BRIDE_REEL_REEL.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/Bride_REEL.jpg</video:thumbnail_loc>
+      <video:title>Bride REEL | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Bride REEL — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/Bride_REEL.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/Couple_REEL.jpg</video:thumbnail_loc>
+      <video:title>Couple REEL | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Couple REEL — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/Couple_REEL.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/GARBA.jpg</video:thumbnail_loc>
+      <video:title>GARBA | KD Creation Video Editing Portfolio</video:title>
+      <video:description>GARBA — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/GARBA.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/HALDI.jpg</video:thumbnail_loc>
+      <video:title>HALDI | KD Creation Video Editing Portfolio</video:title>
+      <video:description>HALDI — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/HALDI.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/HALDI_REEL_KD_CREATION.jpg</video:thumbnail_loc>
+      <video:title>HALDI REEL KD CREATION | KD Creation Video Editing Portfolio</video:title>
+      <video:description>HALDI REEL KD CREATION — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/HALDI_REEL_KD_CREATION.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/INTRO_VIDEO.jpg</video:thumbnail_loc>
+      <video:title>INTRO VIDEO | KD Creation Video Editing Portfolio</video:title>
+      <video:description>INTRO VIDEO — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/INTRO_VIDEO.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/MODEL_REEL_2.jpg</video:thumbnail_loc>
+      <video:title>MODEL REEL 2 | KD Creation Video Editing Portfolio</video:title>
+      <video:description>MODEL REEL 2 — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/MODEL_REEL_2.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/REEL_1.jpg</video:thumbnail_loc>
+      <video:title>REEL 1 | KD Creation Video Editing Portfolio</video:title>
+      <video:description>REEL 1 — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/REEL_1.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/Reel_3.jpg</video:thumbnail_loc>
+      <video:title>Reel 3 | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Reel 3 — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/Reel_3.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/SANGEET_REEL_KD_CREATION_FINAL_.jpg</video:thumbnail_loc>
+      <video:title>SANGEET REEL KD CREATION FINAL | KD Creation Video Editing Portfolio</video:title>
+      <video:description>SANGEET REEL KD CREATION FINAL — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/SANGEET_REEL_KD_CREATION_FINAL_.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/SAVE_THE_DATE_DHAWAL_KD_Creation.jpg</video:thumbnail_loc>
+      <video:title>SAVE THE DATE DHAWAL KD Creation | KD Creation Video Editing Portfolio</video:title>
+      <video:description>SAVE THE DATE DHAWAL KD Creation — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/SAVE_THE_DATE_DHAWAL_KD_Creation.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Reel/WEDDING_REEL_KD_CREATION.jpg</video:thumbnail_loc>
+      <video:title>WEDDING REEL KD CREATION | KD Creation Video Editing Portfolio</video:title>
+      <video:description>WEDDING REEL KD CREATION — Official post-production cut curated under Reel.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/WEDDING_REEL_KD_CREATION.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Teaser/Pre-Wedding_teaser.jpg</video:thumbnail_loc>
+      <video:title>Pre Wedding Teaser | KD Creation Video Editing Portfolio</video:title>
+      <video:description>Pre Wedding Teaser — Official post-production cut curated under Teaser.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Teaser/Pre-Wedding_teaser.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Teaser/TEASER_INSTA.jpg</video:thumbnail_loc>
+      <video:title>TEASER INSTA | KD Creation Video Editing Portfolio</video:title>
+      <video:description>TEASER INSTA — Official post-production cut curated under Teaser.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Teaser/TEASER_INSTA.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00001.jpg</video:thumbnail_loc>
+      <video:title>CAR DELIVERY00001 | KD Creation Video Editing Portfolio</video:title>
+      <video:description>CAR DELIVERY00001 — Official post-production cut curated under Vehicle Delivery.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Vehicle_Delivery/CAR_DELIVERY00001.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00002.jpg</video:thumbnail_loc>
+      <video:title>CAR DELIVERY00002 | KD Creation Video Editing Portfolio</video:title>
+      <video:description>CAR DELIVERY00002 — Official post-production cut curated under Vehicle Delivery.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Vehicle_Delivery/CAR_DELIVERY00002.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00003.jpg</video:thumbnail_loc>
+      <video:title>CAR DELIVERY00003 | KD Creation Video Editing Portfolio</video:title>
+      <video:description>CAR DELIVERY00003 — Official post-production cut curated under Vehicle Delivery.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Vehicle_Delivery/CAR_DELIVERY00003.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00004.jpg</video:thumbnail_loc>
+      <video:title>CAR DELIVERY00004 | KD Creation Video Editing Portfolio</video:title>
+      <video:description>CAR DELIVERY00004 — Official post-production cut curated under Vehicle Delivery.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Vehicle_Delivery/CAR_DELIVERY00004.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.kdcreations.in/assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00005.jpg</video:thumbnail_loc>
+      <video:title>CAR DELIVERY00005 | KD Creation Video Editing Portfolio</video:title>
+      <video:description>CAR DELIVERY00005 — Official post-production cut curated under Vehicle Delivery.</video:description>
+      <video:content_loc>https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Vehicle_Delivery/CAR_DELIVERY00005.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>

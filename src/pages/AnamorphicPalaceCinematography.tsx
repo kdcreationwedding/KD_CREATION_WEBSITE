@@ -19,23 +19,24 @@ export const AnamorphicPalaceCinematography: React.FC<PageProps> = ({ onBackToHo
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": ["PhotographyStudio", "LocalBusiness"],
+          "@type": ["LocalBusiness", "ProfessionalService"],
           "@id": "https://www.kdcreations.in/#studio",
-          "name": "KD Creations",
+          "name": "KD Creation Photography",
           "alternateName": [
             "KD Creation",
+            "KD Creations",
             "KD Creations Luxury Wedding Films",
             "KD Creations Ahmedabad"
           ],
           "url": "https://www.kdcreations.in/",
           "logo": "https://www.kdcreations.in/assets/kd-logo.jpg",
           "image": "https://www.kdcreations.in/assets/service-wedding-photography.jpg",
-          "description": "KD Creations is Ahmedabad's premier luxury wedding photography and 4K anamorphic cinematography studio, engineering bespoke cinematic visual heirlooms for royal destination palace weddings across Rajasthan, Gujarat, and worldwide.",
+          "description": "KD Creation Photography is an Ahmedabad-based luxury wedding photography and 4K anamorphic cinematography studio documenting royal destination palace weddings across Rajasthan, Gujarat, and India.",
           "telephone": "+919033032922",
-          "email": "contact@kdcreations.in",
-          "priceRange": "₹₹₹₹₹ (Bespoke Luxury Tier)",
+          "email": "kdcreationwedding@gmail.com",
+          "priceRange": "₹₹₹₹",
           "currenciesAccepted": "INR, USD, AED, GBP",
-          "paymentAccepted": "Bank Transfer, Wire Transfer",
+          "paymentAccepted": "Cash, Bank Transfer, Wire Transfer, UPI",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "Bapunagar",
@@ -53,10 +54,10 @@ export const AnamorphicPalaceCinematography: React.FC<PageProps> = ({ onBackToHo
             {
               "@type": "Person",
               "@id": "https://www.kdcreations.in/#mahesh-parmar",
-              "name": "Mahesh Parmar",
-              "jobTitle": "Founder & Creative Director",
+              "name": "Mr. Mahesh",
+              "jobTitle": "Founder of KD Group",
               "sameAs": [
-                "https://www.instagram.com/kdcreation.in",
+                "https://www.instagram.com/mr_mahesh_sir/",
                 "https://www.kdcreations.in/#founders"
               ]
             },
@@ -64,19 +65,26 @@ export const AnamorphicPalaceCinematography: React.FC<PageProps> = ({ onBackToHo
               "@type": "Person",
               "@id": "https://www.kdcreations.in/#harshad-chavda",
               "name": "Harshad Chavda",
-              "jobTitle": "Co-Founder & Technical Director",
+              "jobTitle": "Co-Founder & Master Cinematographer",
               "sameAs": [
-                "https://www.instagram.com/kdcreation.in",
+                "https://www.instagram.com/harshhhad.18/",
+                "https://www.kdcreations.in/#founders"
+              ]
+            },
+            {
+              "@type": "Person",
+              "@id": "https://www.kdcreations.in/#aniket-vaghela",
+              "name": "Aniket Vaghela",
+              "jobTitle": "Co-Founder & Post-Production Head",
+              "sameAs": [
+                "https://www.instagram.com/the.aniketvaghela/",
                 "https://www.kdcreations.in/#founders"
               ]
             }
           ],
           "sameAs": [
-            "https://www.instagram.com/kdcreation.in",
-            "https://www.youtube.com/@kdcreationwedding",
-            "https://www.facebook.com/kdcreation.in",
-            "https://www.wedmegood.com/profile/KD-Creation-Ahmedabad",
-            "https://www.weddingwire.in/wedding-photographers/kd-creation"
+            "https://www.instagram.com/kdcreation.in/",
+            "https://www.youtube.com/@kdcreationwedding"
           ]
         },
         {
@@ -251,7 +259,7 @@ export const AnamorphicPalaceCinematography: React.FC<PageProps> = ({ onBackToHo
         <section className="mb-20 rounded-2xl overflow-hidden border border-gold/40 bg-black/60 shadow-2xl relative">
           <div className="aspect-w-16 aspect-h-9 w-full relative">
             <img
-              src="assets/dhaval-sangeeta-outer-cover.jpg"
+              src="/assets/dhaval-sangeeta-outer-cover.jpg"
               alt="4K Anamorphic Wedding Film Lake Pichola Palace - KD Creations"
               className="w-full h-[480px] object-cover filter brightness-90"
             />

@@ -1,5 +1,7 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { ArrowRight, CheckCircle2, Shield, Phone, Sparkles, Calendar, Clock, Lock } from "lucide-react";
+import { applyPageSeo } from "../utils/seoHead";
+import { trackWhatsAppClick } from "../utils/analytics";
 
 interface PageProps {
   onBackToHome: () => void;
@@ -7,6 +9,39 @@ interface PageProps {
 }
 
 export const WeddingPhotographyCostAhmedabad: React.FC<PageProps> = ({ onBackToHome, onOpenBooking }) => {
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return applyPageSeo({
+      title: 'Wedding Photography & Cinematography Packages Ahmedabad | KD Creation',
+      description:
+        'Explore custom wedding photography, candid stills, 4K cinema films, pre-wedding & destination wedding packages in Ahmedabad, Gujarat & India from KD Creation.',
+      canonicalPath: '/wedding-photography-cost-ahmedabad',
+      keywords:
+        'Wedding Photography Cost Ahmedabad, Wedding Photography Packages Ahmedabad, Pre Wedding Package Gujarat, Destination Wedding Photographer Price KD Creation',
+      ogImage: '/assets/kd-logo.jpg',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Wedding Photography Packages', path: '/wedding-photography-cost-ahmedabad' },
+      ],
+      schemaId: 'schema-wedding-cost',
+      schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'Bespoke Wedding Photography & Cinematography Commissions',
+        serviceType: 'Wedding Photography and Videography Packages',
+        provider: {
+          '@type': 'LocalBusiness',
+          name: 'KD Creation Photography',
+          url: 'https://www.kdcreations.in/',
+          telephone: '+91-9033032922',
+        },
+        areaServed: ['Ahmedabad', 'Gujarat', 'India'],
+        description:
+          'Tailored wedding photography, candid stills, 4K cinema films, drone coverage, and heirloom album packages built around your ceremony calendar.',
+      },
+    });
+  }, []);
+
   return (
     <div className="min-h-screen bg-[#33060D] text-[#F5F2EB] pt-24 pb-20">
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
@@ -15,19 +50,19 @@ export const WeddingPhotographyCostAhmedabad: React.FC<PageProps> = ({ onBackToH
         <div className="flex items-center gap-2 text-xs font-mono text-gold mb-8">
           <button onClick={onBackToHome} className="hover:underline">Home</button>
           <span>/</span>
-          <span className="text-white">Bespoke Commissions & Investment</span>
+          <span className="text-white">Wedding Photography Packages & Proposals</span>
         </div>
 
         {/* Hero Section */}
         <div className="max-w-4xl mx-auto text-center mb-16">
           <span className="px-4 py-1.5 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-mono font-bold uppercase tracking-widest inline-block mb-4">
-            Bespoke Commissions • By Private Consultation Only
+            Bespoke Wedding Proposals • Ahmedabad, Gujarat & India
           </span>
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif-luxury font-bold leading-tight mb-6">
-            Bespoke Wedding Commissions in <span className="text-gold-gradient italic font-normal">Ahmedabad & Beyond</span>
+            Wedding Photography & Cinematography <span className="text-gold-gradient italic font-normal">Packages in Ahmedabad</span>
           </h1>
           <p className="text-base sm:text-lg text-[#F5F2EB]/80 leading-relaxed max-w-3xl mx-auto mb-8">
-            Because every royal celebration is an unrepeatable visual legacy, KD Creation does not provide standardized, off-the-shelf pricing. We accept strictly 18 exclusive weddings per calendar year to dedicate hundreds of production hours to each couple.
+            Every celebration has a unique ritual calendar, guest scale, and destination footprint. KD Creation prepares custom proposals covering candid photography, traditional coverage, 4K cinema films, drone units, and heirloom photobooks tailored around your exact dates.
           </p>
           <div className="flex justify-center flex-wrap gap-4">
             <button
@@ -38,9 +73,10 @@ export const WeddingPhotographyCostAhmedabad: React.FC<PageProps> = ({ onBackToH
               <ArrowRight className="w-4 h-4" />
             </button>
             <a
-              href="https://wa.me/919033032922?text=Hi%20KD%20Creation,%20I%20would%20like%20to%20inquire%20about%20availability%20and%20request%20a%20private%20bespoke%20proposal%20for%20our%20wedding."
+              href="https://wa.me/919033032922?text=Hi%20KD%20Creation,%20I%20would%20like%20to%20inquire%20about%20wedding%20photography%20and%20videography%20packages."
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick('packages_cost_page')}
               className="px-8 py-4 rounded-xl bg-[#4A0E17] border border-gold/40 text-gold font-bold text-sm uppercase tracking-wider hover:bg-gold hover:text-obsidian transition-all flex items-center gap-2"
             >
               <Phone className="w-4 h-4" />
@@ -161,11 +197,18 @@ export const WeddingPhotographyCostAhmedabad: React.FC<PageProps> = ({ onBackToH
               Why We Never Publish Standard Rate Cards
             </h2>
             <p className="text-sm text-[#F5F2EB]/80 leading-relaxed mb-6">
-              True luxury cannot be mass-produced. Your wedding vision depends on multi-generational family dynamics, venue architecture, and ritual timings. By tailoring every proposal individually, we guarantee that your visual legacy receives uncompromised attention from our founders rather than outsourced sub-contractors.
+              Your wedding coverage depends on multi-day ritual timings, guest count, venue architecture, and editing requirements. Preparing a tailored quotation after understanding your dates ensures transparent deliverables led by our Bapunagar, Ahmedabad studio team.
             </p>
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gold/10 border border-gold/30 text-xs font-mono text-gold">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gold/10 border border-gold/30 text-xs font-mono text-gold mb-6">
               <Clock className="w-4 h-4" />
-              <span>Strictly Limited to 18 Commissions Per Wedding Season</span>
+              <span>Founder-Led Production • Custom Ritual Proposals</span>
+            </div>
+            <div className="flex flex-wrap justify-center gap-4 text-xs font-mono">
+              <a href="/wedding-photographer-ahmedabad" className="text-gold hover:underline">Wedding Photography Ahmedabad</a>
+              <span className="text-gold/30">•</span>
+              <a href="/wedding-videographer-ahmedabad" className="text-gold hover:underline">Wedding Videography & Films</a>
+              <span className="text-gold/30">•</span>
+              <a href="/video-editing-services-ahmedabad" className="text-gold hover:underline">Video Editing Services</a>
             </div>
           </div>
         </div>

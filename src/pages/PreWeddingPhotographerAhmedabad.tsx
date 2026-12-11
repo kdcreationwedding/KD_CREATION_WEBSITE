@@ -1,5 +1,7 @@
-import React from 'react';
-import { ArrowRight, Star, MapPin, Camera, Phone, Sparkles } from 'lucide-react';
+import React, { useEffect } from 'react';
+import { ArrowRight, Phone } from 'lucide-react';
+import { applyPageSeo } from '../utils/seoHead';
+import { trackWhatsAppClick } from '../utils/analytics';
 
 interface PageProps {
   onBackToHome: () => void;
@@ -7,6 +9,39 @@ interface PageProps {
 }
 
 export const PreWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToHome, onOpenBooking }) => {
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return applyPageSeo({
+      title: 'Pre-Wedding Photography & Concept Films Ahmedabad | KD Creation',
+      description:
+        'Editorial pre-wedding photography and 4K concept couple films in Ahmedabad & Gujarat by KD Creation — Polo Forest, Adalaj Stepwell, Kutch & luxury resorts.',
+      canonicalPath: '/pre-wedding-photographer-ahmedabad',
+      keywords:
+        'Pre Wedding Photographer Ahmedabad, Pre Wedding Photography Ahmedabad, Pre Wedding Films Gujarat, Couple Photoshoot Ahmedabad, KD Creation',
+      ogImage: '/assets/service-prewedding-rakhi.jpg',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Pre-Wedding Photographer Ahmedabad', path: '/pre-wedding-photographer-ahmedabad' },
+      ],
+      schemaId: 'schema-pre-wedding',
+      schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'Pre-Wedding Photography & 4K Couple Films',
+        serviceType: 'Pre-Wedding Photography and Videography',
+        provider: {
+          '@type': 'LocalBusiness',
+          name: 'KD Creation Photography',
+          url: 'https://www.kdcreations.in/',
+          telephone: '+91-9033032922',
+        },
+        areaServed: ['Ahmedabad', 'Gujarat', 'Rajasthan', 'India'],
+        description:
+          'Concept pre-wedding photography, wardrobe coordination, and 4K couple teaser films by KD Creation.',
+      },
+    });
+  }, []);
+
   return (
     <div className="min-h-screen bg-[#33060D] text-[#F5F2EB] pt-24 pb-20">
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
@@ -25,10 +60,10 @@ export const PreWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToH
               Concept Love Story Films & Editorial Photoshoots
             </span>
             <h1 className="text-4xl sm:text-6xl font-serif-luxury font-bold leading-tight mb-6">
-              Best Pre Wedding Photographer in <span className="text-gold-gradient italic font-normal">Ahmedabad</span>
+              Pre-Wedding Photography & Films in <span className="text-gold-gradient italic font-normal">Ahmedabad & Gujarat</span>
             </h1>
             <p className="text-base sm:text-lg text-[#F5F2EB]/80 leading-relaxed mb-8">
-              Capture your unique love story before the wedding day. KD Creation creates editorial pre-wedding photoshoots and 4K concept teaser films at iconic heritage stepwells, royal palaces, desert dunes, and luxury resorts across Gujarat.
+              Capture your story before the wedding celebrations begin. KD Creation directs editorial pre-wedding photoshoots and 4K concept teaser films at iconic heritage stepwells, royal palaces, desert dunes, and luxury resorts across Gujarat and India.
             </p>
             <div className="flex flex-wrap gap-4">
               <button
@@ -39,9 +74,10 @@ export const PreWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToH
                 <ArrowRight className="w-4 h-4" />
               </button>
               <a
-                href="https://wa.me/919033032922?text=Hi%20KD%20Creation,%20I%20am%20interested%20in%20a%20pre-wedding%20shoot%20in%20Ahmedabad."
+                href="https://wa.me/919033032922?text=Hi%20KD%20Creation,%20I%20am%20interested%20in%20a%20pre-wedding%20shoot."
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackWhatsAppClick('pre_wedding_page')}
                 className="px-8 py-4 rounded-xl bg-[#4A0E17] border border-gold/40 text-gold font-bold text-sm uppercase tracking-wider hover:bg-gold hover:text-obsidian transition-all flex items-center gap-2"
               >
                 <Phone className="w-4 h-4" />
@@ -52,7 +88,7 @@ export const PreWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToH
 
           <div className="relative rounded-2xl overflow-hidden border border-gold/40 shadow-2xl">
             <img
-              src="assets/service-prewedding-rakhi.jpg"
+              src="/assets/service-prewedding-rakhi.jpg"
               alt="Pre Wedding Shoot in Ahmedabad Gujarat - KD Creation"
               className="w-full h-[450px] object-cover"
             />
@@ -61,12 +97,12 @@ export const PreWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToH
         </div>
 
         {/* Top Locations Guide */}
-        <div className="bg-[#3B0811] border border-gold/30 rounded-2xl p-8 sm:p-12 mb-20">
+        <div className="bg-[#3B0811] border border-gold/30 rounded-2xl p-8 sm:p-12 mb-16">
           <h2 className="text-2xl sm:text-4xl font-serif-luxury font-bold text-gold mb-8 text-center uppercase">
             Top Pre-Wedding Shoot Locations in Gujarat
           </h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
             <div className="p-6 rounded-xl bg-[#240409] border border-gold/20">
               <h3 className="font-bold text-gold text-lg mb-2">1. Polo Forest, Vijaynagar</h3>
               <p className="text-xs text-[#F5F2EB]/70 leading-relaxed">
@@ -76,15 +112,24 @@ export const PreWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToH
             <div className="p-6 rounded-xl bg-[#240409] border border-gold/20">
               <h3 className="font-bold text-gold text-lg mb-2">2. Adalaj Stepwell, Gandhinagar</h3>
               <p className="text-xs text-[#F5F2EB]/70 leading-relaxed">
-                15th-century Indo-Islamic Solanki architecture with intricate carved pillars & depth.
+                15th-century Solanki architecture with intricate carved pillars & depth.
               </p>
             </div>
             <div className="p-6 rounded-xl bg-[#240409] border border-gold/20">
-              <h3 className="font-bold text-gold text-lg mb-2">3. Little Rann of Kutch</h3>
+              <h3 className="font-bold text-gold text-lg mb-2">3. Little Rann & White Desert</h3>
               <p className="text-xs text-[#F5F2EB]/70 leading-relaxed">
-                Exotic white salt desert dunes for editorial fashion-style couple portraits.
+                Expansive desert dunes and open horizon lines for editorial couple portraits.
               </p>
             </div>
+          </div>
+
+          <div className="flex flex-wrap justify-center gap-4">
+            <a href="/blog/pre-wedding-shoot-locations-gujarat" className="px-6 py-3 rounded-xl border border-gold/40 text-gold text-xs font-mono uppercase hover:bg-gold hover:text-obsidian transition-colors">
+              Read Top 10 Gujarat Shoot Locations Guide
+            </a>
+            <a href="/wedding-photographer-ahmedabad" className="px-6 py-3 rounded-xl border border-gold/40 text-gold text-xs font-mono uppercase hover:bg-gold hover:text-obsidian transition-colors">
+              Wedding Photography Ahmedabad
+            </a>
           </div>
         </div>
 
@@ -92,3 +137,4 @@ export const PreWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToH
     </div>
   );
 };
+

@@ -59,7 +59,7 @@ export const InstagramFeed: React.FC = () => {
             <a
               href={profileUrl}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               className="inline-flex items-center gap-2.5 text-xs tracking-widest font-bold text-obsidian bg-gold-gradient px-7 py-3.5 rounded-full shadow-2xl hover:brightness-110 transition-all"
               data-cursor="INSTA"
             >
@@ -87,11 +87,11 @@ export const InstagramFeed: React.FC = () => {
                     kdcreation.in
                   </span>
                   <span className="text-[9px] bg-gold/15 text-gold font-bold px-2 py-0.5 rounded-full border border-gold/30">
-                    VERIFIED CREATOR
+                    OFFICIAL STUDIO ACCOUNT
                   </span>
                 </div>
                 <span className="text-[11px] text-[#F5F2EB]/70 block font-medium">
-                  Wedding Photography • Cinematography • Films • Reels
+                  Wedding Photography • Cinematography • Video Production • Editing
                 </span>
               </div>
             </div>
@@ -99,7 +99,7 @@ export const InstagramFeed: React.FC = () => {
             <a
               href={profileUrl}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               className="hidden sm:inline-flex items-center gap-2 text-xs text-gold font-bold bg-gold/10 hover:bg-gold/20 px-4 py-2 rounded-full border border-gold/30 transition-all"
             >
               <Instagram className="w-3.5 h-3.5" />
@@ -129,7 +129,7 @@ export const InstagramFeed: React.FC = () => {
             <a
               href={profileUrl}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               className="inline-flex items-center gap-2 text-xs tracking-widest font-extrabold text-obsidian bg-gold-gradient px-6 py-2.5 rounded-full shadow-lg hover:brightness-110 transition-all"
             >
               <span>EXPLORE ALL POSTS ON INSTAGRAM</span>

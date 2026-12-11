@@ -76,8 +76,8 @@ export const AnamorphicWeddingVideographyCostGujarat: React.FC<PageProps> = ({ o
           "contentUrl": "https://www.youtube.com/watch?v=3i1-aJcasSg",
           "embedUrl": "https://www.youtube.com/embed/3i1-aJcasSg",
           "publisher": {
-            "@type": "PhotographyStudio",
-            "name": "KD Creations",
+            "@type": "LocalBusiness",
+            "name": "KD Creation Photography",
             "url": "https://www.kdcreations.in/"
           },
           "hasPart": [

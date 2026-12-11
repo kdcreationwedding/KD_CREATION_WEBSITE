@@ -1,5 +1,7 @@
-import React from "react";
-import { ArrowRight, MapPin, Calendar, Star, Camera, Phone, CheckCircle2, Compass, Sparkles } from "lucide-react";
+import React, { useEffect } from "react";
+import { ArrowRight, Phone, CheckCircle2, Sparkles } from "lucide-react";
+import { applyPageSeo } from "../utils/seoHead";
+import { trackWhatsAppClick } from "../utils/analytics";
 
 interface PageProps {
   onBackToHome: () => void;
@@ -7,6 +9,46 @@ interface PageProps {
 }
 
 export const BlogPreWeddingLocationsGujarat: React.FC<PageProps> = ({ onBackToHome, onOpenBooking }) => {
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return applyPageSeo({
+      title: 'Top Pre-Wedding Shoot Locations in Gujarat & Ahmedabad | KD Creation',
+      description:
+        'Explore top pre-wedding shoot locations in Gujarat including Adalaj Stepwell, Glade One Resort, Modhera Sun Temple, White Rann of Kutch, Polo Forest, and Champaner-Pavagadh with KD Creation.',
+      canonicalPath: '/blog/pre-wedding-shoot-locations-gujarat',
+      keywords:
+        'Pre Wedding Shoot Locations Gujarat, Best Pre Wedding Places Ahmedabad, Adalaj Stepwell Shoot, Polo Forest Pre Wedding, KD Creation Blog',
+      ogImage: '/assets/service-prewedding-rakhi.jpg',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Journal & Guides', path: '/blog' },
+        { name: 'Pre-Wedding Locations Gujarat', path: '/blog/pre-wedding-shoot-locations-gujarat' },
+      ],
+      schemaId: 'schema-blog-prewedding-locations',
+      schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: 'Pre-Wedding Shoot Locations in Gujarat & Ahmedabad',
+        description:
+          'A golden-hour, lighting, and location planning guide covering top heritage stepwells, resorts, forest ruins, and desert dunes across Gujarat.',
+        image: 'https://www.kdcreations.in/assets/service-prewedding-rakhi.jpg',
+        author: {
+          '@type': 'Organization',
+          name: 'KD Creation Photography',
+          url: 'https://www.kdcreations.in/',
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: 'KD Creation Photography',
+          logo: {
+            '@type': 'ImageObject',
+            url: 'https://www.kdcreations.in/assets/kd-logo.jpg',
+          },
+        },
+      },
+    });
+  }, []);
+
   return (
     <div className="min-h-screen bg-[#33060D] text-[#F5F2EB] pt-24 pb-20">
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
@@ -15,7 +57,7 @@ export const BlogPreWeddingLocationsGujarat: React.FC<PageProps> = ({ onBackToHo
         <div className="flex items-center gap-2 text-xs font-mono text-gold mb-8">
           <button onClick={onBackToHome} className="hover:underline">Home</button>
           <span>/</span>
-          <span>Editorial Guides</span>
+          <a href="/blog" className="hover:underline">Journal</a>
           <span>/</span>
           <span className="text-white">Pre-Wedding Shoot Locations in Gujarat</span>
         </div>
@@ -26,10 +68,10 @@ export const BlogPreWeddingLocationsGujarat: React.FC<PageProps> = ({ onBackToHo
             Curated Architectural Guide
           </span>
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif-luxury font-bold leading-tight mb-6">
-            Top 10 Luxury Pre-Wedding Shoot Locations in <span className="text-gold-gradient italic font-normal">Gujarat</span>
+            Luxury Pre-Wedding Shoot Locations in <span className="text-gold-gradient italic font-normal">Gujarat</span>
           </h1>
           <p className="text-base sm:text-lg text-[#F5F2EB]/80 leading-relaxed max-w-3xl mx-auto mb-8">
-            The top luxury pre-wedding shoot locations in Gujarat include Adalaj Stepwell (Gandhinagar), Glade One Luxury Resort (Sanand), Modhera Sun Temple, White Rann of Kutch, and Polo Forest. KD Creation provides cinema-grade 4K anamorphic pre-wedding shoots with styling coordination and heritage lighting logistics across Gujarat.
+            Top pre-wedding shoot locations in Gujarat include Adalaj Stepwell (Gandhinagar), Glade One Resort (Sanand), Modhera Sun Temple, White Rann of Kutch, Polo Forest, and Champaner-Pavagadh. KD Creation provides 4K pre-wedding photography and films with styling coordination across Gujarat.
           </p>
           <div className="flex justify-center flex-wrap gap-4">
             <button
@@ -40,9 +82,10 @@ export const BlogPreWeddingLocationsGujarat: React.FC<PageProps> = ({ onBackToHo
               <ArrowRight className="w-4 h-4" />
             </button>
             <a
-              href="https://wa.me/919033032922?text=Hi%20KD%20Creation,%20I%20want%20to%20plan%20a%20luxury%20pre-wedding%20shoot%20in%20Gujarat."
+              href="https://wa.me/919033032922?text=Hi%20KD%20Creation,%20I%20want%20to%20plan%20a%20pre-wedding%20shoot%20in%20Gujarat."
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick('blog_prewedding_locations')}
               className="px-8 py-4 rounded-xl bg-[#4A0E17] border border-gold/40 text-gold font-bold text-sm uppercase tracking-wider hover:bg-gold hover:text-obsidian transition-all flex items-center gap-2"
             >
               <Phone className="w-4 h-4" />
@@ -128,25 +171,32 @@ export const BlogPreWeddingLocationsGujarat: React.FC<PageProps> = ({ onBackToHo
             The KD Creation Pre-Wedding Production Pipeline
           </h2>
           <p className="text-sm text-[#F5F2EB]/80 leading-relaxed mb-6">
-            Every pre-wedding project is directed personally by Mahesh Parmar and Harshad Chavda. We handle mood-boarding, color-palette styling harmony with designer wardrobes, wireless portable strobe lighting, and cinema anamorphic glass to produce visuals worthy of international editorial magazines.
+            Every pre-wedding project is directed by our studio founders Mr. Mahesh, Harshad Chavda, and Aniket Vaghela. We coordinate mood-boarding, wardrobe palette harmony, portable strobe lighting, and 4K post-production color grading.
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-gold font-mono">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-gold font-mono mb-6">
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400" />
               <span>Full 4K Anamorphic 2.39:1 Cinema Master File</span>
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-              <span>60-Second Viral Instagram Teaser Reel (Delivered in 5 Days)</span>
+              <span>60-Second Vertical Instagram Teaser Reel</span>
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-              <span>50 High-Res Retouched Editorial Stills</span>
+              <span>High-Res Retouched Editorial Stills</span>
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-              <span>Private Drone & Architectural Location Permits Support</span>
+              <span>Location Timing & Travel Logistics Planning</span>
             </div>
+          </div>
+          <div className="flex flex-wrap gap-4 text-xs font-mono">
+            <a href="/pre-wedding-photographer-ahmedabad" className="text-gold hover:underline">Pre-Wedding Photography Ahmedabad</a>
+            <span className="text-gold/30">•</span>
+            <a href="/wedding-photographer-ahmedabad" className="text-gold hover:underline">Wedding Photography Ahmedabad</a>
+            <span className="text-gold/30">•</span>
+            <a href="/video-editing" className="text-gold hover:underline">Watch 4K Video Portfolio</a>
           </div>
         </div>
 

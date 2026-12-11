@@ -32,7 +32,7 @@ export const RealWeddingBelvedereCaseStudy: React.FC<PageProps> = ({ onBackToHom
             "url": "https://www.kdcreations.in/"
           },
           "publisher": {
-            "@type": "PhotographyStudio",
+            "@type": "LocalBusiness",
             "name": "KD Creation",
             "url": "https://www.kdcreations.in/",
             "logo": {
@@ -58,7 +58,7 @@ export const RealWeddingBelvedereCaseStudy: React.FC<PageProps> = ({ onBackToHom
             }
           },
           "organizer": {
-            "@type": "PhotographyStudio",
+            "@type": "LocalBusiness",
             "name": "KD Creation",
             "url": "https://www.kdcreations.in/"
           }
@@ -144,7 +144,7 @@ export const RealWeddingBelvedereCaseStudy: React.FC<PageProps> = ({ onBackToHom
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div className="rounded-2xl overflow-hidden border border-gold/30 shadow-2xl">
               <img
-                src="assets/service-wedding-photography.jpg"
+                src="/assets/service-wedding-photography.jpg"
                 alt="Sunrise Bridal Couture Session at The Belvedere Club Ahmedabad - KD Creation"
                 className="w-full h-[400px] object-cover"
               />
@@ -179,7 +179,7 @@ export const RealWeddingBelvedereCaseStudy: React.FC<PageProps> = ({ onBackToHom
             </div>
             <div className="order-1 lg:order-2 rounded-2xl overflow-hidden border border-gold/30 shadow-2xl">
               <img
-                src="assets/service-candid-photography.jpg"
+                src="/assets/service-candid-photography.jpg"
                 alt="Varghodo High-Energy Procession at The Belvedere Club Ahmedabad - KD Creation"
                 className="w-full h-[400px] object-cover"
               />
@@ -190,7 +190,7 @@ export const RealWeddingBelvedereCaseStudy: React.FC<PageProps> = ({ onBackToHom
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div className="rounded-2xl overflow-hidden border border-gold/30 shadow-2xl">
               <img
-                src="assets/service-destination-weddings.jpg"
+                src="/assets/service-destination-weddings.jpg"
                 alt="Twilight Vedic Pheras Under the Open Sky at The Belvedere Club Ahmedabad - KD Creation"
                 className="w-full h-[400px] object-cover"
               />

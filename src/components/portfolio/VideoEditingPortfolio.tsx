@@ -435,7 +435,7 @@ export const VideoEditingPortfolio: React.FC<VideoEditingPortfolioProps> = ({
           <div className="pt-6 border-t border-gold/20 flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-4">
               <img
-                src="assets/aniket-vaghela.jpg"
+                src="/assets/aniket-vaghela.jpg"
                 alt="Mr. Aniket Vaghela - Head of Post-Production"
                 className="w-14 h-14 rounded-2xl object-cover border border-gold/40 shadow-lg"
               />

@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { ArrowRight, BookOpen, ShieldCheck, Award, Phone } from 'lucide-react';
+import { applyPageSeo } from '../utils/seoHead';
 
 interface PageProps {
   onBackToHome: () => void;
@@ -9,27 +10,35 @@ interface PageProps {
 export const LuxuryWeddingAlbums: React.FC<PageProps> = ({ onBackToHome, onOpenBooking }) => {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    document.title = "Italian Leather Wedding Albums & Prints | KD Creations";
-
-    const schemaScript = document.createElement('script');
-    schemaScript.type = 'application/ld+json';
-    schemaScript.id = 'schema-wedding-albums';
-    schemaScript.text = JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Hand-Bound Italian Leather Flush-Mount Heirloom Wedding Albums",
-      "brand": {
-        "@type": "Brand",
-        "name": "KD Creations"
+    return applyPageSeo({
+      title: 'Wedding Album Designing & Heirloom Photobooks | KD Creation',
+      description:
+        'Custom editorial wedding album designing, flush-mount Italian leather photobooks, and QR-enabled digital wedding albums in Ahmedabad, Gujarat & India by KD Creation.',
+      canonicalPath: '/luxury-wedding-albums',
+      keywords:
+        'Wedding Album Designing Ahmedabad, Luxury Wedding Photobooks Gujarat, Heirloom Wedding Albums KD Creation, Flush Mount Wedding Album India',
+      ogImage: '/assets/vishwa-dhawal-g2.jpg',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Wedding Albums', path: '/luxury-wedding-albums' },
+      ],
+      schemaId: 'schema-wedding-albums',
+      schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'Custom Wedding Album Designing & Luxury Flush-Mount Photobooks',
+        serviceType: 'Wedding Album Designing and Print Finishing',
+        provider: {
+          '@type': 'LocalBusiness',
+          name: 'KD Creation Photography',
+          url: 'https://www.kdcreations.in/',
+          telephone: '+91-9033032922',
+        },
+        areaServed: ['Ahmedabad', 'Gujarat', 'India'],
+        description:
+          'Bespoke lay-flat flush-mount wedding albums, editorial layout design, and QR-linked digital heirloom photobooks crafted by KD Creation.',
       },
-      "description": "Custom hand-bound Italian leather flush-mount wedding albums printed on 100% cotton-rag archival paper with 200-year colorfast pigment inks."
     });
-    document.head.appendChild(schemaScript);
-
-    return () => {
-      const existingScript = document.getElementById('schema-wedding-albums');
-      if (existingScript) document.head.removeChild(existingScript);
-    };
   }, []);
 
   return (
@@ -78,7 +87,7 @@ export const LuxuryWeddingAlbums: React.FC<PageProps> = ({ onBackToHome, onOpenB
 
           <div className="relative rounded-2xl overflow-hidden border border-gold/40 shadow-2xl">
             <img
-              src="assets/vishwa-dhawal-g2.jpg"
+              src="/assets/vishwa-dhawal-g2.jpg"
               alt="Italian Leather Wedding Albums - KD Creations"
               className="w-full h-[450px] object-cover"
             />

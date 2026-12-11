@@ -1,12 +1,10 @@
-# KD CREATION Official Robots.txt
 User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /?admin=true
+Disallow: /api/
 
-User-agent: Googlebot-Image
-Allow: /assets/
-Allow: /public/
-
-# Sitemap Location for Googlebot and Bingbot
+# Primary Brand & Service Sitemaps
 Sitemap: https://www.kdcreations.in/sitemap.xml
+Sitemap: https://www.kdcreations.in/video-sitemap.xml
+Sitemap: https://www.kdcreations.in/image-sitemap.xml

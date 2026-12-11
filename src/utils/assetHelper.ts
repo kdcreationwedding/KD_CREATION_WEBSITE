@@ -14,9 +14,8 @@ export const getAssetUrl = (path: string): string => {
     return path;
   }
   const cleanPath = path.replace(/^(\.|\/)+/, '').replace(/^WEBSITE\//, '');
-  const base = (import.meta.env.BASE_URL || '/').endsWith('/')
-    ? (import.meta.env.BASE_URL || '/')
-    : `${import.meta.env.BASE_URL}/`;
+  const rawBase = import.meta.env.BASE_URL && import.meta.env.BASE_URL !== './' ? import.meta.env.BASE_URL : '/';
+  const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
   return `${base}${cleanPath}`;
 };
 

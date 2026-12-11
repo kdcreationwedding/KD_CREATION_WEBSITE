@@ -22,6 +22,8 @@ import { apiClient } from './services/apiClient';
 import { DigitalAlbum } from './types/album';
 import { albumService, decodeAlbumFromUrl } from './services/albumService';
 import { SITE_CONFIG } from './config/siteConfig';
+import { applyPageSeo } from './utils/seoHead';
+import { SEO_SERVICE_PAGES } from './config/seoServicePages';
 
 // Lazy-loaded Album Components for Instant Mobile Loading
 const DigitalAlbumsShowcase = lazy(() => import('./components/albums/DigitalAlbumsShowcase').then(m => ({ default: m.DigitalAlbumsShowcase })));
@@ -29,11 +31,10 @@ const DigitalAlbumViewerModal = lazy(() => import('./components/albums/DigitalAl
 const QrCodeModal = lazy(() => import('./components/albums/QrCodeModal').then(m => ({ default: m.QrCodeModal })));
 
 // Lazy-loaded Dedicated SEO Landing Pages for Sub-Second Initial Page Paint
+const ServiceLandingPage = lazy(() => import('./components/seo/ServiceLandingPage').then(m => ({ default: m.ServiceLandingPage })));
 const WeddingPhotographerAhmedabad = lazy(() => import('./pages/WeddingPhotographerAhmedabad').then(m => ({ default: m.WeddingPhotographerAhmedabad })));
 const PreWeddingPhotographerAhmedabad = lazy(() => import('./pages/PreWeddingPhotographerAhmedabad').then(m => ({ default: m.PreWeddingPhotographerAhmedabad })));
 const WeddingVideographerAhmedabad = lazy(() => import('./pages/WeddingVideographerAhmedabad').then(m => ({ default: m.WeddingVideographerAhmedabad })));
-const DestinationWeddingGujarat = lazy(() => import('./pages/DestinationWeddingGujarat').then(m => ({ default: m.DestinationWeddingGujarat })));
-const CandidWeddingPhotographerAhmedabad = lazy(() => import('./pages/CandidWeddingPhotographerAhmedabad').then(m => ({ default: m.CandidWeddingPhotographerAhmedabad })));
 const WeddingPhotographyCostAhmedabad = lazy(() => import('./pages/WeddingPhotographyCostAhmedabad').then(m => ({ default: m.WeddingPhotographyCostAhmedabad })));
 const VenueBelvedereClub = lazy(() => import('./pages/VenueBelvedereClub').then(m => ({ default: m.VenueBelvedereClub })));
 const VenueTajSkyline = lazy(() => import('./pages/VenueTajSkyline').then(m => ({ default: m.VenueTajSkyline })));
@@ -75,17 +76,44 @@ export const App: React.FC = () => {
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
 
-  // Synchronize dynamic Canonical tag on client-side navigation
+  // Synchronize Homepage / About / Contact SEO metadata & canonical tags
   useEffect(() => {
+    const normalized = currentPath.replace(/\/+$/, '') || '/';
+    if (normalized === '/' || normalized === '/about' || normalized === '/contact') {
+      const targetTitle =
+        normalized === '/about'
+          ? 'About KD Creation | Wedding Photographers & Filmmakers in Ahmedabad'
+          : normalized === '/contact'
+            ? 'Contact KD Creation | Book Wedding Photography & Video Editing Ahmedabad'
+            : 'KD Creation Photography | Wedding Photographer & Filmmaker Ahmedabad';
+      const targetDesc =
+        normalized === '/about'
+          ? 'Learn about KD Creation (KD Creations) in Bapunagar, Ahmedabad — founded by Mr. Mahesh with Co-Founders Harshad Chavda and Aniket Vaghela for wedding photography, cinematic filmmaking, and 4K post-production.'
+          : normalized === '/contact'
+            ? 'Contact KD Creation Studio in Bapunagar, Ahmedabad for wedding photography, pre-wedding films, video editing, photo retouching, and destination weddings across Gujarat and India.'
+            : "KD Creation Photography (KD Creations) is Ahmedabad's premier wedding photographer, filmmaker & videographer. Luxury wedding photography, cinematic films, pre-wedding & events across Gujarat & India.";
+      applyPageSeo({
+        title: targetTitle,
+        description: targetDesc,
+        canonicalPath: normalized,
+      });
+
+      if (normalized === '/about' || normalized === '/contact') {
+        const targetId = normalized === '/about' ? 'about' : 'contact';
+        setTimeout(() => {
+          document.getElementById(targetId)?.scrollIntoView({ behavior: 'smooth' });
+        }, 350);
+      }
+      return;
+    }
+
     let canonicalLink = document.querySelector('link[rel="canonical"]');
     if (!canonicalLink) {
       canonicalLink = document.createElement('link');
       canonicalLink.setAttribute('rel', 'canonical');
       document.head.appendChild(canonicalLink);
     }
-    const cleanPath = window.location.pathname.replace(/\/$/, '') || '';
-    const canonicalUrl = `https://www.kdcreations.in${cleanPath || '/'}`;
-    canonicalLink.setAttribute('href', canonicalUrl);
+    canonicalLink.setAttribute('href', `https://www.kdcreations.in${normalized}`);
   }, [currentPath]);
 
 // Helper to extract album query/hash deep link parameters
@@ -383,24 +411,65 @@ const parseAlbumFromLocation = (): { slug: string; encodedData: string; isDirect
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const isVideoEditingPage = currentPath.includes('video-editing') || currentPath.includes('video-portfolio') || currentPath === '/portfolio' || currentPath.includes('/portfolio');
-  const isWeddingPhotographerPage = currentPath.includes('wedding-photographer-ahmedabad') || currentPath.includes('wedding-photography');
-  const isCandidPage = currentPath.includes('candid-wedding-photographer') || currentPath.includes('candid-photography');
-  const isPreWeddingPage = currentPath.includes('pre-wedding-photographer-ahmedabad') || currentPath.includes('pre-wedding-photography');
-  const isVideographerPage = currentPath.includes('wedding-videographer-ahmedabad') || currentPath.includes('cinematic-wedding-photography') || currentPath.includes('cinematic-films') || currentPath.includes('wedding-cinematography');
-  const isDestinationPage = currentPath.includes('destination-wedding-photographer-gujarat') || currentPath.includes('destination-weddings');
-  const isCostPage = currentPath.includes('wedding-photography-cost-ahmedabad') || currentPath.includes('packages') || currentPath.includes('pricing');
-  const isRealWeddingBelvederePage = currentPath.includes('real-weddings') || currentPath.includes('royal-belvedere');
-  const isBelvedereVenuePage = !isRealWeddingBelvederePage && currentPath.includes('belvedere');
-  const isTajSkylineVenuePage = currentPath.includes('taj-skyline');
-  const isGladeOneVenuePage = currentPath.includes('glade-one');
-  const isGulmoharVenuePage = currentPath.includes('gulmohar');
-  const isBlogPreWeddingPage = currentPath.includes('pre-wedding-shoot-locations') || currentPath.includes('shoot-locations');
-  const isAnamorphicPalacePage = currentPath.includes('4k-anamorphic') || currentPath.includes('anamorphic') || currentPath.includes('palace-cinema');
-  const isBridalPage = currentPath.includes('bridal-portraits') || currentPath.includes('bridal');
-  const isDronePage = currentPath.includes('drone-wedding-photography') || currentPath.includes('drone');
-  const isAlbumPage = currentPath.includes('luxury-wedding-albums') || currentPath.includes('wedding-albums');
-  const isAnamorphicCostPage = currentPath.includes('anamorphic-4k-wedding-videography-cost-gujarat') || currentPath.includes('videography-cost') || currentPath.includes('cinematography-cost');
+  const cleanRoutePath = currentPath.replace(/\/+$/, '') || '/';
+  const isVideoEditingServicePage = cleanRoutePath.includes('video-editing-services');
+  const isVideoEditingPage =
+    !isVideoEditingServicePage &&
+    (cleanRoutePath.includes('video-editing') || cleanRoutePath.includes('video-portfolio') || cleanRoutePath === '/portfolio');
+  const isPhotoEditingServicePage = cleanRoutePath.includes('photo-editing');
+  const isEventServicePage = cleanRoutePath.includes('event-photography') || cleanRoutePath.includes('event-videography');
+  const isBlogHubPage = cleanRoutePath === '/blog';
+  const isCandidPage = cleanRoutePath.includes('candid-wedding-photographer') || cleanRoutePath.includes('candid-photography');
+  const isDestinationPage = cleanRoutePath.includes('destination-wedding-photographer-gujarat') || cleanRoutePath.includes('destination-weddings');
+  const isBlogPreWeddingPage = cleanRoutePath.includes('pre-wedding-shoot-locations') || cleanRoutePath.includes('shoot-locations');
+  const isRealWeddingBelvederePage = cleanRoutePath.includes('real-weddings') || cleanRoutePath.includes('royal-belvedere');
+  const isBelvedereVenuePage = !isRealWeddingBelvederePage && cleanRoutePath.includes('belvedere');
+  const isTajSkylineVenuePage = cleanRoutePath.includes('taj-skyline');
+  const isGladeOneVenuePage = cleanRoutePath.includes('glade-one');
+  const isGulmoharVenuePage = cleanRoutePath.includes('gulmohar');
+  const isAnamorphicCostPage =
+    cleanRoutePath.includes('anamorphic-4k-wedding-videography-cost-gujarat') ||
+    cleanRoutePath.includes('videography-cost') ||
+    cleanRoutePath.includes('cinematography-cost');
+  const isAnamorphicPalacePage =
+    !isAnamorphicCostPage &&
+    (cleanRoutePath.includes('4k-anamorphic') || cleanRoutePath.includes('anamorphic-palace') || cleanRoutePath.includes('palace-cinema'));
+  const isBridalPage = cleanRoutePath.includes('bridal-portraits') || cleanRoutePath.includes('bridal');
+  const isDronePage = cleanRoutePath.includes('drone-wedding-photography') || cleanRoutePath.includes('drone');
+  const isAlbumPage =
+    cleanRoutePath.includes('luxury-wedding-albums') ||
+    cleanRoutePath.includes('wedding-albums') ||
+    cleanRoutePath.includes('album-designing');
+  const isCostPage =
+    !isAnamorphicCostPage &&
+    (cleanRoutePath.includes('wedding-photography-cost-ahmedabad') || cleanRoutePath.includes('packages') || cleanRoutePath.includes('pricing'));
+  const isPreWeddingPage =
+    !isBlogPreWeddingPage &&
+    (cleanRoutePath.includes('pre-wedding-photographer-ahmedabad') ||
+      cleanRoutePath.includes('pre-wedding-photography') ||
+      cleanRoutePath.includes('pre-wedding-films'));
+  const isVideographerPage =
+    !isEventServicePage &&
+    !isAnamorphicCostPage &&
+    !isAnamorphicPalacePage &&
+    (cleanRoutePath.includes('wedding-videographer-ahmedabad') ||
+      cleanRoutePath.includes('wedding-videography') ||
+      cleanRoutePath.includes('wedding-films') ||
+      cleanRoutePath.includes('wedding-filmmaker') ||
+      cleanRoutePath.includes('cinematic-wedding-photography') ||
+      cleanRoutePath.includes('cinematic-wedding-video') ||
+      cleanRoutePath.includes('cinematic-films') ||
+      cleanRoutePath.includes('wedding-cinematography') ||
+      cleanRoutePath.includes('photo-video'));
+  const isWeddingPhotographerPage =
+    !isCandidPage &&
+    !isDestinationPage &&
+    !isDronePage &&
+    !isCostPage &&
+    !isEventServicePage &&
+    (cleanRoutePath.includes('wedding-photographer-ahmedabad') ||
+      cleanRoutePath.includes('wedding-photography') ||
+      cleanRoutePath === '/photography');
 
   return (
     <div className="relative min-h-screen bg-obsidian text-champagne font-sans overflow-x-hidden">
@@ -432,11 +501,35 @@ const parseAlbumFromLocation = (): { slug: string; encodedData: string; isDirect
           <span className="text-xs font-serif-luxury tracking-widest uppercase">Loading KD Creation Atelier...</span>
         </div>
       }>
-        {isVideoEditingPage ? (
+        {isVideoEditingServicePage ? (
+          <ServiceLandingPage
+            content={SEO_SERVICE_PAGES['video-editing-services']}
+            onBackToHome={navigateHome}
+            onOpenBooking={(serviceName) => handleOpenLeadForm(serviceName || 'Video Editing & Color Grading')}
+          />
+        ) : isVideoEditingPage ? (
           <VideoEditingPortfolioPage
             onBackToHome={navigateHome}
             onPlayVideo={handleOpenVideoModal}
             onOpenBooking={handleOpenLeadForm}
+          />
+        ) : isPhotoEditingServicePage ? (
+          <ServiceLandingPage
+            content={SEO_SERVICE_PAGES['photo-editing-services']}
+            onBackToHome={navigateHome}
+            onOpenBooking={(serviceName) => handleOpenLeadForm(serviceName || 'Photo Editing & Retouching')}
+          />
+        ) : isEventServicePage ? (
+          <ServiceLandingPage
+            content={SEO_SERVICE_PAGES['event-photography-videography']}
+            onBackToHome={navigateHome}
+            onOpenBooking={(serviceName) => handleOpenLeadForm(serviceName || 'Event Photography & Videography')}
+          />
+        ) : isBlogHubPage ? (
+          <ServiceLandingPage
+            content={SEO_SERVICE_PAGES['blog-hub']}
+            onBackToHome={navigateHome}
+            onOpenBooking={(serviceName) => handleOpenLeadForm(serviceName || 'Wedding Planning Consultation')}
           />
         ) : isWeddingPhotographerPage ? (
           <WeddingPhotographerAhmedabad
@@ -444,9 +537,10 @@ const parseAlbumFromLocation = (): { slug: string; encodedData: string; isDirect
             onOpenBooking={() => handleOpenLeadForm('Wedding Photography')}
           />
         ) : isCandidPage ? (
-          <CandidWeddingPhotographerAhmedabad
+          <ServiceLandingPage
+            content={SEO_SERVICE_PAGES['candid-wedding-photographer']}
             onBackToHome={navigateHome}
-            onOpenBooking={() => handleOpenLeadForm('Candid Photography')}
+            onOpenBooking={(serviceName) => handleOpenLeadForm(serviceName || 'Candid Wedding Photography')}
           />
         ) : isPreWeddingPage ? (
           <PreWeddingPhotographerAhmedabad
@@ -459,9 +553,10 @@ const parseAlbumFromLocation = (): { slug: string; encodedData: string; isDirect
             onOpenBooking={() => handleOpenLeadForm('Wedding Videography')}
           />
         ) : isDestinationPage ? (
-          <DestinationWeddingGujarat
+          <ServiceLandingPage
+            content={SEO_SERVICE_PAGES['destination-wedding-gujarat']}
             onBackToHome={navigateHome}
-            onOpenBooking={() => handleOpenLeadForm('Destination Wedding')}
+            onOpenBooking={(serviceName) => handleOpenLeadForm(serviceName || 'Destination Wedding')}
           />
         ) : isCostPage ? (
           <WeddingPhotographyCostAhmedabad

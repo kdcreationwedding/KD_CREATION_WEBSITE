@@ -1,5 +1,7 @@
-import React from "react";
-import { ArrowRight, MapPin, Calendar, Star, Camera, Phone, CheckCircle2 } from "lucide-react";
+import React, { useEffect } from "react";
+import { ArrowRight, Phone, CheckCircle2 } from "lucide-react";
+import { applyPageSeo } from "../utils/seoHead";
+import { trackWhatsAppClick } from "../utils/analytics";
 
 interface PageProps {
   onBackToHome: () => void;
@@ -7,6 +9,35 @@ interface PageProps {
 }
 
 export const VenueGladeOne: React.FC<PageProps> = ({ onBackToHome, onOpenBooking }) => {
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return applyPageSeo({
+      title: 'Wedding Photography at Glade One Resort Sanand Ahmedabad | KD Creation',
+      description:
+        'Luxury golf course wedding photography & 4K cinematography at Glade One Resort, Sanand-Bavla Road, Ahmedabad by KD Creation.',
+      canonicalPath: '/venues/glade-one-ahmedabad-wedding',
+      keywords:
+        'Glade One Wedding Photography, Glade One Resort Wedding Photographer Ahmedabad, Sanand Wedding Venue, KD Creation',
+      ogImage: '/assets/service-destination-weddings.jpg',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Glade One Ahmedabad Wedding', path: '/venues/glade-one-ahmedabad-wedding' },
+      ],
+      schemaId: 'schema-venue-glade-one',
+      schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'Wedding Photography & Cinema at Glade One Resort Ahmedabad',
+        provider: {
+          '@type': 'LocalBusiness',
+          name: 'KD Creation Photography',
+          url: 'https://www.kdcreations.in/',
+        },
+        areaServed: 'Sanand, Ahmedabad, Gujarat',
+      },
+    });
+  }, []);
+
   return (
     <div className="min-h-screen bg-[#33060D] text-[#F5F2EB] pt-24 pb-20">
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
@@ -30,7 +61,7 @@ export const VenueGladeOne: React.FC<PageProps> = ({ onBackToHome, onOpenBooking
               Wedding Photography at <span className="text-gold-gradient italic font-normal">Glade One Resort</span>
             </h1>
             <p className="text-base sm:text-lg text-[#F5F2EB]/80 leading-relaxed mb-8">
-              Documenting royal celebrations at Glade One Golf Club & Luxury Resort, Sanand-Bavla Road, Ahmedabad. Master 4K anamorphic cinematography, lakeside mandap illumination, and intimate villa bridal portraits by KD Creation.
+              Documenting royal celebrations at Glade One Golf Club & Resort, Sanand-Bavla Road, Ahmedabad. 4K cinematography, lakeside mandap illumination, and villa bridal portraits by KD Creation.
             </p>
             <div className="flex flex-wrap gap-4">
               <button
@@ -44,6 +75,7 @@ export const VenueGladeOne: React.FC<PageProps> = ({ onBackToHome, onOpenBooking
                 href="https://wa.me/919033032922?text=Hi%20KD%20Creation,%20I%20am%20planning%20a%20wedding%20at%20Glade%20One%20Ahmedabad."
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackWhatsAppClick('venue_glade_one')}
                 className="px-8 py-4 rounded-xl bg-[#4A0E17] border border-gold/40 text-gold font-bold text-sm uppercase tracking-wider hover:bg-gold hover:text-obsidian transition-all flex items-center gap-2"
               >
                 <Phone className="w-4 h-4" />
@@ -54,7 +86,7 @@ export const VenueGladeOne: React.FC<PageProps> = ({ onBackToHome, onOpenBooking
 
           <div className="relative rounded-2xl overflow-hidden border border-gold/40 shadow-2xl">
             <img
-              src="assets/service-destination-weddings.jpg"
+              src="/assets/service-destination-weddings.jpg"
               alt="Wedding Photography at Glade One Resort Ahmedabad - KD Creation"
               className="w-full h-[450px] object-cover"
             />

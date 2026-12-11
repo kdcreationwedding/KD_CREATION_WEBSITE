@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Calendar, MessageCircle, PhoneCall } from 'lucide-react';
 import { SITE_CONFIG } from '../../config/siteConfig';
+import { trackWhatsAppClick, trackPhoneClick } from '../../utils/analytics';
 
 interface StickyLeadCtasProps {
   onOpenLeadForm: () => void;
@@ -44,6 +45,7 @@ export const StickyLeadCtas: React.FC<StickyLeadCtasProps> = ({ onOpenLeadForm }
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => trackWhatsAppClick('sticky_desktop')}
           className="flex items-center gap-2 text-xs tracking-widest font-semibold text-champagne bg-obsidian-200/90 backdrop-blur-md border border-gold/30 px-4 py-3 rounded-full hover:bg-gold/10 hover:border-gold transition-all shadow-xl"
         >
           <MessageCircle className="w-4 h-4 text-gold" />
@@ -63,6 +65,7 @@ export const StickyLeadCtas: React.FC<StickyLeadCtasProps> = ({ onOpenLeadForm }
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => trackWhatsAppClick('sticky_mobile')}
           className="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl bg-emerald-700 text-white font-bold text-[10.5px] tracking-wider shadow-md border border-emerald-500/40 active:scale-95 transition-transform"
         >
           <MessageCircle className="w-3.5 h-3.5 fill-current" />
@@ -72,6 +75,7 @@ export const StickyLeadCtas: React.FC<StickyLeadCtasProps> = ({ onOpenLeadForm }
         {/* Mobile Direct Call Button */}
         <a
           href={phoneCallUrl}
+          onClick={() => trackPhoneClick('sticky_mobile')}
           className="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl bg-[#3B0811] text-gold font-bold text-[10.5px] tracking-wider border border-gold/40 shadow-md active:scale-95 transition-transform"
         >
           <PhoneCall className="w-3.5 h-3.5" />

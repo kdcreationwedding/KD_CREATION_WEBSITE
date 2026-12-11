@@ -52,7 +52,7 @@ export const CandidWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBack
 
           <div className="relative rounded-2xl overflow-hidden border border-gold/40 shadow-2xl">
             <img
-              src="assets/vishwa-dhawal-g2.jpg"
+              src="/assets/vishwa-dhawal-g2.jpg"
               alt="Candid Wedding Photography Ahmedabad - KD Creation"
               className="w-full h-[450px] object-cover"
             />

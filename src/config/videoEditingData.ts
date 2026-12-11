@@ -175,7 +175,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/AI/AI_Hilight.jpg",
+    "thumbnail": "/assets/video-thumbnails/AI/AI_Hilight.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/AI/AI_Hilight.mp4",
     "description": "AI Hilight — Official post-production cut curated under AI.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -199,7 +199,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/AI/AI_Kankotri_Lekhan.jpg",
+    "thumbnail": "/assets/video-thumbnails/AI/AI_Kankotri_Lekhan.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/AI/AI_Kankotri_Lekhan.mp4",
     "description": "AI Kankotri Lekhan — Official post-production cut curated under AI.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -223,7 +223,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/AI/AI_Kankotri_Lekhan.jpg",
+    "thumbnail": "/assets/video-thumbnails/AI/AI_Kankotri_Lekhan.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/AI/AI_Kankotri_Lekhan.mp4",
     "description": "AI Kankotri Lekhan — Official post-production cut curated under AI.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -247,7 +247,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/AI/Ai_Animation_Story_Reel.jpg",
+    "thumbnail": "/assets/video-thumbnails/AI/Ai_Animation_Story_Reel.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/AI/Ai_Animation_Story_Reel.mp4",
     "description": "Ai Animation Story Reel — Official post-production cut curated under AI.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -271,7 +271,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Highlight/Garba_Highlight.jpg",
+    "thumbnail": "/assets/video-thumbnails/Highlight/Garba_Highlight.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Highlight/Garba_Highlight.mp4",
     "description": "Garba Highlight — Official post-production cut curated under Highlight.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -295,7 +295,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Highlight/Haldi__Highlight.jpg",
+    "thumbnail": "/assets/video-thumbnails/Highlight/Haldi__Highlight.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Highlight/Haldi__Highlight.mp4",
     "description": "Haldi  Highlight — Official post-production cut curated under Highlight.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -319,7 +319,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Highlight/SAMEDAY_DHAWAL__Highlight_AI_.jpg",
+    "thumbnail": "/assets/video-thumbnails/Highlight/SAMEDAY_DHAWAL__Highlight_AI_.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Highlight/SAMEDAY_DHAWAL__Highlight_AI_.mp4",
     "description": "SAMEDAY DHAWAL  Highlight(AI) — Official post-production cut curated under Highlight.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -343,7 +343,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Highlight/Shivani_Bharvad_Highlight.jpg",
+    "thumbnail": "/assets/video-thumbnails/Highlight/Shivani_Bharvad_Highlight.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Highlight/Shivani_Bharvad_Highlight.mp4",
     "description": "Shivani Bharvad Highlight — Official post-production cut curated under Highlight.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -367,7 +367,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Portraits/Couple_Portrait.jpg",
+    "thumbnail": "/assets/video-thumbnails/Portraits/Couple_Portrait.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Portraits/Couple_Portrait.mp4",
     "description": "Couple Portrait — Official post-production cut curated under Portraits.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -391,7 +391,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Portraits/PANKAJBHAI_Rec.jpg",
+    "thumbnail": "/assets/video-thumbnails/Portraits/PANKAJBHAI_Rec.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Portraits/PANKAJBHAI_Rec.mp4",
     "description": "PANKAJBHAI Rec — Official post-production cut curated under Portraits.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -415,7 +415,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Portraits/Pre-Wedding_REEL.jpg",
+    "thumbnail": "/assets/video-thumbnails/Portraits/Pre-Wedding_REEL.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Portraits/Pre-Wedding_REEL.mp4",
     "description": "Pre Wedding REEL — Official post-production cut curated under Portraits.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -439,7 +439,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Portraits/Sivani_Solo_Portrait.jpg",
+    "thumbnail": "/assets/video-thumbnails/Portraits/Sivani_Solo_Portrait.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Portraits/Sivani_Solo_Portrait.mp4",
     "description": "Sivani Solo Portrait — Official post-production cut curated under Portraits.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -463,7 +463,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Pre-Wedding/PREWEDDING_SONG_Mahesh___Ila_.jpg",
+    "thumbnail": "/assets/video-thumbnails/Pre-Wedding/PREWEDDING_SONG_Mahesh___Ila_.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Pre-Wedding/PREWEDDING_SONG_Mahesh___Ila_.mp4",
     "description": "PREWEDDING SONG(Mahesh & Ila) — Official post-production cut curated under Pre Wedding.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -487,7 +487,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Pre-Wedding/Pre-Wedding_Teaser___Song_Dhawal___Sangita_.jpg",
+    "thumbnail": "/assets/video-thumbnails/Pre-Wedding/Pre-Wedding_Teaser___Song_Dhawal___Sangita_.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Pre-Wedding/Pre-Wedding_Teaser___Song_Dhawal___Sangita_.mp4",
     "description": "Pre Wedding Teaser + Song(Dhawal & Sangita) — Official post-production cut curated under Pre Wedding.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -511,7 +511,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/BADALBHAI_HALDI.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/BADALBHAI_HALDI.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/BADALBHAI_HALDI.mp4",
     "description": "BADALBHAI HALDI — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -535,7 +535,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/BRIDE.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/BRIDE.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/BRIDE.mp4",
     "description": "BRIDE — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -559,7 +559,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/BRIDE_REEL_REEL.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/BRIDE_REEL_REEL.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/BRIDE_REEL_REEL.mp4",
     "description": "BRIDE REEL REEL — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -583,7 +583,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/Bride_REEL.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/Bride_REEL.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/Bride_REEL.mp4",
     "description": "Bride REEL — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -607,7 +607,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/Couple_REEL.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/Couple_REEL.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/Couple_REEL.mp4",
     "description": "Couple REEL — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -631,7 +631,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/GARBA.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/GARBA.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/GARBA.mp4",
     "description": "GARBA — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -655,7 +655,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/HALDI.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/HALDI.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/HALDI.mp4",
     "description": "HALDI — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -679,7 +679,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/HALDI_REEL_KD_CREATION.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/HALDI_REEL_KD_CREATION.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/HALDI_REEL_KD_CREATION.mp4",
     "description": "HALDI REEL KD CREATION — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -703,7 +703,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/INTRO_VIDEO.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/INTRO_VIDEO.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/INTRO_VIDEO.mp4",
     "description": "INTRO VIDEO — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -727,7 +727,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/MODEL_REEL_2.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/MODEL_REEL_2.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/MODEL_REEL_2.mp4",
     "description": "MODEL REEL 2 — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -751,7 +751,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/REEL_1.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/REEL_1.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/REEL_1.mp4",
     "description": "REEL 1 — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -775,7 +775,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/Reel_3.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/Reel_3.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/Reel_3.mp4",
     "description": "Reel 3 — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -799,7 +799,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/SANGEET_REEL_KD_CREATION_FINAL_.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/SANGEET_REEL_KD_CREATION_FINAL_.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/SANGEET_REEL_KD_CREATION_FINAL_.mp4",
     "description": "SANGEET REEL KD CREATION FINAL — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -823,7 +823,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/SAVE_THE_DATE_DHAWAL_KD_Creation.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/SAVE_THE_DATE_DHAWAL_KD_Creation.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/SAVE_THE_DATE_DHAWAL_KD_Creation.mp4",
     "description": "SAVE THE DATE DHAWAL KD Creation — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -847,7 +847,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Punchy Bass",
       "Color Pop"
     ],
-    "thumbnail": "assets/video-thumbnails/Reel/WEDDING_REEL_KD_CREATION.jpg",
+    "thumbnail": "/assets/video-thumbnails/Reel/WEDDING_REEL_KD_CREATION.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Reel/WEDDING_REEL_KD_CREATION.mp4",
     "description": "WEDDING REEL KD CREATION — Official post-production cut curated under Reel.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -871,7 +871,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Teaser/Pre-Wedding_teaser.jpg",
+    "thumbnail": "/assets/video-thumbnails/Teaser/Pre-Wedding_teaser.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Teaser/Pre-Wedding_teaser.mp4",
     "description": "Pre Wedding Teaser — Official post-production cut curated under Teaser.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -895,7 +895,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Teaser/TEASER_INSTA.jpg",
+    "thumbnail": "/assets/video-thumbnails/Teaser/TEASER_INSTA.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Teaser/TEASER_INSTA.mp4",
     "description": "TEASER INSTA — Official post-production cut curated under Teaser.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -919,7 +919,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00001.jpg",
+    "thumbnail": "/assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00001.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Vehicle_Delivery/CAR_DELIVERY00001.mp4",
     "description": "CAR DELIVERY00001 — Official post-production cut curated under Vehicle Delivery.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -943,7 +943,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00002.jpg",
+    "thumbnail": "/assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00002.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Vehicle_Delivery/CAR_DELIVERY00002.mp4",
     "description": "CAR DELIVERY00002 — Official post-production cut curated under Vehicle Delivery.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -967,7 +967,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00003.jpg",
+    "thumbnail": "/assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00003.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Vehicle_Delivery/CAR_DELIVERY00003.mp4",
     "description": "CAR DELIVERY00003 — Official post-production cut curated under Vehicle Delivery.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -991,7 +991,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00004.jpg",
+    "thumbnail": "/assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00004.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Vehicle_Delivery/CAR_DELIVERY00004.mp4",
     "description": "CAR DELIVERY00004 — Official post-production cut curated under Vehicle Delivery.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"
@@ -1015,7 +1015,7 @@ export const VIDEO_EDITING_PROJECTS: VideoEditingProject[] = [
       "Dialogue Foley",
       "4K Master"
     ],
-    "thumbnail": "assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00005.jpg",
+    "thumbnail": "/assets/video-thumbnails/Vehicle_Delivery/CAR_DELIVERY00005.jpg",
     "videoUrl": "https://pub-ab2255cdffb74b42b851c495d86cc164.r2.dev/video-portfolio/Vehicle_Delivery/CAR_DELIVERY00005.mp4",
     "description": "CAR DELIVERY00005 — Official post-production cut curated under Vehicle Delivery.",
     "keyFeature": "Master 4K Edit with Color Grading & Sound Design"

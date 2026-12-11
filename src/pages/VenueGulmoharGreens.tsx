@@ -1,5 +1,7 @@
-import React from "react";
-import { ArrowRight, MapPin, Calendar, Star, Camera, Phone, CheckCircle2 } from "lucide-react";
+import React, { useEffect } from "react";
+import { ArrowRight, Phone, CheckCircle2 } from "lucide-react";
+import { applyPageSeo } from "../utils/seoHead";
+import { trackWhatsAppClick } from "../utils/analytics";
 
 interface PageProps {
   onBackToHome: () => void;
@@ -7,6 +9,35 @@ interface PageProps {
 }
 
 export const VenueGulmoharGreens: React.FC<PageProps> = ({ onBackToHome, onOpenBooking }) => {
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return applyPageSeo({
+      title: 'Wedding Photography at Gulmohar Greens Golf Club Ahmedabad | KD Creation',
+      description:
+        'Open-lawn wedding photography & 4K cinematography at Gulmohar Greens Golf & Country Club, Sarkhej-Sanand, Ahmedabad by KD Creation.',
+      canonicalPath: '/venues/gulmohar-greens-wedding',
+      keywords:
+        'Gulmohar Greens Wedding Photography, Gulmohar Greens Golf Club Ahmedabad Wedding, Outdoor Lawn Wedding Photographer, KD Creation',
+      ogImage: '/assets/service-candid-photography.jpg',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Gulmohar Greens Wedding', path: '/venues/gulmohar-greens-wedding' },
+      ],
+      schemaId: 'schema-venue-gulmohar',
+      schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'Wedding Photography & Cinema at Gulmohar Greens Ahmedabad',
+        provider: {
+          '@type': 'LocalBusiness',
+          name: 'KD Creation Photography',
+          url: 'https://www.kdcreations.in/',
+        },
+        areaServed: 'Ahmedabad, Gujarat',
+      },
+    });
+  }, []);
+
   return (
     <div className="min-h-screen bg-[#33060D] text-[#F5F2EB] pt-24 pb-20">
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
@@ -30,7 +61,7 @@ export const VenueGulmoharGreens: React.FC<PageProps> = ({ onBackToHome, onOpenB
               Wedding Photography at <span className="text-gold-gradient italic font-normal">Gulmohar Greens Golf Club</span>
             </h1>
             <p className="text-base sm:text-lg text-[#F5F2EB]/80 leading-relaxed mb-8">
-              Documenting grand Gujarati weddings at Gulmohar Greens Golf & Country Club, Sanand-Sarkhej Road, Ahmedabad. Master 4K anamorphic cinematography, sprawling lawn decor illumination, and candid fine-art photography by KD Creation.
+              Documenting Gujarati weddings at Gulmohar Greens Golf & Country Club, Sanand-Sarkhej Road, Ahmedabad. 4K cinematography, lawn decor illumination, and candid fine-art photography by KD Creation.
             </p>
             <div className="flex flex-wrap gap-4">
               <button
@@ -44,6 +75,7 @@ export const VenueGulmoharGreens: React.FC<PageProps> = ({ onBackToHome, onOpenB
                 href="https://wa.me/919033032922?text=Hi%20KD%20Creation,%20I%20am%20planning%20a%20wedding%20at%20Gulmohar%20Greens%20Ahmedabad."
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackWhatsAppClick('venue_gulmohar')}
                 className="px-8 py-4 rounded-xl bg-[#4A0E17] border border-gold/40 text-gold font-bold text-sm uppercase tracking-wider hover:bg-gold hover:text-obsidian transition-all flex items-center gap-2"
               >
                 <Phone className="w-4 h-4" />
@@ -54,7 +86,7 @@ export const VenueGulmoharGreens: React.FC<PageProps> = ({ onBackToHome, onOpenB
 
           <div className="relative rounded-2xl overflow-hidden border border-gold/40 shadow-2xl">
             <img
-              src="assets/service-candid-photography.jpg"
+              src="/assets/service-candid-photography.jpg"
               alt="Wedding Photography at Gulmohar Greens Golf Club Ahmedabad - KD Creation"
               className="w-full h-[450px] object-cover"
             />

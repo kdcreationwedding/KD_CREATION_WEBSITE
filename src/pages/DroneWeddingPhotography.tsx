@@ -1,5 +1,7 @@
 import React, { useEffect } from 'react';
-import { ArrowRight, Plane, ShieldCheck, Film, Phone } from 'lucide-react';
+import { ArrowRight, Phone } from 'lucide-react';
+import { applyPageSeo } from '../utils/seoHead';
+import { trackWhatsAppClick } from '../utils/analytics';
 
 interface PageProps {
   onBackToHome: () => void;
@@ -9,30 +11,35 @@ interface PageProps {
 export const DroneWeddingPhotography: React.FC<PageProps> = ({ onBackToHome, onOpenBooking }) => {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    document.title = "Drone Wedding Photography & Aerial Cinematography | KD Creations";
-
-    const schemaScript = document.createElement('script');
-    schemaScript.type = 'application/ld+json';
-    schemaScript.id = 'schema-drone-photography';
-    schemaScript.text = JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "name": "Drone Wedding Photography & 4K Aerial Cinematography",
-      "serviceType": "Aerial Cinematography",
-      "provider": {
-        "@type": "PhotographyStudio",
-        "name": "KD Creations",
-        "url": "https://www.kdcreations.in/"
+    return applyPageSeo({
+      title: 'Drone Wedding Photography & Aerial Cinematography | KD Creation',
+      description:
+        '4K aerial drone wedding photography and cinematography in Ahmedabad, Gujarat & India by KD Creation for Baraat entries, heritage venues, and lakeside pheras.',
+      canonicalPath: '/drone-wedding-photography',
+      keywords:
+        'Drone Wedding Photography Ahmedabad, Aerial Wedding Cinematography Gujarat, 4K Drone Wedding Shoot India, KD Creation',
+      ogImage: '/assets/service-wedding-photography.jpg',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Drone Wedding Photography', path: '/drone-wedding-photography' },
+      ],
+      schemaId: 'schema-drone-photography',
+      schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'Drone Wedding Photography & 4K Aerial Cinematography',
+        serviceType: 'Aerial Cinematography',
+        provider: {
+          '@type': 'LocalBusiness',
+          name: 'KD Creation Photography',
+          url: 'https://www.kdcreations.in/',
+          telephone: '+91-9033032922',
+        },
+        areaServed: ['Ahmedabad', 'Gujarat', 'India'],
+        description:
+          'DGCA-compliant 4K aerial drone photography and cinematic videography for weddings in Ahmedabad, Gujarat, and destination venues across India.',
       },
-      "areaServed": "Ahmedabad, Gujarat, India",
-      "description": "DGCA-compliant 4K aerial drone photography and cinematic videography for grand luxury weddings in Ahmedabad, Gujarat, and destination venues."
     });
-    document.head.appendChild(schemaScript);
-
-    return () => {
-      const existingScript = document.getElementById('schema-drone-photography');
-      if (existingScript) document.head.removeChild(existingScript);
-    };
   }, []);
 
   return (
@@ -57,7 +64,7 @@ export const DroneWeddingPhotography: React.FC<PageProps> = ({ onBackToHome, onO
               Drone Wedding Photography in <span className="text-gold-gradient italic font-normal">Ahmedabad & Gujarat</span>
             </h1>
             <p className="text-base sm:text-lg text-[#F5F2EB]/80 leading-relaxed mb-8">
-              Capture majestic overhead vistas of your grand Baarat, palace lawns, and sunset fireworks. KD Creations deploys DGCA-licensed drone pilots utilizing 4K 10-bit cinema quadcopters for smooth, cinematic aerial sweeping shots.
+              Capture sweeping overhead vistas of your Baraat procession, open-air mandaps, and heritage venue architecture. KD Creation deploys licensed drone operators utilizing 4K cinema quadcopters for stable aerial sweeping shots across Gujarat and destination weddings.
             </p>
             <div className="flex flex-wrap gap-4">
               <button
@@ -68,9 +75,10 @@ export const DroneWeddingPhotography: React.FC<PageProps> = ({ onBackToHome, onO
                 <ArrowRight className="w-4 h-4" />
               </button>
               <a
-                href="https://wa.me/919033032922?text=Hi%20KD%20Creations,%20I%20am%20inquiring%20about%204K%20drone%20wedding%20coverage."
+                href="https://wa.me/919033032922?text=Hi%20KD%20Creation,%20I%20am%20inquiring%20about%204K%20drone%20wedding%20coverage."
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackWhatsAppClick('drone_wedding_page')}
                 className="px-8 py-4 rounded-xl bg-[#4A0E17] border border-gold/40 text-gold font-bold text-sm uppercase tracking-wider hover:bg-gold hover:text-obsidian transition-all flex items-center gap-2"
               >
                 <Phone className="w-4 h-4" />
@@ -81,7 +89,7 @@ export const DroneWeddingPhotography: React.FC<PageProps> = ({ onBackToHome, onO
 
           <div className="relative rounded-2xl overflow-hidden border border-gold/40 shadow-2xl">
             <img
-              src="assets/service-wedding-photography.jpg"
+              src="/assets/service-wedding-photography.jpg"
               alt="Drone Wedding Photography Ahmedabad - KD Creations"
               className="w-full h-[450px] object-cover"
             />

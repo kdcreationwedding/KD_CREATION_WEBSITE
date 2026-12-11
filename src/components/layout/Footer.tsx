@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Instagram, Youtube, MessageCircle, ArrowUp, Mail, Phone, PhoneCall, Check, Lock, MapPin, Star } from 'lucide-react';
 import { SITE_CONFIG } from '../../config/siteConfig';
+import { trackWhatsAppClick, trackPhoneClick, trackEmailClick } from '../../utils/analytics';
 
 interface FooterProps {
   onOpenAdminPortal?: () => void;
@@ -22,6 +23,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
     navigator.clipboard.writeText(SITE_CONFIG.brand.email);
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
+    trackEmailClick('footer_gmail');
     window.open(gmailUrl, '_blank');
   };
 
@@ -61,24 +63,24 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
           {/* Quick Navigation Links */}
           <div className="md:col-span-3 space-y-4">
             <h4 className="text-xs tracking-[0.25em] font-serif-luxury font-extrabold text-gold uppercase">
-              SERVICES & LOCATIONS
+              SERVICES &amp; LOCATIONS
             </h4>
             <ul className="space-y-2 text-xs font-bold text-[#F5F2EB]/90">
               <li><a href="/wedding-photographer-ahmedabad" className="hover:text-gold transition-colors">Wedding Photographer Ahmedabad</a></li>
               <li><a href="/candid-wedding-photographer-ahmedabad" className="hover:text-gold transition-colors">Candid Photographer Ahmedabad</a></li>
-              <li><a href="/wedding-videographer-ahmedabad" className="hover:text-gold transition-colors">Wedding Videographer Ahmedabad</a></li>
-              <li><a href="/pre-wedding-photographer-ahmedabad" className="hover:text-gold transition-colors">Pre Wedding Shoot Ahmedabad</a></li>
-              <li><a href="/destination-wedding-photographer-gujarat" className="hover:text-gold transition-colors">Destination Wedding Gujarat</a></li>
-              <li><a href="/4k-anamorphic-wedding-cinematography-heritage-palace-rajasthan" className="hover:text-gold transition-colors text-gold">4K Anamorphic Palace Cinema</a></li>
+              <li><a href="/wedding-videographer-ahmedabad" className="hover:text-gold transition-colors">Wedding Videography &amp; Cinema</a></li>
+              <li><a href="/pre-wedding-photographer-ahmedabad" className="hover:text-gold transition-colors">Pre-Wedding Photography &amp; Films</a></li>
+              <li><a href="/destination-wedding-photographer-gujarat" className="hover:text-gold transition-colors">Destination Weddings (Gujarat &amp; India)</a></li>
+              <li><a href="/video-editing-services-ahmedabad" className="hover:text-gold transition-colors text-gold">Video Editing, Color Grading &amp; Reels</a></li>
+              <li><a href="/video-editing" className="hover:text-gold transition-colors text-gold">Video Editing Portfolio (36+ 4K Edits)</a></li>
+              <li><a href="/photo-editing-services-ahmedabad" className="hover:text-gold transition-colors">Photo Editing &amp; Retouching Services</a></li>
+              <li><a href="/event-photography-videography" className="hover:text-gold transition-colors">Event, Brand &amp; Delivery Coverage</a></li>
+              <li><a href="/luxury-wedding-albums" className="hover:text-gold transition-colors">Luxury Albums &amp; Photobook Design</a></li>
               <li><a href="/bridal-portraits" className="hover:text-gold transition-colors">Bridal Portraits Ahmedabad</a></li>
-              <li><a href="/drone-wedding-photography" className="hover:text-gold transition-colors">Drone & Aerial Cinematography</a></li>
-              <li><a href="/luxury-wedding-albums" className="hover:text-gold transition-colors">Italian Leather Heirloom Albums</a></li>
-              <li><a href="/anamorphic-4k-wedding-videography-cost-gujarat" className="hover:text-gold transition-colors text-gold">4K Anamorphic Cinema Guide</a></li>
-              <li><a href="/venues/glade-one-ahmedabad-wedding" className="hover:text-gold transition-colors">Glade One Resort Weddings</a></li>
-              <li><a href="/venues/gulmohar-greens-wedding" className="hover:text-gold transition-colors">Gulmohar Greens Weddings</a></li>
+              <li><a href="/drone-wedding-photography" className="hover:text-gold transition-colors">Drone &amp; Aerial Cinematography</a></li>
               <li><a href="/real-weddings/royal-belvedere-club-wedding-ahmedabad" className="hover:text-gold transition-colors">Belvedere Club Real Wedding Story</a></li>
               <li><a href="/blog/pre-wedding-shoot-locations-gujarat" className="hover:text-gold transition-colors">Top Pre-Wedding Locations Gujarat</a></li>
-              <li><a href="/wedding-photography-cost-ahmedabad" className="hover:text-gold transition-colors">Packages & Price Guide</a></li>
+              <li><a href="/wedding-photography-cost-ahmedabad" className="hover:text-gold transition-colors">Packages &amp; Booking Guide</a></li>
             </ul>
           </div>
 
@@ -140,6 +142,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
                     href={whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() => trackWhatsAppClick('footer_button')}
                     className="flex items-center justify-center gap-1.5 text-[10px] tracking-widest font-extrabold text-white bg-emerald-700 hover:bg-emerald-600 p-2.5 rounded-xl shadow-md transition-all border border-emerald-500/40"
                   >
                     <MessageCircle className="w-3.5 h-3.5 fill-current" />
@@ -149,6 +152,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
                   {/* Option 2: Direct Call */}
                   <a
                     href={phoneCallUrl}
+                    onClick={() => trackPhoneClick('footer_button')}
                     className="flex items-center justify-center gap-1.5 text-[10px] tracking-widest font-extrabold text-obsidian bg-gold-gradient hover:brightness-110 p-2.5 rounded-xl shadow-md transition-all"
                   >
                     <PhoneCall className="w-3.5 h-3.5" />
@@ -158,16 +162,15 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
               </div>
             </div>
 
-            {/* Atelier Studio & Google 5.0 Star Rating */}
+            {/* Atelier Studio & Google Business Profile Actions */}
             <div className="p-3.5 rounded-2xl bg-[#3B0811] border border-gold/35 space-y-2.5 shadow-lg">
               <div className="flex items-center justify-between">
                 <span className="flex items-center gap-1.5 text-[11px] font-bold text-gold tracking-wide">
                   <MapPin className="w-3.5 h-3.5 text-gold flex-shrink-0" />
                   <span>AHMEDABAD ATELIER</span>
                 </span>
-                <div className="flex items-center gap-1 text-[10px] text-amber-400 font-bold bg-black/40 px-2 py-0.5 rounded-full border border-amber-500/30">
-                  <Star className="w-3 h-3 fill-amber-400 text-amber-400" />
-                  <span>4.9 GOOGLE</span>
+                <div className="flex items-center gap-1 text-[10px] text-gold font-bold bg-black/40 px-2.5 py-0.5 rounded-full border border-gold/30">
+                  <span>EST. 2018</span>
                 </div>
               </div>
               <p className="text-[11px] text-[#F5F2EB]/90 leading-relaxed font-sans">
@@ -200,18 +203,18 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
               <a
                 href={SITE_CONFIG.brand.instagramUrl}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="w-10 h-10 rounded-full border border-gold/40 bg-[#3B0811] flex items-center justify-center text-gold hover:bg-gold-gradient hover:text-obsidian shadow-sm transition-all"
-                aria-label="Instagram Profile"
+                aria-label="Instagram Profile @kdcreation.in"
               >
                 <Instagram className="w-4 h-4" />
               </a>
               <a
                 href={SITE_CONFIG.brand.youtubeUrl}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="w-10 h-10 rounded-full border border-gold/40 bg-[#3B0811] flex items-center justify-center text-gold hover:bg-gold-gradient hover:text-obsidian shadow-sm transition-all"
-                aria-label="YouTube Channel"
+                aria-label="YouTube Channel @kdcreationwedding"
               >
                 <Youtube className="w-4 h-4" />
               </a>
@@ -219,6 +222,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackWhatsAppClick('footer_icon')}
                 className="w-10 h-10 rounded-full border border-gold/40 bg-[#3B0811] flex items-center justify-center text-gold hover:bg-gold-gradient hover:text-obsidian shadow-sm transition-all"
                 aria-label="WhatsApp Direct Chat"
               >
