@@ -9,16 +9,18 @@ import {
   Mail,
   MessageCircle,
   Palette,
-  Phone,
   Sparkles,
   TrendingUp,
 } from 'lucide-react';
 import { applyPageSeo } from '../utils/seoHead';
 import { getAssetUrl } from '../utils/assetHelper';
 
+const KD_MULTIMEDIA_WHATSAPP_URL =
+  'https://wa.me/917016563129?text=Hi%20KD%20Multimedia%2C%20I%20visited%20from%20KD%20Creation%20and%20would%20like%20to%20inquire%20about%20commercial%20production%2C%20design%20or%20digital%20marketing%20services.';
+
 interface KdMultimediaPageProps {
   onBackToHome: () => void;
-  onOpenBooking: (serviceName?: string) => void;
+  onOpenBooking?: (serviceName?: string) => void;
 }
 
 const SERVICE_PILLARS = [
@@ -203,7 +205,7 @@ export const KdMultimediaPage: React.FC<KdMultimediaPageProps> = ({
               </a>
 
               <a
-                href="https://wa.me/917016563129?text=Hi%20KD%20Multimedia,%20I%20visited%20from%20KD%20Creation%20and%20want%20to%20discuss%20a%20production%20or%20digital%20marketing%20project."
+                href={KD_MULTIMEDIA_WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-4 rounded-2xl bg-emerald-700/90 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm uppercase tracking-wider transition-all inline-flex items-center gap-2"
@@ -314,10 +316,12 @@ export const KdMultimediaPage: React.FC<KdMultimediaPageProps> = ({
 
               <div className="flex flex-wrap gap-3 pt-2 text-xs font-mono">
                 <a
-                  href="tel:+917016563129"
-                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-black/40 border border-gold/25 text-gold hover:border-gold transition-colors"
+                  href={KD_MULTIMEDIA_WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-black/40 border border-emerald-500/40 text-gold hover:border-emerald-400 transition-colors"
                 >
-                  <Phone className="w-3.5 h-3.5" />
+                  <MessageCircle className="w-3.5 h-3.5 text-emerald-400" />
                   <span>+91 70165 63129</span>
                 </a>
                 <a
@@ -357,12 +361,18 @@ export const KdMultimediaPage: React.FC<KdMultimediaPageProps> = ({
                 <ArrowUpRight className="w-4 h-4" />
               </a>
 
-              <button
-                onClick={() => onOpenBooking('KD Multimedia Production & Marketing')}
-                className="w-full py-3.5 px-6 rounded-2xl border border-gold/25 bg-black/30 text-[#F5F2EB]/90 hover:border-gold hover:text-gold font-mono font-bold text-xs uppercase tracking-wider transition-all text-center"
+              <a
+                href={KD_MULTIMEDIA_WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-3.5 px-6 rounded-2xl border border-emerald-500/45 bg-emerald-950/40 text-emerald-300 hover:bg-emerald-600 hover:text-white hover:border-emerald-400 font-mono font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-between"
               >
-                Or Request Callback Via Inquiry Form
-              </button>
+                <span className="inline-flex items-center gap-2.5">
+                  <MessageCircle className="w-4 h-4" />
+                  <span>WHATSAPP MESSAGE (+91 70165 63129)</span>
+                </span>
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
             </div>
           </div>
         </div>
