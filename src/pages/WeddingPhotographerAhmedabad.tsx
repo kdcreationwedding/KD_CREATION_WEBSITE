@@ -11,28 +11,30 @@ export const WeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToHome
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
     return applyPageSeo({
-      title: 'Best Wedding Photographer in Ahmedabad | KD Creation Photography',
-      description: 'Looking for a trusted wedding photographer in Ahmedabad? KD Creation Photography captures luxury Gujarati weddings, candid bridal portraits, and editorial storytelling across Bapunagar, Satellite, Bodakdev, SG Highway, and Gujarat.',
+      title: 'Wedding Photographer in Ahmedabad | KD Creation Photography',
+      description:
+        "Looking for wedding photography in Ahmedabad? Explore KD Creation's candid photography, traditional wedding coverage and cinematic wedding storytelling.",
       canonicalPath: '/wedding-photographer-ahmedabad',
-      keywords: 'Wedding Photographer Ahmedabad, Best Wedding Photographer in Ahmedabad, Luxury Wedding Photography Ahmedabad, Candid & Traditional Wedding Photography Gujarat, KD Creation Photography',
+      keywords:
+        'Wedding Photographer in Ahmedabad, Wedding Photography in Ahmedabad, Candid Wedding Photographer Ahmedabad, Traditional Wedding Coverage Gujarat, KD Creation Photography',
       ogImage: '/assets/service-wedding-photography.jpg',
       breadcrumbs: [
         { name: 'Home', path: '/' },
-        { name: 'Wedding Photographer Ahmedabad', path: '/wedding-photographer-ahmedabad' }
+        { name: 'Wedding Photography Ahmedabad', path: '/wedding-photographer-ahmedabad' },
       ],
       schemaId: 'schema-wedding-photographer-ahmedabad',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'Service',
-        name: 'Luxury & Candid Wedding Photography in Ahmedabad',
+        name: 'Wedding Photography in Ahmedabad',
         serviceType: 'Wedding Photography',
         provider: {
           '@type': ['LocalBusiness', 'ProfessionalService'],
           name: 'KD Creation Photography',
-          url: 'https://www.kdcreations.in/'
+          url: 'https://www.kdcreations.in/',
         },
-        areaServed: ['Ahmedabad', 'Gandhinagar', 'Vadodara', 'Surat', 'Rajkot', 'Gujarat', 'India']
-      }
+        areaServed: ['Ahmedabad', 'Gandhinagar', 'Vadodara', 'Surat', 'Rajkot', 'Gujarat', 'India'],
+      },
     });
   }, []);
 
@@ -49,7 +51,7 @@ export const WeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToHome
         <div className="flex items-center gap-2 text-xs font-mono text-gold mb-8">
           <button onClick={onBackToHome} className="hover:underline">Home</button>
           <span>/</span>
-          <span className="text-white">Wedding Photographer Ahmedabad</span>
+          <span className="text-white">Wedding Photography in Ahmedabad</span>
         </div>
 
         {/* Hero Section */}
@@ -59,10 +61,10 @@ export const WeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToHome
               Premier Wedding Photography Studio in Ahmedabad
             </span>
             <h1 className="text-4xl sm:text-6xl font-serif-luxury font-bold leading-tight mb-6">
-              Wedding Photographer in <span className="text-gold-gradient italic font-normal">Ahmedabad</span>
+              Wedding Photography in <span className="text-gold-gradient italic font-normal">Ahmedabad</span>
             </h1>
             <p className="text-base sm:text-lg text-[#F5F2EB]/80 leading-relaxed mb-8">
-              KD Creation Photography (founded in 2018 by Mahesh Parmar, Harshad Chavda, and Aniket Vaghela) is an Ahmedabad-based studio specializing in editorial candid frames, traditional rituals, fine-art bridal portraits, and multi-day luxury wedding documentation across Ahmedabad, Gujarat, and Pan-India destinations.
+              KD Creation Photography (founded in 2018 by Mr. Mahesh alongside Co-Founders Harshad Chavda and Aniket Vaghela) is an Ahmedabad-based studio specializing in editorial candid frames, traditional rituals, fine-art bridal portraits, and multi-day luxury wedding documentation across Ahmedabad, Gujarat, and Pan-India destinations.
             </p>
             <div className="flex flex-wrap gap-4">
               <button

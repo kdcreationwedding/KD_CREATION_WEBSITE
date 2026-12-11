@@ -5,11 +5,11 @@ export const SEO_SERVICE_PAGES: Record<string, ServicePageContent> = {
     slug: '/video-editing-services-ahmedabad',
     breadcrumbLabel: 'Video Editing & Color Grading',
     badge: 'DaVinci Resolve 4K Post-Production Studio',
-    h1Main: 'Professional Video Editing, Color Grading &',
-    h1Accent: 'Reel Production',
-    metaTitle: 'Professional Video Editing, Color Grading & Reel Editing | KD Creation',
+    h1Main: 'Professional Video Editing & Color Grading',
+    h1Accent: 'in Ahmedabad',
+    metaTitle: 'Professional Video Editing Ahmedabad | KD Creation',
     metaDescription:
-      'Outsource 4K wedding video editing, DaVinci Resolve cinematic color grading, Instagram reel editing, and event post-production to KD Creation Ahmedabad — serving Gujarat and Pan-India remote clients.',
+      'Professional video editing, cinematic wedding films, reels, sound design and color grading services by KD Creation.',
     keywords:
       'Video Editing Services Ahmedabad, Wedding Video Editing India, Cinematic Color Grading DaVinci Resolve, Instagram Reel Editing Agency, Video Production Post Production KD Creation',
     heroIntro:
@@ -97,11 +97,11 @@ export const SEO_SERVICE_PAGES: Record<string, ServicePageContent> = {
     slug: '/photo-editing-services-ahmedabad',
     breadcrumbLabel: 'Photo Editing & Retouching',
     badge: 'Magazine-Grade Color & Portrait Retouching',
-    h1Main: 'Professional Photo Editing &',
-    h1Accent: 'Portrait Retouching',
-    metaTitle: 'Professional Photo Editing & Retouching Services Ahmedabad | KD Creation',
+    h1Main: 'Professional Photo Editing Services',
+    h1Accent: 'in Ahmedabad',
+    metaTitle: 'Professional Photo Editing Services Ahmedabad | KD Creation',
     metaDescription:
-      'High-end wedding photo culling, natural skin-texture beauty retouching, and Lightroom archival color grading in Ahmedabad and remotely across India by KD Creation Photography.',
+      'Professional photo editing, wedding photo retouching, color correction and premium image finishing by KD Creation.',
     keywords:
       'Photo Editing Services Ahmedabad, Wedding Photo Retouching India, Bridal Portrait Editing, Color Correction Photo Studio Gujarat, KD Creation Photo Editing',
     heroIntro:

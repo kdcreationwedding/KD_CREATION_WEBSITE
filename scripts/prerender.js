@@ -21,24 +21,24 @@ const routes = [
     path: "/wedding-photographer-ahmedabad",
     canonical: "/wedding-photographer-ahmedabad",
     title: "Wedding Photographer in Ahmedabad | KD Creation Photography",
-    description: "KD Creation Photography (KD Creations) captures luxury Gujarati weddings, candid photography, bridal portraits, and 4K wedding films in Ahmedabad, Gujarat & across India.",
-    h1: "Wedding Photographer in Ahmedabad & Gujarat | KD Creation",
+    description: "Looking for wedding photography in Ahmedabad? Explore KD Creation's candid photography, traditional wedding coverage and cinematic wedding storytelling.",
+    h1: "Wedding Photography in Ahmedabad",
     summary: "Founded in 2018 by Mr. Mahesh alongside Co-Founders Harshad Chavda and Aniket Vaghela in Bapunagar, Ahmedabad, KD Creation documents candid wedding stories and traditional ceremonies across Gujarat and India."
   },
   {
     path: "/wedding-videographer-ahmedabad",
     canonical: "/wedding-videographer-ahmedabad",
-    title: "Wedding Videographer & Cinematic Films Ahmedabad | KD Creation",
-    description: "Book 4K wedding videography, candid wedding films, aerial drone cinematography, and multi-cam live audio coverage in Ahmedabad, Gujarat & India with KD Creation.",
-    h1: "Wedding Videographer & Filmmaker in Ahmedabad | KD Creation",
+    title: "Wedding Videographer in Ahmedabad | KD Creation",
+    description: "Discover cinematic wedding videography in Ahmedabad by KD Creation. Wedding films, highlights, drone cinematography and professional editing.",
+    h1: "Wedding Cinematography & Films in Ahmedabad",
     summary: "4K wedding cinematography, teasers, highlight reels, aerial drone coverage, and synchronized multi-cam audio crafted in-house by KD Creation."
   },
   {
     path: "/pre-wedding-photographer-ahmedabad",
     canonical: "/pre-wedding-photographer-ahmedabad",
-    title: "Pre-Wedding Photography & Concept Films Ahmedabad | KD Creation",
-    description: "Editorial pre-wedding photography and 4K concept couple films in Ahmedabad & Gujarat by KD Creation — Polo Forest, Adalaj Stepwell, Kutch & luxury resorts.",
-    h1: "Pre-Wedding Photography & Films in Ahmedabad & Gujarat",
+    title: "Pre Wedding Photographer Ahmedabad | KD Creation",
+    description: "Explore creative pre-wedding photography and cinematic pre-wedding films by KD Creation in Ahmedabad and across Gujarat.",
+    h1: "Pre-Wedding Photography & Films in Ahmedabad",
     summary: "Capture your couple story with stylized wardrobe coordination and 4K cinema visuals at Gujarat heritage stepwells, forest ruins, desert dunes, and private resorts."
   },
   {
@@ -68,17 +68,17 @@ const routes = [
   {
     path: "/photo-editing-services-ahmedabad",
     canonical: "/photo-editing-services-ahmedabad",
-    title: "Professional Photo Editing & Retouching Services | KD Creation Ahmedabad",
-    description: "Natural skin retouching, wedding culling, LightRoom color grading, and portrait restoration services in Ahmedabad and remotely across India by KD Creation.",
-    h1: "Professional Photo Editing & Editorial Retouching | KD Creation",
+    title: "Professional Photo Editing Services Ahmedabad | KD Creation",
+    description: "Professional photo editing, wedding photo retouching, color correction and premium image finishing by KD Creation.",
+    h1: "Professional Photo Editing Services in Ahmedabad",
     summary: "High-precision portrait retouching, balanced wedding color grading, and remote workflow support for photographers, brides, and brands across India."
   },
   {
     path: "/video-editing-services-ahmedabad",
     canonical: "/video-editing-services-ahmedabad",
-    title: "Professional Video Editing, Color Grading & Reel Editing | KD Creation",
-    description: "Outsource 4K wedding video editing, DaVinci Resolve cinematic color grading, Instagram reel editing, and event post-production to KD Creation Ahmedabad — serving Gujarat and Pan-India remote clients.",
-    h1: "Professional Video Editing, Color Grading & Reel Production",
+    title: "Professional Video Editing Ahmedabad | KD Creation",
+    description: "Professional video editing, cinematic wedding films, reels, sound design and color grading services by KD Creation.",
+    h1: "Professional Video Editing & Color Grading in Ahmedabad",
     summary: "Led by Co-Founder Aniket Vaghela, our in-house Bapunagar, Ahmedabad post-production studio crafts wedding films, commercials, color grades, and 9:16 social reels."
   },
   {
@@ -92,9 +92,9 @@ const routes = [
   {
     path: "/luxury-wedding-albums",
     canonical: "/luxury-wedding-albums",
-    title: "Wedding Album Designing & Heirloom Photobooks | KD Creation",
-    description: "Custom editorial wedding album designing, flush-mount Italian leather photobooks, and QR-enabled digital wedding albums in Ahmedabad, Gujarat & India by KD Creation.",
-    h1: "Wedding Album Designing & Heirloom Photobooks | KD Creation",
+    title: "Wedding Album Designing Ahmedabad | KD Creation",
+    description: "Discover premium wedding album designing, photobook layouts and handcrafted wedding memory books by KD Creation.",
+    h1: "Premium Wedding Album Designing in Ahmedabad",
     summary: "Bespoke page-by-page editorial album layouts paired with lay-flat flush-mount printing and interactive QR digital photobooks."
   },
   {
@@ -214,17 +214,17 @@ const routes = [
   {
     path: "/album-designing-services-ahmedabad",
     canonical: "/luxury-wedding-albums",
-    title: "Wedding Album Designing & Heirloom Photobooks | KD Creation",
-    description: "Custom editorial wedding album designing, flush-mount Italian leather photobooks, and QR-enabled digital wedding albums in Ahmedabad by KD Creation.",
-    h1: "Wedding Album Designing & Heirloom Photobooks",
+    title: "Wedding Album Designing Ahmedabad | KD Creation",
+    description: "Discover premium wedding album designing, photobook layouts and handcrafted wedding memory books by KD Creation.",
+    h1: "Premium Wedding Album Designing in Ahmedabad",
     summary: "Bespoke page-by-page album design and luxury flush-mount photobooks crafted by KD Creation."
   },
   {
     path: "/wedding-photography",
     canonical: "/wedding-photographer-ahmedabad",
     title: "Wedding Photographer in Ahmedabad | KD Creation Photography",
-    description: "KD Creation Photography captures Gujarati weddings, candid photography, bridal portraits, and 4K wedding films in Ahmedabad, Gujarat & India.",
-    h1: "Wedding Photographer in Ahmedabad | KD Creation",
+    description: "Looking for wedding photography in Ahmedabad? Explore KD Creation's candid photography, traditional wedding coverage and cinematic wedding storytelling.",
+    h1: "Wedding Photography in Ahmedabad",
     summary: "Explore our main Wedding Photography Ahmedabad service page."
   },
   {
@@ -385,9 +385,9 @@ const homepagePreRendered = `
   <div style="padding: 2.5rem 1.5rem; max-width: 1200px; margin: 0 auto; color: #F5F2EB; background: #1C0307;">
     <header style="text-align: center; margin-bottom: 3rem;">
       <p style="color: #D4AF37; font-weight: bold; letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 0.75rem;">KD CREATION PHOTOGRAPHY • ESTABLISHED 2018 • AHMEDABAD</p>
-      <h1 style="font-size: 2.75rem; color: #D4AF37; font-family: serif; margin: 1rem 0; line-height: 1.15;">KD CREATION — WEDDING PHOTOGRAPHY & CINEMA STUDIO</h1>
+      <h1 style="font-size: 2.75rem; color: #D4AF37; font-family: serif; margin: 1rem 0; line-height: 1.15;">Wedding Photography &amp; Cinematography in Ahmedabad</h1>
       <p style="font-size: 1.2rem; line-height: 1.6; max-width: 820px; margin: 0 auto; opacity: 0.9;">
-        KD Creation (also known as KD Creations and KD Creation Photography) is an Ahmedabad photography, 4K wedding cinematography, video production, and post-production studio headquartered in Bapunagar, serving Gujarat and India.
+        Creating Timeless Wedding Films, Stunning Photographs and Cinematic Stories. Discover KD Creation Photography in Ahmedabad for wedding photography, cinematic films, pre-wedding shoots, professional photo editing and video editing.
       </p>
     </header>
 

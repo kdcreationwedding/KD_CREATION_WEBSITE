@@ -46,12 +46,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.4 }}
-          className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-serif-luxury font-extrabold text-[#F5F2EB] leading-[1.05] tracking-tight max-w-5xl mb-6 uppercase"
+          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif-luxury font-extrabold text-[#F5F2EB] leading-[1.08] tracking-tight max-w-5xl mb-6 uppercase"
         >
-          WE TURN YOUR <br />
-          <span className="text-gold-gradient italic font-normal">WEDDING</span> INTO A <br />
-          TIMELESS FILM.
-          <span className="sr-only"> — KD Creation Photography (KD Creations): Wedding Photographer & Filmmaker in Ahmedabad, Gujarat. Luxury Wedding Photography, Cinematic Wedding Films, Pre-Wedding Photography, Event Coverage, Photo & Video Editing, Heirloom Albums across Bodakdev, Satellite, S.G. Highway, Prahlad Nagar, Bopal, and Gandhinagar.</span>
+          Wedding Photography &amp; <br className="hidden sm:block" />
+          <span className="text-gold-gradient italic font-normal">Cinematography</span> in Ahmedabad
         </motion.h1>
 
         {/* Subheading */}
@@ -59,9 +57,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="text-xs sm:text-base md:text-lg tracking-[0.25em] text-[#F5F2EB]/85 font-semibold uppercase max-w-2xl mb-12"
+          className="text-sm sm:text-base md:text-lg tracking-[0.14em] text-[#F5F2EB]/90 font-semibold max-w-3xl mb-12"
         >
-          {SITE_CONFIG.brand.subheading}
+          Creating Timeless Wedding Films, Stunning Photographs and Cinematic Stories.
         </motion.p>
 
         {/* CTA Buttons */}

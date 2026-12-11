@@ -85,13 +85,13 @@ export const App: React.FC = () => {
           ? 'About KD Creation | Wedding Photographers & Filmmakers in Ahmedabad'
           : normalized === '/contact'
             ? 'Contact KD Creation | Book Wedding Photography & Video Editing Ahmedabad'
-            : 'KD Creation Photography | Wedding Photographer & Filmmaker Ahmedabad';
+            : 'KD Creation Photography | Wedding Films & Photography Ahmedabad';
       const targetDesc =
         normalized === '/about'
           ? 'Learn about KD Creation (KD Creations) in Bapunagar, Ahmedabad — founded by Mr. Mahesh with Co-Founders Harshad Chavda and Aniket Vaghela for wedding photography, cinematic filmmaking, and 4K post-production.'
           : normalized === '/contact'
             ? 'Contact KD Creation Studio in Bapunagar, Ahmedabad for wedding photography, pre-wedding films, video editing, photo retouching, and destination weddings across Gujarat and India.'
-            : "KD Creation Photography (KD Creations) is Ahmedabad's premier wedding photographer, filmmaker & videographer. Luxury wedding photography, cinematic films, pre-wedding & events across Gujarat & India.";
+            : 'Discover KD Creation Photography in Ahmedabad for wedding photography, cinematic films, pre-wedding shoots, professional photo editing and video editing.';
       applyPageSeo({
         title: targetTitle,
         description: targetDesc,

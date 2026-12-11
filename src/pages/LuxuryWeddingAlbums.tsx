@@ -11,22 +11,22 @@ export const LuxuryWeddingAlbums: React.FC<PageProps> = ({ onBackToHome, onOpenB
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
     return applyPageSeo({
-      title: 'Wedding Album Designing & Heirloom Photobooks | KD Creation',
+      title: 'Wedding Album Designing Ahmedabad | KD Creation',
       description:
-        'Custom editorial wedding album designing, flush-mount Italian leather photobooks, and QR-enabled digital wedding albums in Ahmedabad, Gujarat & India by KD Creation.',
+        'Discover premium wedding album designing, photobook layouts and handcrafted wedding memory books by KD Creation.',
       canonicalPath: '/luxury-wedding-albums',
       keywords:
-        'Wedding Album Designing Ahmedabad, Luxury Wedding Photobooks Gujarat, Heirloom Wedding Albums KD Creation, Flush Mount Wedding Album India',
+        'Wedding Album Designing Ahmedabad, Premium Wedding Album Designing in Ahmedabad, Luxury Wedding Photobooks Gujarat, Heirloom Wedding Albums KD Creation',
       ogImage: '/assets/vishwa-dhawal-g2.jpg',
       breadcrumbs: [
         { name: 'Home', path: '/' },
-        { name: 'Wedding Albums', path: '/luxury-wedding-albums' },
+        { name: 'Wedding Album Designing Ahmedabad', path: '/luxury-wedding-albums' },
       ],
       schemaId: 'schema-wedding-albums',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'Service',
-        name: 'Custom Wedding Album Designing & Luxury Flush-Mount Photobooks',
+        name: 'Premium Wedding Album Designing in Ahmedabad',
         serviceType: 'Wedding Album Designing and Print Finishing',
         provider: {
           '@type': 'LocalBusiness',
@@ -36,7 +36,7 @@ export const LuxuryWeddingAlbums: React.FC<PageProps> = ({ onBackToHome, onOpenB
         },
         areaServed: ['Ahmedabad', 'Gujarat', 'India'],
         description:
-          'Bespoke lay-flat flush-mount wedding albums, editorial layout design, and QR-linked digital heirloom photobooks crafted by KD Creation.',
+          'Discover premium wedding album designing, photobook layouts and handcrafted wedding memory books by KD Creation.',
       },
     });
   }, []);
@@ -50,17 +50,17 @@ export const LuxuryWeddingAlbums: React.FC<PageProps> = ({ onBackToHome, onOpenB
           <span>/</span>
           <span>Deliverables</span>
           <span>/</span>
-          <span className="text-white">Italian Leather Wedding Albums</span>
+          <span className="text-white">Wedding Album Designing Ahmedabad</span>
         </div>
 
         {/* Hero Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
           <div>
             <span className="px-4 py-1.5 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-mono font-bold uppercase tracking-widest inline-block mb-4">
-              200-Year Archival Preservation
+              Bespoke Photobook Layouts &amp; Heirloom Craft
             </span>
             <h1 className="text-4xl sm:text-6xl font-serif-luxury font-bold leading-tight mb-6">
-              Hand-Bound Italian Leather <span className="text-gold-gradient italic font-normal">Heirloom Albums</span>
+              Premium Wedding <span className="text-gold-gradient italic font-normal">Album Designing</span> in Ahmedabad
             </h1>
             <p className="text-base sm:text-lg text-[#F5F2EB]/80 leading-relaxed mb-8">
               A physical archive designed to outlive generations. KD Creations curates bespoke 12x18 and 12x24-inch flush-mount albums hand-bound in Florence, Italy, using full-grain Tuscan leather and museum-grade archival fine-art paper.

@@ -12,12 +12,12 @@ export const WeddingVideographerAhmedabad: React.FC<PageProps> = ({ onBackToHome
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
     return applyPageSeo({
-      title: 'Wedding Videographer & Cinematic Films Ahmedabad | KD Creation',
+      title: 'Wedding Videographer in Ahmedabad | KD Creation',
       description:
-        'Book 4K wedding videography, candid wedding films, aerial drone cinematography, and multi-cam live audio coverage in Ahmedabad, Gujarat & India with KD Creation.',
+        'Discover cinematic wedding videography in Ahmedabad by KD Creation. Wedding films, highlights, drone cinematography and professional editing.',
       canonicalPath: '/wedding-videographer-ahmedabad',
       keywords:
-        'Wedding Videographer Ahmedabad, Wedding Videography Ahmedabad, Wedding Filmmaker Ahmedabad, Cinematic Wedding Video Ahmedabad, Wedding Films Gujarat, KD Creation',
+        'Wedding Videographer in Ahmedabad, Wedding Cinematography & Films in Ahmedabad, Wedding Highlights Gujarat, Drone Cinematography Ahmedabad, KD Creation',
       ogImage: '/assets/dhaval-sangeeta-outer-cover.jpg',
       breadcrumbs: [
         { name: 'Home', path: '/' },
@@ -27,7 +27,7 @@ export const WeddingVideographerAhmedabad: React.FC<PageProps> = ({ onBackToHome
       schema: {
         '@context': 'https://schema.org',
         '@type': 'Service',
-        name: 'Wedding Videography & 4K Cinematic Wedding Films',
+        name: 'Wedding Cinematography & Films in Ahmedabad',
         serviceType: 'Wedding Videography and Cinematography',
         provider: {
           '@type': 'LocalBusiness',
@@ -37,7 +37,7 @@ export const WeddingVideographerAhmedabad: React.FC<PageProps> = ({ onBackToHome
         },
         areaServed: ['Ahmedabad', 'Gujarat', 'India'],
         description:
-          '4K wedding cinematography, teasers, highlight reels, multi-cam audio mixing, and DGCA drone coverage by KD Creation in Ahmedabad and across India.',
+          'Discover cinematic wedding videography in Ahmedabad by KD Creation. Wedding films, highlights, drone cinematography and professional editing.',
       },
     });
   }, []);
@@ -50,7 +50,7 @@ export const WeddingVideographerAhmedabad: React.FC<PageProps> = ({ onBackToHome
         <div className="flex items-center gap-2 text-xs font-mono text-gold mb-8">
           <button onClick={onBackToHome} className="hover:underline">Home</button>
           <span>/</span>
-          <span className="text-white">Wedding Videographer Ahmedabad</span>
+          <span className="text-white">Wedding Cinematography &amp; Films in Ahmedabad</span>
         </div>
 
         {/* Hero Section */}
@@ -60,7 +60,7 @@ export const WeddingVideographerAhmedabad: React.FC<PageProps> = ({ onBackToHome
               4K Wedding Cinema & Filmmaking
             </span>
             <h1 className="text-4xl sm:text-6xl font-serif-luxury font-bold leading-tight mb-6">
-              Wedding Videographer & <span className="text-gold-gradient italic font-normal">Filmmaker in Ahmedabad</span>
+              Wedding Cinematography &amp; <span className="text-gold-gradient italic font-normal">Films</span> in Ahmedabad
             </h1>
             <p className="text-base sm:text-lg text-[#F5F2EB]/80 leading-relaxed mb-8">
               Experience 4K cinematic wedding films crafted in-house by Co-Founders Harshad Chavda and Aniket Vaghela. KD Creation produces emotional wedding teasers, highlight films, aerial drone coverage, and synchronized multi-cam live audio across Ahmedabad, Gujarat, and destination venues.

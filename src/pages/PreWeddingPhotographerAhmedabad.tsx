@@ -12,22 +12,22 @@ export const PreWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToH
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
     return applyPageSeo({
-      title: 'Pre-Wedding Photography & Concept Films Ahmedabad | KD Creation',
+      title: 'Pre Wedding Photographer Ahmedabad | KD Creation',
       description:
-        'Editorial pre-wedding photography and 4K concept couple films in Ahmedabad & Gujarat by KD Creation — Polo Forest, Adalaj Stepwell, Kutch & luxury resorts.',
+        'Explore creative pre-wedding photography and cinematic pre-wedding films by KD Creation in Ahmedabad and across Gujarat.',
       canonicalPath: '/pre-wedding-photographer-ahmedabad',
       keywords:
-        'Pre Wedding Photographer Ahmedabad, Pre Wedding Photography Ahmedabad, Pre Wedding Films Gujarat, Couple Photoshoot Ahmedabad, KD Creation',
+        'Pre Wedding Photographer Ahmedabad, Pre-Wedding Photography & Films in Ahmedabad, Cinematic Pre-Wedding Films Gujarat, Couple Photoshoot Ahmedabad, KD Creation',
       ogImage: '/assets/service-prewedding-rakhi.jpg',
       breadcrumbs: [
         { name: 'Home', path: '/' },
-        { name: 'Pre-Wedding Photographer Ahmedabad', path: '/pre-wedding-photographer-ahmedabad' },
+        { name: 'Pre-Wedding Photography Ahmedabad', path: '/pre-wedding-photographer-ahmedabad' },
       ],
       schemaId: 'schema-pre-wedding',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'Service',
-        name: 'Pre-Wedding Photography & 4K Couple Films',
+        name: 'Pre-Wedding Photography & Films in Ahmedabad',
         serviceType: 'Pre-Wedding Photography and Videography',
         provider: {
           '@type': 'LocalBusiness',
@@ -37,7 +37,7 @@ export const PreWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToH
         },
         areaServed: ['Ahmedabad', 'Gujarat', 'Rajasthan', 'India'],
         description:
-          'Concept pre-wedding photography, wardrobe coordination, and 4K couple teaser films by KD Creation.',
+          'Explore creative pre-wedding photography and cinematic pre-wedding films by KD Creation in Ahmedabad and across Gujarat.',
       },
     });
   }, []);
@@ -50,7 +50,7 @@ export const PreWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToH
         <div className="flex items-center gap-2 text-xs font-mono text-gold mb-8">
           <button onClick={onBackToHome} className="hover:underline">Home</button>
           <span>/</span>
-          <span className="text-white">Pre Wedding Photographer Ahmedabad</span>
+          <span className="text-white">Pre-Wedding Photography &amp; Films in Ahmedabad</span>
         </div>
 
         {/* Hero Section */}
@@ -60,7 +60,7 @@ export const PreWeddingPhotographerAhmedabad: React.FC<PageProps> = ({ onBackToH
               Concept Love Story Films & Editorial Photoshoots
             </span>
             <h1 className="text-4xl sm:text-6xl font-serif-luxury font-bold leading-tight mb-6">
-              Pre-Wedding Photography & Films in <span className="text-gold-gradient italic font-normal">Ahmedabad & Gujarat</span>
+              Pre-Wedding Photography &amp; <span className="text-gold-gradient italic font-normal">Films</span> in Ahmedabad
             </h1>
             <p className="text-base sm:text-lg text-[#F5F2EB]/80 leading-relaxed mb-8">
               Capture your story before the wedding celebrations begin. KD Creation directs editorial pre-wedding photoshoots and 4K concept teaser films at iconic heritage stepwells, royal palaces, desert dunes, and luxury resorts across Gujarat and India.
