@@ -47,14 +47,11 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ onComplete }) => {
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             className="relative flex flex-col items-center mb-10"
           >
-            <div className="relative p-5 rounded-2xl border border-gold/30 bg-obsidian-100/90 backdrop-blur-md shadow-2xl overflow-hidden max-w-[200px] sm:max-w-[230px]">
-              <img
-                src={SITE_CONFIG.brand.officialLogo}
-                alt={SITE_CONFIG.brand.logoAlt}
-                className="w-full h-auto object-contain brightness-105"
-              />
-              <div className="absolute inset-0 border border-gold/30 rounded-2xl pointer-events-none" />
-            </div>
+            <img
+              src={SITE_CONFIG.brand.officialLogo}
+              alt={SITE_CONFIG.brand.logoAlt}
+              className="w-52 sm:w-64 h-auto object-contain"
+            />
           </motion.div>
 
           {/* Cinematic Loading Status */}

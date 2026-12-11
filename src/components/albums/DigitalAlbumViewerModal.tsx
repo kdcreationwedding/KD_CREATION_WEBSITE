@@ -277,8 +277,8 @@ export const DigitalAlbumViewerModal: React.FC<DigitalAlbumViewerModalProps> = (
         <div className="flex items-center gap-3">
           <img
             src={getAssetPath(SITE_CONFIG.brand.officialLogo)}
-            alt="KD CREATION Logo"
-            className="h-7 sm:h-8 object-contain"
+            alt="KD CREATIONS Logo"
+            className="h-10 sm:h-11 w-auto object-contain"
           />
           <div className="hidden md:block text-left border-l border-gold/30 pl-3">
             <span className="text-xs font-serif-luxury font-bold text-gold block">

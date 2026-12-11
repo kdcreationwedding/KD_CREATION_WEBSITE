@@ -76,13 +76,11 @@ export const InstagramFeed: React.FC = () => {
           {/* Header Bar inside Panel */}
           <div className="p-4 rounded-2xl bg-[#2B050B] border border-gold/20 flex items-center justify-between">
             <div className="flex items-center gap-3.5">
-              <div className="w-11 h-11 rounded-full border border-gold bg-[#3B0811] p-1.5 shadow-md flex items-center justify-center overflow-hidden">
-                <img
-                  src={SITE_CONFIG.brand.officialLogo}
-                  alt="KD CREATIONS Official Monogram"
-                  className="w-full h-full object-contain"
-                />
-              </div>
+              <img
+                src={SITE_CONFIG.brand.officialLogo}
+                alt="KD CREATIONS Official Monogram"
+                className="w-12 h-12 sm:w-14 sm:h-14 object-contain shrink-0"
+              />
               <div>
                 <div className="flex items-center gap-2">
                   <span className="text-sm font-bold text-gold tracking-wider">

@@ -40,13 +40,11 @@ export const ClientPortalModal: React.FC<ClientPortalModalProps> = ({
           {/* Header */}
           <div className="p-6 bg-[#2B050B] border-b border-gold/30 flex items-center justify-between sticky top-0 z-20">
             <div className="flex items-center gap-3.5">
-              <div className="w-11 h-11 rounded-2xl border border-gold/40 bg-[#3B0811] p-1 shadow-md">
-                <img
-                  src={SITE_CONFIG.brand.officialLogo}
-                  alt="KD CREATION Official Logo"
-                  className="w-full h-full object-contain rounded-lg"
-                />
-              </div>
+              <img
+                src={SITE_CONFIG.brand.officialLogo}
+                alt="KD CREATIONS Official Logo"
+                className="h-12 sm:h-14 w-auto object-contain shrink-0"
+              />
               <div>
                 <span className="text-[10px] tracking-[0.25em] font-serif-luxury font-extrabold text-gold uppercase block">
                   VIP CLIENT WEDDING PORTAL

@@ -57,13 +57,11 @@ export const AdminLoginModal: React.FC<AdminLoginModalProps> = ({
 
           {/* Header Monogram */}
           <div className="text-center space-y-4 mb-8">
-            <div className="w-16 h-16 rounded-2xl border border-gold/40 bg-[#3B0811] p-2 mx-auto shadow-xl flex items-center justify-center">
-              <img
-                src={SITE_CONFIG.brand.officialLogo}
-                alt="KD CREATION Official Logo"
-                className="w-full h-full object-contain rounded-lg"
-              />
-            </div>
+            <img
+              src={SITE_CONFIG.brand.officialLogo}
+              alt="KD CREATIONS Official Logo"
+              className="h-20 sm:h-24 w-auto mx-auto object-contain"
+            />
 
             <div>
               <span className="text-[10px] tracking-[0.25em] font-serif-luxury font-extrabold text-gold uppercase block mb-1">

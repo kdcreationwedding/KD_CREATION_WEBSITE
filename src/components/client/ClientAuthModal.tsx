@@ -63,13 +63,11 @@ export const ClientAuthModal: React.FC<ClientAuthModalProps> = ({
 
           {/* Top Brand Logo Header */}
           <div className="text-center space-y-3 mb-6">
-            <div className="w-14 h-14 rounded-2xl border border-gold/40 bg-[#2B050B] p-1.5 mx-auto shadow-xl flex items-center justify-center">
-              <img
-                src={SITE_CONFIG.brand.officialLogo}
-                alt="KD CREATION Official Logo"
-                className="w-full h-full object-contain rounded-lg"
-              />
-            </div>
+            <img
+              src={SITE_CONFIG.brand.officialLogo}
+              alt="KD CREATIONS Official Logo"
+              className="h-20 w-auto mx-auto object-contain"
+            />
 
             <div>
               <span className="text-[10px] tracking-[0.25em] font-serif-luxury font-extrabold text-gold uppercase block">
