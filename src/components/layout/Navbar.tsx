@@ -52,15 +52,10 @@ export const Navbar: React.FC<NavbarProps> = ({
   const handleLogoClick = (e: React.MouseEvent) => {
     e.preventDefault();
     setMobileMenuOpen(false);
-    if (window.location.pathname === '/' || window.location.pathname === '') {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      window.history.pushState(null, '', '/');
-    } else {
-      window.history.pushState({}, '', '/');
-      window.dispatchEvent(new PopStateEvent('popstate'));
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      if (onNavigateHome) onNavigateHome();
-    }
+    window.history.pushState({}, '', '/');
+    window.dispatchEvent(new PopStateEvent('popstate'));
+    if (onNavigateHome) onNavigateHome();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -234,22 +229,27 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="fixed inset-x-4 top-[64px] sm:top-[74px] z-50 rounded-3xl bg-[#2B050B]/95 backdrop-blur-2xl border border-gold/40 p-6 shadow-[0_20px_50px_rgba(0,0,0,0.8)] lg:hidden max-h-[85vh] overflow-y-auto"
             >
               <div className="flex flex-col gap-4 items-center text-center py-1">
-                {/* Brand Logo in Menu */}
-                <div className="flex items-center justify-center gap-3 py-2 w-full">
+                {/* Brand Logo in Menu (Clickable -> Home) */}
+                <a
+                  href="/"
+                  onClick={handleLogoClick}
+                  className="flex items-center justify-center gap-3 py-2 w-full cursor-pointer group"
+                  aria-label="KD CREATION Home"
+                >
                   <img
                     src={SITE_CONFIG.brand.officialLogo}
                     alt={SITE_CONFIG.brand.logoAlt}
-                    className="h-14 w-auto object-contain block shrink-0"
+                    className="h-14 w-auto object-contain block shrink-0 transition-transform duration-300 group-hover:scale-105"
                   />
                   <div className="flex flex-col items-center justify-center text-center leading-none">
-                    <span className="text-sm font-serif-luxury font-bold text-gold tracking-[0.2em] pl-[0.2em] uppercase leading-none">
+                    <span className="text-sm font-serif-luxury font-bold text-gold tracking-[0.2em] pl-[0.2em] uppercase leading-none group-hover:text-gold-light transition-colors">
                       KD CREATION
                     </span>
                     <span className="text-[9px] text-[#F5F2EB]/75 tracking-[0.16em] pl-[0.16em] uppercase font-semibold leading-none mt-1.5">
                       LUXURY WEDDING FILMS
                     </span>
                   </div>
-                </div>
+                </a>
 
                 {/* Nav Links */}
                 <div className="flex flex-col gap-2 w-full">

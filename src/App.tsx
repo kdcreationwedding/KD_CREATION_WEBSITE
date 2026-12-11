@@ -405,8 +405,10 @@ const parseAlbumFromLocation = (): { slug: string; encodedData: string; isDirect
     );
   }
 
-  // Render Dedicated SEO Landing Pages if URL matches
   const navigateHome = () => {
+    setIsChatOpen(false);
+    setVideoModalState({ isOpen: false, url: '', title: '' });
+    setIsClientAuthOpen(false);
     window.history.pushState({}, '', '/');
     setCurrentPath('/');
     window.scrollTo({ top: 0, behavior: 'smooth' });

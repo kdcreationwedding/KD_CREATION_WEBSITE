@@ -40,6 +40,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
               onClick={(e) => {
                 e.preventDefault();
                 window.history.pushState({}, '', '/');
+                window.dispatchEvent(new PopStateEvent('popstate'));
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
               className="inline-block cursor-pointer py-2"
