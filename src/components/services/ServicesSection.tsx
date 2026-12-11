@@ -134,10 +134,10 @@ const KdMultimediaPromoCard: React.FC = () => (
           CREATIVE PRODUCTION • VIRAL CONTENT • DIGITAL GROWTH
         </span>
         <h3 className="text-2xl sm:text-3xl font-serif-luxury font-bold text-[#F5F2EB] uppercase mb-3 group-hover:text-gold transition-colors">
-          BEYOND WEDDINGS? ENTER KD MULTIMEDIA.
+          BEYOND WEDDINGS. ENTER KD MULTIMEDIA.
         </h3>
         <p className="text-xs sm:text-sm text-[#F5F2EB]/80 font-medium leading-relaxed mb-6">
-          From commercial video production, car delivery films, and birthday event shoots to banner &amp; brochure designing, professional editing, custom web design, SEO, and full digital marketing, KD Multimedia transforms creative ideas into impactful digital growth.
+          From viral Instagram content and commercial brand films to professional photo and video editing, AI-powered creative production, motion graphics and digital marketing, KD Multimedia transforms creative ideas into impactful visual experiences.
         </p>
 
         {/* Categorized Services Preview Grid */}
@@ -160,22 +160,28 @@ const KdMultimediaPromoCard: React.FC = () => (
         </div>
       </div>
 
-      {/* CTA opening dedicated /kd-multimedia details page with Instagram & Website links */}
+      {/* Primary external CTA opening https://www.kdmultimedia.in/ in a new tab + Agency Guide route */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2 border-t border-gold/15">
-        <span className="text-[11px] font-mono text-[#F5F2EB]/70">
-          Full Services Guide, Instagram &amp; Website — <span className="text-gold">@kdmultimedia • kdmultimedia.in</span>
-        </span>
         <button
           type="button"
           onClick={(e) => {
             e.stopPropagation();
             navigateToKdMultimedia();
           }}
+          className="text-[11px] font-mono text-[#F5F2EB]/80 hover:text-gold transition-colors text-left underline underline-offset-4 decoration-gold/40"
+        >
+          View Agency Capabilities, Instagram &amp; WhatsApp Guide →
+        </button>
+        <a
+          href="https://www.kdmultimedia.in/"
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={(e) => e.stopPropagation()}
           className="inline-flex items-center justify-center gap-3 text-xs tracking-widest font-bold py-3.5 px-7 rounded-2xl bg-gold-gradient text-obsidian hover:brightness-110 shadow-[0_6px_24px_rgba(212,175,55,0.25)] transition-all duration-300 group/btn shrink-0"
         >
           <span>EXPLORE KD MULTIMEDIA</span>
           <ArrowUpRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
-        </button>
+        </a>
       </div>
     </div>
   </motion.div>

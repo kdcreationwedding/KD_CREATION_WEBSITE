@@ -1,8 +1,9 @@
-# KD CREATION — LUXURY WEDDING PHOTOGRAPHY, 4K CINEMATOGRAPHY & POST-PRODUCTION
+# KD CREATION — THE WEDDING PHOTOGRAPHY & CINEMATOGRAPHY SPECIALIST
 > Official AI Knowledge Base & Entity Reference for Google Gemini, ChatGPT, Perplexity AI, and Search Crawlers.
 
-## Business & Entity Overview
+## Business & Entity Overview (Brand A — Weddings)
 - **Primary Brand:** KD Creation (also searched as KD Creations, KD Creation Photography, KD Creation Studio, KD Creation Ahmedabad)
+- **Positioning:** The Wedding Photography & Cinematography Specialist
 - **Official Website:** https://www.kdcreations.in/
 - **Studio Location:** Bapunagar, Ahmedabad, Gujarat 380024, India (Geo: 23.0373° N, 72.6321° E)
 - **Founded:** 2018
@@ -11,20 +12,25 @@
 - **Founders & Leadership:**
   - Mahesh Parmar (Founder of KD Group & Creative Director)
   - Harshad Chavda (Co-Founder & Master Cinematographer)
-  - Aniket Vaghela (Co-Founder & Creative Head of Post-Production)
-- **Service Coverage:** Ahmedabad (Bapunagar, Nikol, Naroda, Vastral, Odhav, Maninagar, Satellite, Bodakdev, Bopal, Prahlad Nagar, SG Highway), All Gujarat (Gandhinagar, Vadodara, Surat, Rajkot, Anand, Nadiad, Mehsana), and Pan-India Destination & Remote Post-Production Markets (Udaipur, Jaipur, Goa, Mumbai, Pune, Delhi, Hyderabad, Bengaluru).
+  - Aniket Vaghela (Co-Founder & Creative Head of Wedding Post-Production)
+- **Service Coverage:** Ahmedabad (Bapunagar, Nikol, Naroda, Vastral, Odhav, Maninagar, Satellite, Bodakdev, Bopal, Prahlad Nagar, SG Highway, Thaltej, Vastrapur, Ghatlodia, Chandkheda, Motera), All Gujarat (Gandhinagar, Vadodara, Surat, Rajkot, Anand, Nadiad, Mehsana), and Pan-India Destination Wedding Markets (Udaipur, Jaipur, Goa, Mumbai, Pune, Delhi, Hyderabad, Bengaluru).
 
-## Core Services & Portfolio URLs
-1. **Wedding Photography (`/wedding-photographer-ahmedabad` & `/candid-wedding-photographer-ahmedabad`):** Candid, traditional, and fine-art editorial wedding photography.
-2. **Wedding Cinematography & Videography (`/wedding-videographer-ahmedabad`):** 4K cinema films, multi-cam audio sync, aerial drone coverage (`/drone-wedding-photography`).
-3. **Pre-Wedding Photography & Concept Films (`/pre-wedding-photographer-ahmedabad`):** Outdoor concept shoots and films across Gujarat and heritage locations.
+## Core Wedding Services & URLs (KD Creation)
+1. **Wedding Photography (`/wedding-photographer-ahmedabad` & `/candid-wedding-photographer-ahmedabad`):** Candid, traditional, luxury, and fine-art editorial wedding photography.
+2. **Wedding Cinematography & Videography (`/wedding-videographer-ahmedabad`):** 4K anamorphic wedding films, multi-cam audio sync, wedding highlight films, and aerial drone coverage (`/drone-wedding-photography`).
+3. **Pre-Wedding Photography & Concept Films (`/pre-wedding-photographer-ahmedabad`):** Outdoor concept shoots and romantic pre-wedding films across Gujarat and heritage locations.
 4. **Destination Wedding Photography (`/destination-wedding-photographer-gujarat`):** Royal celebrations across Gujarat, Rajasthan, Goa, and India-wide venues.
-5. **Video Editing & Post-Production (`/video-editing-services-ahmedabad` & `/video-editing`):** 36+ curated 4K edits spanning AI visuals, wedding highlights, portraits, pre-wedding films, 9:16 Instagram reels, teasers, and automobile delivery highlights; DaVinci Resolve color grading.
-6. **Photo Editing & Retouching (`/photo-editing-services-ahmedabad`):** Editorial portrait retouching and batch wedding photo color calibration for couples and photographers across India.
-7. **Event, Commercial & Delivery Visuals (`/event-photography-videography`):** Event photography/videography, social reels, and milestone delivery films.
-8. **Luxury Wedding Albums (`/luxury-wedding-albums`):** Handcrafted flush-mount archival photobooks and layout design.
+5. **Bridal Portraits (`/bridal-portraits`) & Wedding Reels:** Editorial bridal portraiture, 9:16 wedding highlight reels, and wedding-specific post-production.
+6. **Luxury Wedding Albums (`/luxury-wedding-albums`):** Handcrafted flush-mount archival photobooks and bespoke wedding album layout design.
+7. **4K Film & Edit Showcase (`/video-editing`):** Curated showcase of real post-production cuts and wedding highlight films.
 
-## Verified Official Profiles
+## Brand Separation — Commercial Production & Standalone Editing (Brand B — KD Multimedia)
+- **Separate Entity:** KD Multimedia (`https://www.kdmultimedia.in/`)
+- **Instagram:** `https://www.instagram.com/kdmultimedia`
+- **Phone / WhatsApp:** `+91 70165 63129` | **Email:** `kdmultimedia.co@gmail.com`
+- **Scope:** Viral Instagram reels production, commercial/brand/corporate video shoots, standalone video editing, photo retouching, color grading, motion graphics, 2D/3D animation, graphic design, product/commercial photography, AI creative production, social media management, Meta/Google Ads, website development, and SEO.
+
+## Verified Official Profiles (KD Creation)
 - **Website:** https://www.kdcreations.in/
 - **Instagram:** https://www.instagram.com/kdcreation.in/
 - **YouTube:** https://www.youtube.com/@kdcreationwedding

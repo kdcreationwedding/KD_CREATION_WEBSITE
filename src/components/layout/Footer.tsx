@@ -64,16 +64,19 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
             <div className="pt-2">
               <div className="inline-flex flex-col gap-1 px-4 py-3 rounded-xl bg-[#2A050B]/85 border border-gold/25 max-w-sm">
                 <span className="text-[10px] font-mono tracking-[0.2em] text-gold/90 uppercase font-bold">
-                  CREATIVE &amp; COMMERCIAL PRODUCTION
+                  COMMERCIAL PRODUCTION &amp; EDITING
                 </span>
+                <p className="text-[11px] text-[#F5F2EB]/75 leading-snug">
+                  For commercial content production, creative campaigns and standalone editing services, explore KD Multimedia.
+                </p>
                 <a
                   href="https://www.kdmultimedia.in/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs font-semibold text-[#F5F2EB] hover:text-gold transition-colors inline-flex items-center gap-1.5"
+                  className="text-xs font-semibold text-gold hover:text-white transition-colors inline-flex items-center gap-1.5 pt-0.5"
                 >
-                  <span>Explore KD Multimedia — https://www.kdmultimedia.in/</span>
-                  <span className="text-gold">↗</span>
+                  <span>https://www.kdmultimedia.in/</span>
+                  <span>↗</span>
                 </a>
               </div>
             </div>
@@ -82,7 +85,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
           {/* Quick Navigation Links */}
           <div className="md:col-span-3 space-y-4">
             <h4 className="text-xs tracking-[0.25em] font-serif-luxury font-extrabold text-gold uppercase">
-              SERVICES &amp; LOCATIONS
+              WEDDING SERVICES &amp; LOCATIONS
             </h4>
             <ul className="space-y-2 text-xs font-bold text-[#F5F2EB]/90">
               <li><a href="/wedding-photographer-ahmedabad" className="hover:text-gold transition-colors">Wedding Photographer Ahmedabad</a></li>
@@ -90,16 +93,14 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
               <li><a href="/wedding-videographer-ahmedabad" className="hover:text-gold transition-colors">Wedding Videography &amp; Cinema</a></li>
               <li><a href="/pre-wedding-photographer-ahmedabad" className="hover:text-gold transition-colors">Pre-Wedding Photography &amp; Films</a></li>
               <li><a href="/destination-wedding-photographer-gujarat" className="hover:text-gold transition-colors">Destination Weddings (Gujarat &amp; India)</a></li>
-              <li><a href="/video-editing-services-ahmedabad" className="hover:text-gold transition-colors text-gold">Video Editing, Color Grading &amp; Reels</a></li>
-              <li><a href="/video-editing" className="hover:text-gold transition-colors text-gold">Video Editing Portfolio (36+ 4K Edits)</a></li>
-              <li><a href="/photo-editing-services-ahmedabad" className="hover:text-gold transition-colors">Photo Editing &amp; Retouching Services</a></li>
-              <li><a href="/event-photography-videography" className="hover:text-gold transition-colors">Event, Brand &amp; Delivery Coverage</a></li>
               <li><a href="/luxury-wedding-albums" className="hover:text-gold transition-colors">Luxury Albums &amp; Photobook Design</a></li>
               <li><a href="/bridal-portraits" className="hover:text-gold transition-colors">Bridal Portraits Ahmedabad</a></li>
               <li><a href="/drone-wedding-photography" className="hover:text-gold transition-colors">Drone &amp; Aerial Cinematography</a></li>
+              <li><a href="/video-editing" className="hover:text-gold transition-colors">4K Film &amp; Reel Portfolio Showcase</a></li>
               <li><a href="/real-weddings/royal-belvedere-club-wedding-ahmedabad" className="hover:text-gold transition-colors">Belvedere Club Real Wedding Story</a></li>
               <li><a href="/blog/pre-wedding-shoot-locations-gujarat" className="hover:text-gold transition-colors">Top Pre-Wedding Locations Gujarat</a></li>
               <li><a href="/wedding-photography-cost-ahmedabad" className="hover:text-gold transition-colors">Packages &amp; Booking Guide</a></li>
+              <li><a href="/kd-multimedia" className="hover:text-gold transition-colors text-gold">KD Multimedia Agency Portal</a></li>
             </ul>
           </div>
 

@@ -406,15 +406,15 @@ const homepageNoscript = `
   <noscript>
     <div style="padding: 2.5rem 1.5rem; max-width: 1200px; margin: 0 auto; color: #F5F2EB; background: #1C0307;">
       <h1>Wedding Photography &amp; Cinematography in Ahmedabad</h1>
-      <p>Creating Timeless Wedding Films, Stunning Photographs and Cinematic Stories. Discover KD Creation Photography in Ahmedabad for wedding photography, cinematic films, pre-wedding shoots, professional photo editing and video editing.</p>
+      <p>Creating Timeless Wedding Films, Stunning Photographs and Cinematic Stories. Discover KD Creation Photography in Ahmedabad for luxury wedding photography, 4K wedding cinematography, pre-wedding films, heirloom wedding albums and bespoke wedding post-production. For commercial video production, standalone editing and digital growth, visit partner agency KD Multimedia (https://www.kdmultimedia.in/).</p>
       <ul>
         <li><a href="/wedding-photographer-ahmedabad">Wedding Photography Ahmedabad</a></li>
+        <li><a href="/candid-wedding-photographer-ahmedabad">Candid Wedding Photography Ahmedabad</a></li>
         <li><a href="/wedding-videographer-ahmedabad">Wedding Videography &amp; 4K Films</a></li>
         <li><a href="/pre-wedding-photographer-ahmedabad">Pre-Wedding Photography &amp; Films</a></li>
-        <li><a href="/photo-editing-services-ahmedabad">Photo Editing &amp; Retouching</a></li>
-        <li><a href="/video-editing-services-ahmedabad">Video Editing &amp; Color Grading</a></li>
+        <li><a href="/destination-wedding-photographer-gujarat">Destination Wedding Photography Gujarat</a></li>
         <li><a href="/luxury-wedding-albums">Wedding Album Designing</a></li>
-        <li><a href="/kd-multimedia">KD Multimedia</a></li>
+        <li><a href="/kd-multimedia">KD Multimedia Partner Portal</a></li>
       </ul>
       <p>Established 2018 • Bapunagar, Ahmedabad, Gujarat 380024 • +91 90330 32922 • kdcreationwedding@gmail.com</p>
     </div>

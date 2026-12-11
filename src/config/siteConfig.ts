@@ -64,7 +64,7 @@ export const SITE_CONFIG = {
   brand: {
     name: "KD CREATION",
     tagline: "WE TURN YOUR WEDDING INTO A TIMELESS FILM.",
-    subheading: "Wedding Photography • Cinematography • Video Production • Editing",
+    subheading: "Luxury Wedding Photography • 4K Cinematography • Pre-Wedding Films • Heirloom Albums",
     officialLogo: "/assets/kd-logo.png",
     logoAlt: "KD CREATIONS Official Monogram Brand Logo",
     foundedYear: 2018,

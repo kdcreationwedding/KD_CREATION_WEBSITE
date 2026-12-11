@@ -14,25 +14,25 @@ export const FAQS: FaqItem[] = [
     id: 'faq-brand',
     category: 'BRAND & STUDIO IDENTITY',
     question: 'Who is KD Creation Photography and what services do you provide in Ahmedabad?',
-    answer: 'KD Creation Photography (also widely known as KD Creation and KD Creations) is Ahmedabad’s premier luxury wedding photography and 4K cinema studio based in Bapunagar, Ahmedabad, Gujarat. Founded by Mahesh Parmar, Harshad Chavda, and Aniket Vaghela, our studio provides six core services: Luxury Wedding Photography, 4K Anamorphic Wedding Cinematography, Pre-Wedding Concept Shoots, Professional Photo Editing, High-End Video Editing, and Bespoke Heirloom Album Designing.'
+    answer: 'KD Creation Photography (also widely known as KD Creation and KD Creations) is Ahmedabad’s specialist luxury wedding photography and 4K wedding cinematography studio based in Bapunagar, Ahmedabad, Gujarat. Founded by Mahesh Parmar, Harshad Chavda, and Aniket Vaghela, our studio focuses exclusively on Candid & Traditional Wedding Photography, 4K Anamorphic Wedding Cinematography, Pre-Wedding Concept Shoots, Destination Weddings, Wedding Reels, and Bespoke Heirloom Album Designing.'
   },
   {
     id: 'faq-disambiguation',
     category: 'BRAND & STUDIO IDENTITY',
     question: 'How is KD Creation Photography distinguished from other businesses named KD Creation in Ahmedabad?',
-    answer: 'KD Creation Photography (official website: https://www.kdcreations.in/) is an exclusive visual arts and wedding cinematography atelier based in Bapunagar, Ahmedabad. We are completely independent from industrial packaging, box manufacturing (e.g. in Narol), textile, or clothing firms that share similar brand initials in Ahmedabad.'
+    answer: 'KD Creation Photography (official website: https://www.kdcreations.in/) is an exclusive luxury wedding photography and cinematography atelier based in Bapunagar, Ahmedabad. We are completely independent from industrial packaging, box manufacturing, textile, or clothing firms sharing similar brand initials in Ahmedabad, and distinct from our sister commercial agency KD Multimedia (https://www.kdmultimedia.in/).'
   },
   {
     id: 'faq-1',
     category: 'AHMEDABAD & GUJARAT COVERAGE',
     question: 'What makes KD Creation stand out for luxury wedding photography in Ahmedabad?',
-    answer: 'Established in 2018 in Bapunagar, Ahmedabad by Mahesh Parmar, Harshad Chavda, and Aniket Vaghela, KD Creation Photography blends 4K cinema camera direction, genuine candid storytelling, fine-art bridal portraiture, and in-house DaVinci Resolve color grading across Ahmedabad, Gujarat, and Pan-India destinations.'
+    answer: 'Established in 2018 in Bapunagar, Ahmedabad by Mahesh Parmar, Harshad Chavda, and Aniket Vaghela, KD Creation Photography blends 4K cinema camera direction, genuine candid storytelling, fine-art bridal portraiture, and in-house wedding post-production across Ahmedabad, Gujarat, and Pan-India destinations.'
   },
   {
     id: 'faq-services',
-    category: 'SERVICES & POST-PRODUCTION',
-    question: 'Do you offer standalone photo editing, video editing, reel editing, and event coverage?',
-    answer: 'Yes. In addition to full wedding coverage, KD Creation Photography runs an in-house post-production studio offering DaVinci Resolve 4K wedding video editing, color grading, Instagram reel editing, magazine-grade photo retouching, heirloom album design, and event/delivery film coverage for clients across Ahmedabad, Gujarat, and remotely across India.'
+    category: 'BRAND SEPARATION & POST-PRODUCTION',
+    question: 'Does KD Creation offer standalone commercial video editing, brand shoots, or viral reel production?',
+    answer: 'KD Creation handles wedding-specific editing and color grading as an integral part of our wedding photography and cinematography deliverables. For all standalone video editing, photo retouching, viral Instagram reels, commercial brand shoots, corporate events, website design, and digital marketing, our sister agency KD Multimedia (https://www.kdmultimedia.in/) serves clients across Ahmedabad, Gujarat, and India.'
   },
   {
     id: 'faq-2',
@@ -44,19 +44,19 @@ export const FAQS: FaqItem[] = [
     id: 'faq-3',
     category: 'DESTINATION WEDDINGS',
     question: 'Do you cover destination weddings outside Ahmedabad in Udaipur, Goa, or across India?',
-    answer: 'Yes. KD Creation travels with dedicated photography and cinematography crews across Gujarat (Gandhinagar, Vadodara, Surat, Rajkot) as well as Udaipur, Jaipur, Goa, Mumbai, Delhi, and destination venues across India.'
+    answer: 'Yes. KD Creation travels with dedicated wedding photography and cinematography crews across Gujarat (Gandhinagar, Vadodara, Surat, Rajkot) as well as Udaipur, Jaipur, Goa, Mumbai, Delhi, and destination venues across India.'
   },
   {
     id: 'faq-4',
     category: 'DELIVERY TIMELINES',
     question: 'How quickly do we receive our wedding photos, 4K cinema films, and reels?',
-    answer: 'We deliver express 48-hour rush social teasers/reels, private online gallery delivery for edited candid photos, and custom master 4K films alongside handcrafted heirloom albums as scheduled in your commission brief.'
+    answer: 'We deliver express 48-hour rush wedding social teasers/reels, private online gallery delivery for color-graded candid photos, and custom master 4K wedding films alongside handcrafted heirloom albums as scheduled in your commission brief.'
   },
   {
     id: 'faq-6',
     category: 'BOOKING & AVAILABILITY',
     question: 'How far in advance should we book KD Creation Photography for wedding dates?',
-    answer: 'We recommend reserving your dates 4 to 8 months in advance for peak Gujarati wedding muhurat dates (November to March). For standalone remote photo editing, video editing, or reel production, turnaround slots are available year-round.'
+    answer: 'We recommend reserving your dates 4 to 8 months in advance for peak Gujarati wedding muhurat dates (November to March) to secure availability for your wedding photography and 4K cinema film team.'
   }
 ];
 

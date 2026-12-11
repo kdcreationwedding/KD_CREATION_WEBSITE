@@ -44,6 +44,7 @@ const CANONICAL_URLS = [
   { path: "/blog/pre-wedding-shoot-locations-gujarat", changefreq: "monthly", priority: "0.85" },
   { path: "/about", changefreq: "monthly", priority: "0.75" },
   { path: "/contact", changefreq: "monthly", priority: "0.85" },
+  { path: "/kd-multimedia", changefreq: "monthly", priority: "0.70" },
 ];
 
 // 1. Generate Main XML Sitemap

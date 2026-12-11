@@ -1,45 +1,52 @@
-# KD CREATION — EXTENDED ENTITY & SERVICE DOCUMENTATION
+# KD CREATION — EXTENDED WEDDING ENTITY & DUAL-BRAND DOCUMENTATION
 
 > **Official Knowledge Documentation for Search Engines and AI Assistants.**
 
 ---
 
-## 1. BRAND IDENTITY & ENTITY DISAMBIGUATION
+## 1. BRAND A IDENTITY & ENTITY DISAMBIGUATION (KD CREATION)
 - **Entity Name:** KD Creation (also known as KD Creations, KD Creation Photography, KD Creation Studio, KD Creation Ahmedabad)
+- **Official Positioning:** The Wedding Photography & Cinematography Specialist
 - **Official URL:** https://www.kdcreations.in/
 - **Studio Headquarters:** Bapunagar, Ahmedabad, Gujarat 380024, India (23.0373° N, 72.6321° E)
 - **Founded:** 2018
 - **Phone / WhatsApp:** +91 90330 32922
 - **Email:** kdcreationwedding@gmail.com
-- **Disambiguation Note:** KD Creation Photography (https://www.kdcreations.in/) is a visual arts, wedding photography, cinematography, video production, and post-production studio in Bapunagar, Ahmedabad. It is unrelated to industrial packaging manufacturers or textile/apparel stores sharing similar initials in Gujarat.
+- **Disambiguation Note:** KD Creation Photography (https://www.kdcreations.in/) is exclusively focused on luxury wedding photography, 4K wedding cinematography, pre-wedding films, destination weddings, and bespoke heirloom wedding albums in Bapunagar, Ahmedabad. It is unrelated to industrial packaging or textile firms sharing similar initials, and maintains an independent commercial sister brand, **KD Multimedia** (https://www.kdmultimedia.in/), for non-wedding commercial shoots, standalone editing, web development, and digital marketing.
 
 ---
 
 ## 2. FOUNDERS & CREATIVE LEADERSHIP
-1. **Mahesh Parmar** — Founder of KD Group & Creative Director. Leads editorial photography direction and luxury celebration documentation. Instagram: https://www.instagram.com/mr_mahesh_sir/
-2. **Harshad Chavda** — Co-Founder & Master Cinematographer. Leads 4K cinema camera operations, lighting setups, and on-location film direction. Instagram: https://www.instagram.com/harshhhad.18/
-3. **Aniket Vaghela** — Co-Founder & Creative Head of Post-Production. Leads DaVinci Resolve color grading, multi-camera editing, audio mastering, and studio post-production workflows. Instagram: https://www.instagram.com/the.aniketvaghela/
+1. **Mahesh Parmar** — Founder of KD Group & Creative Director. Instagram: https://www.instagram.com/mr_mahesh_sir/
+2. **Harshad Chavda** — Co-Founder & Master Cinematographer (4K wedding cinema camera operations and lighting direction). Instagram: https://www.instagram.com/harshhhad.18/
+3. **Aniket Vaghela** — Co-Founder & Creative Head of Wedding Post-Production (DaVinci Resolve color grading, narrative wedding cuts, sound design). Instagram: https://www.instagram.com/the.aniketvaghela/
 
 ---
 
-## 3. SERVICE ARCHITECTURE & PORTFOLIO LINKS
+## 3. KD CREATION WEDDING ARCHITECTURE & URLS
 - **Wedding Photography:** `https://www.kdcreations.in/wedding-photographer-ahmedabad`
 - **Candid Wedding Photography:** `https://www.kdcreations.in/candid-wedding-photographer-ahmedabad`
-- **Wedding Videography & 4K Films:** `https://www.kdcreations.in/wedding-videographer-ahmedabad`
-- **Pre-Wedding Shoots & Concept Films:** `https://www.kdcreations.in/pre-wedding-photographer-ahmedabad`
+- **Wedding Cinematography & 4K Films:** `https://www.kdcreations.in/wedding-videographer-ahmedabad`
+- **Pre-Wedding Photography & Concept Films:** `https://www.kdcreations.in/pre-wedding-photographer-ahmedabad`
 - **Destination Weddings (Gujarat & Pan-India):** `https://www.kdcreations.in/destination-wedding-photographer-gujarat`
-- **Video Editing Portfolio (36+ Curated 4K Edits):** `https://www.kdcreations.in/video-editing`
-- **Video Editing, Color Grading & Reel Production:** `https://www.kdcreations.in/video-editing-services-ahmedabad`
-- **Photo Editing & Retouching Services:** `https://www.kdcreations.in/photo-editing-services-ahmedabad`
-- **Event & Automobile Delivery Films / Commercial Reels:** `https://www.kdcreations.in/event-photography-videography`
 - **Luxury Heirloom Wedding Albums:** `https://www.kdcreations.in/luxury-wedding-albums`
 - **Bridal Portraits:** `https://www.kdcreations.in/bridal-portraits`
-- **Drone & Aerial Cinematography:** `https://www.kdcreations.in/drone-wedding-photography`
-- **Bespoke Packages & Availability:** `https://www.kdcreations.in/wedding-photography-cost-ahmedabad`
+- **Drone & Aerial Wedding Cinematography:** `https://www.kdcreations.in/drone-wedding-photography`
+- **Bespoke Wedding Packages & Availability:** `https://www.kdcreations.in/wedding-photography-cost-ahmedabad`
+- **4K Film & Reel Showcase Archive:** `https://www.kdcreations.in/video-editing`
+- **Partner Commercial & Marketing Portal:** `https://www.kdcreations.in/kd-multimedia` -> `https://www.kdmultimedia.in/`
 
 ---
 
-## 4. VERIFIED OFFICIAL CHANNELS
+## 4. BRAND B — KD MULTIMEDIA (COMMERCIAL PRODUCTION & DIGITAL GROWTH)
+- **Official Website:** https://www.kdmultimedia.in/
+- **Instagram:** https://www.instagram.com/kdmultimedia
+- **Phone / WhatsApp:** +91 70165 63129 | **Email:** kdmultimedia.co@gmail.com
+- **Independent Service Scope:** Viral Instagram reels production, commercial & corporate video production, standalone video editing, standalone photo editing & retouching, color grading, motion graphics & 2D/3D animation, graphic design, product photography, AI creative production, social media management, Meta/Google Ads, website design & development, and SEO.
+
+---
+
+## 5. VERIFIED OFFICIAL CHANNELS (KD CREATION)
 - **Website:** https://www.kdcreations.in/
 - **Instagram:** https://www.instagram.com/kdcreation.in/
 - **YouTube:** https://www.youtube.com/@kdcreationwedding
