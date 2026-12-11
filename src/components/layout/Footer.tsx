@@ -58,6 +58,24 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
             <p className="text-xs text-[#F5F2EB]/80 font-semibold max-w-sm leading-relaxed">
               KD CREATION creates cinematic wedding films, editorial photography, pre-wedding films and timeless visual stories for couples across India and worldwide.
             </p>
+
+            {/* Subtle Cross-Brand Connection to Sister Commercial Production Agency */}
+            <div className="pt-2">
+              <div className="inline-flex flex-col gap-1 px-4 py-3 rounded-xl bg-[#2A050B]/85 border border-gold/25 max-w-sm">
+                <span className="text-[10px] font-mono tracking-[0.2em] text-gold/90 uppercase font-bold">
+                  CREATIVE &amp; COMMERCIAL PRODUCTION
+                </span>
+                <a
+                  href="https://www.kdmultimedia.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs font-semibold text-[#F5F2EB] hover:text-gold transition-colors inline-flex items-center gap-1.5"
+                >
+                  <span>Explore KD Multimedia — https://www.kdmultimedia.in/</span>
+                  <span className="text-gold">↗</span>
+                </a>
+              </div>
+            </div>
           </div>
 
           {/* Quick Navigation Links */}
