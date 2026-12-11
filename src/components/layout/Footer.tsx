@@ -42,11 +42,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdminPortal }) => {
               }}
               className="inline-block cursor-pointer"
             >
-              <div className="border border-gold/40 p-2 rounded-xl bg-[#3B0811] shadow-md inline-block max-w-[240px]">
+              <div className="border border-gold/40 p-3 rounded-2xl bg-[#3B0811] shadow-md inline-block max-w-[140px] sm:max-w-[160px]">
                 <img
                   src={SITE_CONFIG.brand.officialLogo}
                   alt={SITE_CONFIG.brand.logoAlt}
-                  className="w-full h-auto object-contain rounded-lg"
+                  className="w-full h-auto object-contain"
                 />
               </div>
             </a>

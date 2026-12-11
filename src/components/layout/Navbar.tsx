@@ -126,11 +126,11 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="group flex items-center gap-2.5 relative focus:outline-none py-0.5 cursor-pointer shrink-0"
               aria-label="KD CREATION Home"
             >
-              <div className="relative h-9 sm:h-10 w-9 sm:w-10 overflow-hidden rounded-xl border border-gold/40 bg-[#3B0811] p-0.5 shadow-[0_4px_15px_rgba(212,175,55,0.2)] transition-all duration-300 group-hover:border-gold group-hover:shadow-[0_4px_20px_rgba(212,175,55,0.4)] flex items-center justify-center">
+              <div className="relative h-9 sm:h-10 w-9 sm:w-10 overflow-hidden rounded-xl border border-gold/40 bg-[#3B0811] p-1 shadow-[0_4px_15px_rgba(212,175,55,0.2)] transition-all duration-300 group-hover:border-gold group-hover:shadow-[0_4px_20px_rgba(212,175,55,0.4)] flex items-center justify-center">
                 <img
                   src={SITE_CONFIG.brand.officialLogo}
                   alt={SITE_CONFIG.brand.logoAlt}
-                  className="h-full w-full object-cover rounded-lg"
+                  className="h-full w-full object-contain"
                 />
               </div>
               <div className="flex flex-col text-left">
@@ -237,12 +237,14 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <div className="flex flex-col gap-4 items-center text-center py-1">
                 {/* Brand Logo in Menu */}
-                <div className="flex items-center gap-3 p-2 rounded-2xl border border-gold/40 bg-[#3B0811] shadow-lg w-full justify-center">
-                  <img
-                    src={SITE_CONFIG.brand.officialLogo}
-                    alt={SITE_CONFIG.brand.logoAlt}
-                    className="w-9 h-9 object-cover rounded-lg border border-gold/30"
-                  />
+                <div className="flex items-center gap-3 p-2.5 rounded-2xl border border-gold/40 bg-[#3B0811] shadow-lg w-full justify-center">
+                  <div className="w-10 h-10 rounded-xl border border-gold/30 bg-[#2B050B] p-1 flex items-center justify-center shrink-0">
+                    <img
+                      src={SITE_CONFIG.brand.officialLogo}
+                      alt={SITE_CONFIG.brand.logoAlt}
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
                   <div className="text-left">
                     <span className="text-sm font-serif-luxury font-bold text-gold tracking-widest block leading-tight">
                       KD CREATION
