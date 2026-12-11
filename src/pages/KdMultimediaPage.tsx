@@ -12,7 +12,6 @@ import {
   Phone,
   Sparkles,
   TrendingUp,
-  Youtube,
 } from 'lucide-react';
 import { applyPageSeo } from '../utils/seoHead';
 import { getAssetUrl } from '../utils/assetHelper';
@@ -93,8 +92,8 @@ const SERVICE_PILLARS = [
         detail: 'Lead-generation funnels, creative ad testing, and targeted performance marketing campaigns.',
       },
       {
-        name: 'YouTube Channel Production & Social Management',
-        detail: 'Consistent monthly content calendars, thumbnails, editing, and brand handle growth.',
+        name: 'Social Media Management & Brand Growth',
+        detail: 'Consistent monthly content calendars, reel strategies, creative direction, and handle growth.',
       },
     ],
   },
@@ -327,15 +326,6 @@ export const KdMultimediaPage: React.FC<KdMultimediaPageProps> = ({
                 >
                   <Mail className="w-3.5 h-3.5" />
                   <span>kdmultimedia.co@gmail.com</span>
-                </a>
-                <a
-                  href="https://www.youtube.com/@kdmultimedia"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-black/40 border border-gold/25 text-gold hover:border-gold transition-colors"
-                >
-                  <Youtube className="w-3.5 h-3.5" />
-                  <span>YouTube @kdmultimedia</span>
                 </a>
               </div>
             </div>

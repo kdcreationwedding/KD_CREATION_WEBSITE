@@ -34,7 +34,7 @@ const KD_MULTIMEDIA_SERVICE_GROUPS = [
       'Website Design & App Development',
       'Search Engine Optimization (SEO)',
       'Meta Ads (IG/FB) & Google Advertising',
-      'YouTube Production & Social Media Management',
+      'Social Media Management & Brand Growth',
     ],
   },
 ];
