@@ -48,6 +48,7 @@ const VenueGulmoharGreens = lazy(() => import('./pages/VenueGulmoharGreens').the
 const BlogPreWeddingLocationsGujarat = lazy(() => import('./pages/BlogPreWeddingLocationsGujarat').then(m => ({ default: m.BlogPreWeddingLocationsGujarat })));
 const RealWeddingBelvedereCaseStudy = lazy(() => import('./pages/RealWeddingBelvedereCaseStudy').then(m => ({ default: m.RealWeddingBelvedereCaseStudy })));
 const VideoEditingPortfolioPage = lazy(() => import('./pages/VideoEditingPortfolioPage').then(m => ({ default: m.VideoEditingPortfolioPage })));
+const KdMultimediaPage = lazy(() => import('./pages/KdMultimediaPage').then(m => ({ default: m.KdMultimediaPage })));
 
 // Lazy-loaded Modal and Overlay Components for Performance Optimization
 const VideoModal = lazy(() => import('./components/video/VideoModal').then(m => ({ default: m.VideoModal })));
@@ -412,6 +413,7 @@ const parseAlbumFromLocation = (): { slug: string; encodedData: string; isDirect
   };
 
   const cleanRoutePath = currentPath.replace(/\/+$/, '') || '/';
+  const isKdMultimediaPage = cleanRoutePath.includes('kd-multimedia');
   const isVideoEditingServicePage = cleanRoutePath.includes('video-editing-services');
   const isVideoEditingPage =
     !isVideoEditingServicePage &&
@@ -501,7 +503,12 @@ const parseAlbumFromLocation = (): { slug: string; encodedData: string; isDirect
           <span className="text-xs font-serif-luxury tracking-widest uppercase">Loading KD Creation Atelier...</span>
         </div>
       }>
-        {isVideoEditingServicePage ? (
+        {isKdMultimediaPage ? (
+          <KdMultimediaPage
+            onBackToHome={navigateHome}
+            onOpenBooking={(serviceName) => handleOpenLeadForm(serviceName || 'KD Multimedia Production & Marketing')}
+          />
+        ) : isVideoEditingServicePage ? (
           <ServiceLandingPage
             content={SEO_SERVICE_PAGES['video-editing-services']}
             onBackToHome={navigateHome}

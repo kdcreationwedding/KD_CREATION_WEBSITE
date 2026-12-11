@@ -58,16 +58,31 @@ const getServiceIcon = (id: string) => {
   }
 };
 
+const navigateToKdMultimedia = () => {
+  window.history.pushState({}, '', '/kd-multimedia');
+  window.dispatchEvent(new PopStateEvent('popstate'));
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+};
+
 const KdMultimediaPromoCard: React.FC = () => (
   <motion.div
     key="kd-multimedia-promo"
+    onClick={navigateToKdMultimedia}
+    role="button"
+    tabIndex={0}
+    onKeyDown={(e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        navigateToKdMultimedia();
+      }
+    }}
     initial={{ opacity: 0, y: 40, scale: 0.97 }}
     whileInView={{ opacity: 1, y: 0, scale: 1 }}
     viewport={{ once: false, margin: "-50px" }}
     transition={{ duration: 0.55, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
     whileHover={{ y: -5 }}
-    className="md:col-span-2 lg:col-span-3 rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 group shadow-[0_16px_45px_rgba(0,0,0,0.6)] border-2 border-gold/45 bg-gradient-to-br from-[#130508] via-[#0B0406] to-[#17060A] transition-all duration-300"
-    data-cursor="EXPLORE"
+    className="md:col-span-2 lg:col-span-3 rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 group shadow-[0_16px_45px_rgba(0,0,0,0.6)] border-2 border-gold/45 bg-gradient-to-br from-[#130508] via-[#0B0406] to-[#17060A] transition-all duration-300 cursor-pointer text-left"
+    data-cursor="VIEW PAGE"
   >
     {/* Left: Authentic Creative Studio Hero Media */}
     <div className="lg:col-span-5 relative min-h-[290px] sm:min-h-[340px] lg:min-h-full overflow-hidden bg-[#090305]">
@@ -107,7 +122,7 @@ const KdMultimediaPromoCard: React.FC = () => (
           COMMERCIAL • EVENTS • DIGITAL AGENCY
         </p>
         <p className="text-xs text-[#F5F2EB]/85 font-medium leading-relaxed">
-          Dedicated production, editing, design, and performance growth ecosystem at kdmultimedia.in
+          Click to view full capabilities, official website &amp; Instagram links
         </p>
       </div>
     </div>
@@ -145,20 +160,22 @@ const KdMultimediaPromoCard: React.FC = () => (
         </div>
       </div>
 
-      {/* External CTA opening https://www.kdmultimedia.in/ in a new tab */}
+      {/* CTA opening dedicated /kd-multimedia details page with Instagram & Website links */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2 border-t border-gold/15">
         <span className="text-[11px] font-mono text-[#F5F2EB]/70">
-          Commercial Production, Events, Design, Web &amp; Marketing — <span className="text-gold">kdmultimedia.in</span>
+          Full Services Guide, Instagram &amp; Website — <span className="text-gold">@kdmultimedia • kdmultimedia.in</span>
         </span>
-        <a
-          href="https://www.kdmultimedia.in/"
-          target="_blank"
-          rel="noopener noreferrer"
+        <button
+          type="button"
+          onClick={(e) => {
+            e.stopPropagation();
+            navigateToKdMultimedia();
+          }}
           className="inline-flex items-center justify-center gap-3 text-xs tracking-widest font-bold py-3.5 px-7 rounded-2xl bg-gold-gradient text-obsidian hover:brightness-110 shadow-[0_6px_24px_rgba(212,175,55,0.25)] transition-all duration-300 group/btn shrink-0"
         >
           <span>EXPLORE KD MULTIMEDIA</span>
           <ArrowUpRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
-        </a>
+        </button>
       </div>
     </div>
   </motion.div>

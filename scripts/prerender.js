@@ -209,6 +209,14 @@ const routes = [
     h1: "Contact KD Creation Studio | Ahmedabad, Gujarat",
     summary: "Call +91 9033032922, email kdcreationwedding@gmail.com, or WhatsApp our Bapunagar, Ahmedabad studio to check wedding dates or outsource editing."
   },
+  {
+    path: "/kd-multimedia",
+    canonical: "/kd-multimedia",
+    title: "KD Multimedia | Creative Production, Web Design & Digital Marketing",
+    description: "Explore KD Multimedia (kdmultimedia.in) — commercial video production, car delivery & birthday shoots, banner/brochure graphic design, web design, SEO, and digital marketing.",
+    h1: "Beyond Weddings? Enter KD Multimedia.",
+    summary: "Visit official agency website https://www.kdmultimedia.in/ and Instagram @kdmultimedia for commercial video shoots, car delivery films, birthdays, web development, banner/brochure design, SEO, and Meta/Google advertising."
+  },
 
   // Alternate / Synonym URLs -> Static fallback with Canonical Consolidation to Pillar URL
   {
